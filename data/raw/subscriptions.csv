@@ -1,0 +1,2001 @@
+customer_id,plan_type,contract_type,monthly_charges,start_date,end_date,is_current
+CUST_000001,Standard,Month-to-month,2816.02,2026-01-04,,True
+CUST_000002,Standard,Month-to-month,5000.0,2023-06-19,,True
+CUST_000003,Standard,One year,5000.0,2026-05-04,,True
+CUST_000004,Standard,Two year,1929.91,2024-01-15,,True
+CUST_000005,Standard,Month-to-month,708.87,2026-04-04,,False
+CUST_000006,Standard,Month-to-month,1666.65,2026-01-04,,True
+CUST_000007,Standard,One year,1673.97,2024-05-14,,True
+CUST_000008,Standard,One year,1794.81,2023-04-20,,True
+CUST_000009,Standard,Two year,818.82,2023-10-17,,True
+CUST_000010,Standard,Month-to-month,2252.87,2026-02-03,,False
+CUST_000011,Standard,Month-to-month,4851.2,2025-06-08,,True
+CUST_000012,Standard,Month-to-month,1143.72,2026-01-04,,False
+CUST_000013,Standard,One year,2822.61,2025-11-05,,True
+CUST_000014,Standard,Month-to-month,679.03,2024-01-15,,True
+CUST_000015,Standard,Two year,1823.22,2024-08-12,,True
+CUST_000016,Standard,One year,1450.72,2025-07-08,,True
+CUST_000017,Standard,Two year,2076.2,2025-04-09,,True
+CUST_000018,Standard,Month-to-month,1525.4,2024-05-14,,True
+CUST_000019,Standard,One year,3263.62,2024-02-14,,True
+CUST_000020,Standard,Month-to-month,896.65,2026-01-04,,False
+CUST_000021,Standard,Month-to-month,3505.89,2025-03-10,,False
+CUST_000022,Standard,Month-to-month,695.87,2026-04-04,,True
+CUST_000023,Standard,One year,2051.53,2026-02-03,,True
+CUST_000024,Standard,Month-to-month,794.87,2026-03-05,,False
+CUST_000025,Standard,Month-to-month,4886.31,2023-06-19,,True
+CUST_000026,Standard,Two year,2039.91,2024-06-13,,True
+CUST_000027,Standard,One year,5000.0,2026-03-05,,True
+CUST_000028,Standard,Month-to-month,2721.06,2024-07-13,,True
+CUST_000029,Standard,Two year,3125.74,2025-02-08,,True
+CUST_000030,Standard,Month-to-month,1416.97,2025-02-08,,True
+CUST_000031,Standard,One year,1003.7,2025-07-08,,True
+CUST_000032,Standard,One year,1583.27,2025-11-05,,True
+CUST_000033,Standard,Two year,1460.91,2023-09-17,,True
+CUST_000034,Standard,One year,2238.81,2023-09-17,,True
+CUST_000035,Standard,One year,1381.56,2026-01-04,,True
+CUST_000036,Standard,One year,2247.43,2025-09-06,,True
+CUST_000037,Standard,One year,2560.04,2024-12-10,,True
+CUST_000038,Standard,Two year,1336.91,2026-04-04,,True
+CUST_000039,Standard,Month-to-month,1417.46,2026-05-04,,False
+CUST_000040,Standard,Month-to-month,2025.86,2022-11-21,,True
+CUST_000041,Standard,Month-to-month,2000.58,2025-07-08,,True
+CUST_000042,Standard,Two year,1418.66,2026-01-04,,True
+CUST_000043,Standard,Month-to-month,1949.74,2025-02-08,,True
+CUST_000044,Standard,One year,2822.14,2025-04-09,,True
+CUST_000045,Standard,Month-to-month,5000.0,2024-06-13,,True
+CUST_000046,Standard,Two year,3012.54,2021-12-26,,True
+CUST_000047,Standard,One year,1183.09,2024-07-13,,True
+CUST_000048,Standard,Month-to-month,1103.83,2026-01-04,,False
+CUST_000049,Standard,Month-to-month,771.84,2023-07-19,,True
+CUST_000050,Standard,Month-to-month,1598.86,2026-02-03,,False
+CUST_000051,Standard,Two year,2749.84,2025-01-09,,True
+CUST_000052,Standard,Month-to-month,814.86,2026-04-04,,False
+CUST_000053,Standard,Month-to-month,4934.82,2026-03-05,,False
+CUST_000054,Standard,One year,1856.17,2025-05-09,,True
+CUST_000055,Standard,One year,2866.67,2025-06-08,,True
+CUST_000056,Standard,Month-to-month,1529.39,2025-10-06,,True
+CUST_000057,Standard,Month-to-month,4644.06,2025-07-08,,True
+CUST_000058,Standard,Two year,2324.64,2024-07-13,,True
+CUST_000059,Standard,One year,1163.86,2023-06-19,,True
+CUST_000060,Standard,Month-to-month,5000.0,2023-03-21,,False
+CUST_000061,Standard,One year,1457.13,2024-10-11,,True
+CUST_000062,Standard,One year,4074.13,2023-04-20,,True
+CUST_000063,Standard,Month-to-month,1109.73,2024-11-10,,True
+CUST_000064,Standard,Two year,1855.39,2025-07-08,,True
+CUST_000065,Standard,One year,1508.59,2024-09-11,,True
+CUST_000066,Standard,One year,844.21,2024-05-14,,True
+CUST_000067,Standard,One year,575.01,2025-04-09,,True
+CUST_000068,Standard,Month-to-month,904.5,2025-10-06,,True
+CUST_000069,Standard,Two year,2599.66,2020-07-04,,True
+CUST_000070,Standard,Month-to-month,1738.35,2022-11-21,,True
+CUST_000071,Standard,One year,1420.56,2026-03-05,,True
+CUST_000072,Standard,Month-to-month,2448.8,2024-08-12,,True
+CUST_000073,Standard,One year,1195.86,2022-12-21,,True
+CUST_000074,Standard,One year,1121.77,2023-02-19,,True
+CUST_000075,Standard,One year,1695.25,2021-01-30,,True
+CUST_000076,Standard,Month-to-month,2909.99,2020-07-04,,True
+CUST_000077,Standard,Month-to-month,1424.24,2026-04-04,,False
+CUST_000078,Standard,One year,2056.86,2026-03-05,,True
+CUST_000079,Standard,Month-to-month,2799.67,2024-01-15,,True
+CUST_000080,Standard,One year,906.78,2024-10-11,,True
+CUST_000081,Standard,Month-to-month,1203.29,2025-08-07,,False
+CUST_000082,Standard,One year,1432.24,2025-02-08,,True
+CUST_000083,Standard,Month-to-month,1512.34,2025-10-06,,True
+CUST_000084,Standard,Two year,4776.22,2025-09-06,,True
+CUST_000085,Standard,Two year,648.8,2025-04-09,,True
+CUST_000086,Standard,Two year,1090.42,2026-03-05,,True
+CUST_000087,Standard,One year,1004.95,2024-04-14,,True
+CUST_000088,Standard,Month-to-month,1238.91,2020-07-04,,True
+CUST_000089,Standard,One year,485.59,2025-07-08,,True
+CUST_000090,Standard,One year,1346.09,2026-01-04,,True
+CUST_000091,Standard,Month-to-month,2371.39,2023-08-18,,True
+CUST_000092,Standard,Month-to-month,2955.08,2026-03-05,,False
+CUST_000093,Standard,One year,4053.07,2020-07-04,,True
+CUST_000094,Standard,Two year,1015.04,2021-10-27,,True
+CUST_000095,Standard,Month-to-month,2450.9,2025-07-08,,True
+CUST_000096,Standard,Month-to-month,768.16,2025-03-10,,True
+CUST_000097,Standard,Two year,3282.2,2025-09-06,,True
+CUST_000098,Standard,One year,4906.12,2024-04-14,,True
+CUST_000099,Standard,One year,955.37,2026-05-04,,True
+CUST_000100,Standard,Month-to-month,2181.11,2025-02-08,,True
+CUST_000101,Standard,One year,2822.33,2020-07-04,,True
+CUST_000102,Standard,One year,567.64,2026-02-03,,True
+CUST_000103,Standard,Month-to-month,1449.01,2024-09-11,,True
+CUST_000104,Standard,Month-to-month,1281.81,2024-07-13,,True
+CUST_000105,Standard,Two year,1230.72,2026-04-04,,True
+CUST_000106,Standard,One year,734.89,2026-03-05,,True
+CUST_000107,Standard,Two year,3771.7,2026-05-04,,True
+CUST_000108,Standard,Month-to-month,3885.42,2022-08-23,,True
+CUST_000109,Standard,Two year,3623.39,2026-05-04,,False
+CUST_000110,Standard,Month-to-month,5000.0,2022-03-26,,True
+CUST_000111,Standard,One year,2075.47,2025-01-09,,True
+CUST_000112,Standard,One year,1267.84,2025-08-07,,True
+CUST_000113,Standard,One year,2704.95,2026-05-04,,True
+CUST_000114,Standard,Month-to-month,1671.45,2026-04-04,,False
+CUST_000115,Standard,Two year,1870.48,2025-06-08,,True
+CUST_000116,Standard,Month-to-month,3897.65,2024-03-15,,True
+CUST_000117,Standard,Two year,1607.65,2024-05-14,,True
+CUST_000118,Standard,One year,2269.47,2020-07-04,,True
+CUST_000119,Standard,Month-to-month,2449.2,2025-12-05,,True
+CUST_000120,Standard,Month-to-month,1656.93,2022-10-22,,True
+CUST_000121,Standard,Month-to-month,3497.11,2020-07-04,,True
+CUST_000122,Standard,Month-to-month,2755.99,2025-11-05,,True
+CUST_000123,Standard,Month-to-month,5000.0,2025-07-08,,True
+CUST_000124,Standard,One year,682.52,2022-02-24,,True
+CUST_000125,Standard,Two year,1529.62,2024-03-15,,True
+CUST_000126,Standard,Month-to-month,1346.23,2025-05-09,,True
+CUST_000127,Standard,Month-to-month,1329.98,2026-02-03,,True
+CUST_000128,Standard,Month-to-month,2817.51,2026-03-05,,False
+CUST_000129,Standard,Month-to-month,953.64,2024-09-11,,True
+CUST_000130,Standard,Month-to-month,678.02,2022-04-25,,True
+CUST_000131,Standard,One year,4275.96,2025-03-10,,True
+CUST_000132,Standard,One year,1588.47,2026-03-05,,True
+CUST_000133,Standard,Two year,433.96,2025-12-05,,True
+CUST_000134,Standard,Month-to-month,716.05,2025-10-06,,True
+CUST_000135,Standard,Month-to-month,1987.52,2021-03-01,,True
+CUST_000136,Standard,One year,3718.81,2020-07-04,,True
+CUST_000137,Standard,Two year,1243.33,2024-07-13,,True
+CUST_000138,Standard,Month-to-month,1336.05,2024-06-13,,True
+CUST_000139,Standard,Month-to-month,2277.79,2024-11-10,,True
+CUST_000140,Standard,Month-to-month,4544.34,2024-04-14,,True
+CUST_000141,Standard,Month-to-month,1340.81,2024-12-10,,True
+CUST_000142,Standard,One year,886.14,2025-05-09,,True
+CUST_000143,Standard,One year,2580.45,2026-05-04,,True
+CUST_000144,Standard,Month-to-month,2783.6,2026-05-04,,False
+CUST_000145,Standard,Two year,1260.04,2025-03-10,,True
+CUST_000146,Standard,Month-to-month,2090.34,2024-10-11,,True
+CUST_000147,Standard,Two year,2487.42,2022-03-26,,True
+CUST_000148,Standard,Month-to-month,2217.25,2026-02-03,,False
+CUST_000149,Standard,Month-to-month,1846.96,2024-07-13,,True
+CUST_000150,Standard,One year,808.66,2025-11-05,,True
+CUST_000151,Standard,One year,3690.57,2025-05-09,,True
+CUST_000152,Standard,One year,3484.97,2025-08-07,,True
+CUST_000153,Standard,Two year,2487.92,2021-07-29,,True
+CUST_000154,Standard,Two year,2990.52,2026-05-04,,True
+CUST_000155,Standard,One year,1185.34,2025-09-06,,True
+CUST_000156,Standard,Month-to-month,406.07,2025-05-09,,True
+CUST_000157,Standard,Month-to-month,974.95,2024-12-10,,True
+CUST_000158,Standard,Month-to-month,1288.67,2025-05-09,,True
+CUST_000159,Standard,Two year,955.65,2026-02-03,,True
+CUST_000160,Standard,One year,999.53,2025-08-07,,True
+CUST_000161,Standard,Month-to-month,1921.83,2023-05-20,,True
+CUST_000162,Standard,One year,1647.18,2026-03-05,,True
+CUST_000163,Standard,One year,2634.92,2022-04-25,,True
+CUST_000164,Standard,One year,1217.96,2023-09-17,,True
+CUST_000165,Standard,Month-to-month,5000.0,2025-03-10,,True
+CUST_000166,Standard,One year,1160.01,2025-12-05,,True
+CUST_000167,Standard,Month-to-month,2010.27,2026-05-04,,False
+CUST_000168,Standard,Month-to-month,2202.91,2020-12-01,,True
+CUST_000169,Standard,Month-to-month,5000.0,2024-08-12,,True
+CUST_000170,Standard,Month-to-month,711.81,2022-08-23,,True
+CUST_000171,Standard,One year,2509.01,2023-08-18,,True
+CUST_000172,Standard,One year,2047.74,2025-07-08,,True
+CUST_000173,Standard,One year,5000.0,2023-06-19,,True
+CUST_000174,Standard,Two year,1705.96,2022-06-24,,True
+CUST_000175,Standard,Two year,690.44,2023-07-19,,True
+CUST_000176,Standard,One year,3139.82,2023-06-19,,True
+CUST_000177,Standard,Two year,1602.0,2022-10-22,,True
+CUST_000178,Standard,One year,1441.64,2024-01-15,,True
+CUST_000179,Standard,Two year,3363.01,2026-03-05,,True
+CUST_000180,Standard,Two year,2637.43,2026-04-04,,True
+CUST_000181,Standard,Month-to-month,1713.82,2026-04-04,,False
+CUST_000182,Standard,One year,3663.6,2023-10-17,,True
+CUST_000183,Standard,Month-to-month,4272.39,2023-12-16,,False
+CUST_000184,Standard,Two year,1622.56,2026-05-04,,True
+CUST_000185,Standard,Two year,1467.46,2025-08-07,,True
+CUST_000186,Standard,One year,1640.63,2026-01-04,,True
+CUST_000187,Standard,Two year,4335.61,2023-11-16,,True
+CUST_000188,Standard,Month-to-month,2369.85,2026-05-04,,True
+CUST_000189,Standard,Month-to-month,2010.65,2023-06-19,,True
+CUST_000190,Standard,One year,768.17,2025-04-09,,True
+CUST_000191,Standard,Two year,4689.56,2024-06-13,,True
+CUST_000192,Standard,Month-to-month,2534.38,2026-03-05,,True
+CUST_000193,Standard,Month-to-month,2511.09,2024-04-14,,True
+CUST_000194,Standard,One year,2123.62,2024-08-12,,True
+CUST_000195,Standard,One year,1114.43,2023-05-20,,True
+CUST_000196,Standard,One year,4004.97,2025-09-06,,True
+CUST_000197,Standard,One year,1184.03,2022-12-21,,True
+CUST_000198,Standard,Month-to-month,1480.89,2024-01-15,,True
+CUST_000199,Standard,Two year,1076.19,2025-04-09,,True
+CUST_000200,Standard,Month-to-month,2008.5,2026-03-05,,True
+CUST_000201,Standard,One year,1250.17,2025-05-09,,True
+CUST_000202,Standard,Month-to-month,2177.14,2025-01-09,,True
+CUST_000203,Standard,One year,1968.23,2025-03-10,,True
+CUST_000204,Standard,Month-to-month,1588.67,2022-08-23,,True
+CUST_000205,Standard,Month-to-month,2082.65,2025-07-08,,True
+CUST_000206,Standard,Month-to-month,1905.34,2026-04-04,,False
+CUST_000207,Standard,Month-to-month,4482.54,2020-09-02,,True
+CUST_000208,Standard,Month-to-month,2122.61,2025-04-09,,True
+CUST_000209,Standard,Month-to-month,1923.58,2026-01-04,,False
+CUST_000210,Standard,Month-to-month,2263.99,2020-11-01,,True
+CUST_000211,Standard,One year,3014.4,2020-09-02,,True
+CUST_000212,Standard,One year,5000.0,2024-05-14,,True
+CUST_000213,Standard,Month-to-month,1325.2,2020-08-03,,True
+CUST_000214,Standard,Two year,1813.72,2025-10-06,,True
+CUST_000215,Standard,Month-to-month,1665.54,2023-07-19,,True
+CUST_000216,Standard,One year,1948.13,2021-01-30,,True
+CUST_000217,Standard,Month-to-month,3137.09,2026-05-04,,False
+CUST_000218,Standard,One year,1729.54,2025-10-06,,True
+CUST_000219,Standard,One year,3741.69,2026-01-04,,False
+CUST_000220,Standard,Two year,1892.2,2020-11-01,,True
+CUST_000221,Standard,Month-to-month,2286.35,2022-11-21,,True
+CUST_000222,Standard,Month-to-month,3027.22,2025-06-08,,True
+CUST_000223,Standard,One year,1036.03,2021-08-28,,True
+CUST_000224,Standard,Month-to-month,674.52,2025-08-07,,True
+CUST_000225,Standard,Month-to-month,4370.66,2026-04-04,,False
+CUST_000226,Standard,One year,5000.0,2026-05-04,,True
+CUST_000227,Standard,One year,4084.54,2025-07-08,,True
+CUST_000228,Standard,Two year,1005.65,2024-06-13,,True
+CUST_000229,Standard,Two year,1365.94,2025-08-07,,True
+CUST_000230,Standard,One year,1605.18,2025-12-05,,True
+CUST_000231,Standard,One year,712.93,2023-11-16,,True
+CUST_000232,Standard,One year,1457.79,2026-03-05,,True
+CUST_000233,Standard,Two year,3472.27,2026-02-03,,True
+CUST_000234,Standard,Month-to-month,912.63,2022-09-22,,True
+CUST_000235,Standard,One year,586.85,2023-11-16,,True
+CUST_000236,Standard,Month-to-month,1207.96,2025-07-08,,True
+CUST_000237,Standard,Month-to-month,2156.86,2023-09-17,,True
+CUST_000238,Standard,Month-to-month,2001.4,2025-08-07,,True
+CUST_000239,Standard,Two year,2721.14,2025-06-08,,True
+CUST_000240,Standard,Month-to-month,2227.81,2023-11-16,,True
+CUST_000241,Standard,Month-to-month,1979.5,2026-01-04,,True
+CUST_000242,Standard,One year,1063.85,2026-05-04,,True
+CUST_000243,Standard,Month-to-month,460.43,2024-04-14,,True
+CUST_000244,Standard,One year,956.19,2026-05-04,,True
+CUST_000245,Standard,One year,1566.07,2026-04-04,,True
+CUST_000246,Standard,One year,1406.71,2025-04-09,,True
+CUST_000247,Standard,One year,1334.99,2026-01-04,,True
+CUST_000248,Standard,Month-to-month,1593.79,2026-04-04,,True
+CUST_000249,Standard,Month-to-month,1421.87,2026-02-03,,False
+CUST_000250,Standard,Month-to-month,689.55,2023-04-20,,True
+CUST_000251,Standard,One year,3038.64,2024-01-15,,True
+CUST_000252,Standard,One year,2820.23,2023-02-19,,True
+CUST_000253,Standard,One year,4962.12,2024-10-11,,True
+CUST_000254,Standard,One year,804.0,2025-05-09,,True
+CUST_000255,Standard,Two year,5000.0,2023-08-18,,True
+CUST_000256,Standard,One year,1635.5,2023-05-20,,True
+CUST_000257,Standard,Month-to-month,4368.01,2024-05-14,,False
+CUST_000258,Standard,Month-to-month,5000.0,2024-04-14,,False
+CUST_000259,Standard,One year,2150.13,2024-06-13,,True
+CUST_000260,Standard,Two year,1579.18,2025-04-09,,True
+CUST_000261,Standard,Month-to-month,3619.47,2026-04-04,,False
+CUST_000262,Standard,One year,4289.7,2023-09-17,,True
+CUST_000263,Standard,Two year,1231.23,2026-05-04,,True
+CUST_000264,Standard,Two year,856.77,2020-07-04,,True
+CUST_000265,Standard,Month-to-month,4290.1,2024-05-14,,False
+CUST_000266,Standard,Two year,3667.42,2024-10-11,,True
+CUST_000267,Standard,Month-to-month,2246.54,2024-07-13,,True
+CUST_000268,Standard,One year,4142.72,2024-08-12,,True
+CUST_000269,Standard,Month-to-month,1065.87,2025-07-08,,True
+CUST_000270,Standard,One year,1430.02,2026-02-03,,True
+CUST_000271,Standard,Two year,2316.23,2026-02-03,,True
+CUST_000272,Standard,One year,2244.58,2025-06-08,,True
+CUST_000273,Standard,Month-to-month,1817.69,2026-04-04,,True
+CUST_000274,Standard,One year,5000.0,2024-05-14,,True
+CUST_000275,Standard,One year,2012.69,2020-07-04,,True
+CUST_000276,Standard,Month-to-month,5000.0,2026-02-03,,False
+CUST_000277,Standard,Two year,1161.7,2022-09-22,,True
+CUST_000278,Standard,Month-to-month,2182.61,2023-09-17,,True
+CUST_000279,Standard,One year,4502.55,2022-01-25,,True
+CUST_000280,Standard,One year,333.93,2023-11-16,,True
+CUST_000281,Standard,One year,4463.73,2024-09-11,,True
+CUST_000282,Standard,Month-to-month,1341.42,2023-09-17,,True
+CUST_000283,Standard,Month-to-month,1307.55,2023-12-16,,True
+CUST_000284,Standard,One year,1185.98,2025-09-06,,True
+CUST_000285,Standard,One year,1895.0,2025-08-07,,True
+CUST_000286,Standard,Two year,1730.32,2024-03-15,,True
+CUST_000287,Standard,Month-to-month,1085.5,2026-02-03,,False
+CUST_000288,Standard,One year,876.07,2023-08-18,,True
+CUST_000289,Standard,One year,3290.43,2023-09-17,,True
+CUST_000290,Standard,One year,2966.49,2025-08-07,,True
+CUST_000291,Standard,Month-to-month,626.21,2022-02-24,,True
+CUST_000292,Standard,One year,416.73,2026-05-04,,True
+CUST_000293,Standard,Two year,3590.27,2025-11-05,,True
+CUST_000294,Standard,Two year,930.97,2023-06-19,,True
+CUST_000295,Standard,Month-to-month,2925.11,2024-11-10,,True
+CUST_000296,Standard,Two year,1157.52,2025-12-05,,True
+CUST_000297,Standard,One year,1687.37,2025-05-09,,True
+CUST_000298,Standard,One year,2854.94,2021-06-29,,True
+CUST_000299,Standard,Month-to-month,2142.65,2026-02-03,,False
+CUST_000300,Standard,Two year,2468.35,2026-01-04,,True
+CUST_000301,Standard,One year,3611.07,2026-03-05,,False
+CUST_000302,Standard,Month-to-month,2268.98,2024-08-12,,True
+CUST_000303,Standard,Two year,4736.02,2024-04-14,,True
+CUST_000304,Standard,One year,1066.98,2024-04-14,,True
+CUST_000305,Standard,Month-to-month,2545.72,2023-11-16,,True
+CUST_000306,Standard,One year,1386.88,2026-01-04,,True
+CUST_000307,Standard,Month-to-month,1504.24,2025-01-09,,True
+CUST_000308,Standard,Two year,2095.34,2024-08-12,,True
+CUST_000309,Standard,One year,867.37,2021-10-27,,True
+CUST_000310,Standard,One year,2566.1,2024-12-10,,True
+CUST_000311,Standard,One year,1669.07,2020-08-03,,True
+CUST_000312,Standard,Month-to-month,2466.03,2025-08-07,,True
+CUST_000313,Standard,Two year,1028.12,2024-08-12,,True
+CUST_000314,Standard,Two year,786.33,2025-06-08,,True
+CUST_000315,Standard,Month-to-month,5000.0,2025-04-09,,True
+CUST_000316,Standard,Two year,3274.68,2025-05-09,,True
+CUST_000317,Standard,Month-to-month,808.31,2026-03-05,,False
+CUST_000318,Standard,One year,3786.3,2020-07-04,,True
+CUST_000319,Standard,Month-to-month,2709.93,2025-06-08,,True
+CUST_000320,Standard,One year,1337.81,2024-06-13,,True
+CUST_000321,Standard,Month-to-month,808.99,2025-02-08,,True
+CUST_000322,Standard,One year,1917.64,2025-09-06,,True
+CUST_000323,Standard,One year,2856.17,2024-12-10,,True
+CUST_000324,Standard,Month-to-month,2256.54,2025-01-09,,True
+CUST_000325,Standard,One year,4894.35,2025-11-05,,True
+CUST_000326,Standard,One year,4389.24,2023-01-20,,True
+CUST_000327,Standard,Month-to-month,5000.0,2020-07-04,,True
+CUST_000328,Standard,Two year,1790.67,2022-10-22,,True
+CUST_000329,Standard,Two year,1417.78,2023-01-20,,True
+CUST_000330,Standard,Month-to-month,1429.65,2026-02-03,,False
+CUST_000331,Standard,Two year,1381.93,2025-01-09,,True
+CUST_000332,Standard,Month-to-month,772.03,2024-07-13,,True
+CUST_000333,Standard,One year,950.39,2026-01-04,,True
+CUST_000334,Standard,Month-to-month,2648.06,2026-01-04,,False
+CUST_000335,Standard,Month-to-month,839.71,2025-09-06,,True
+CUST_000336,Standard,Month-to-month,1079.19,2025-02-08,,True
+CUST_000337,Standard,One year,1342.73,2021-09-27,,True
+CUST_000338,Standard,Month-to-month,2623.84,2025-11-05,,True
+CUST_000339,Standard,One year,2522.31,2026-03-05,,True
+CUST_000340,Standard,One year,1592.6,2026-03-05,,True
+CUST_000341,Standard,Month-to-month,1754.99,2025-01-09,,True
+CUST_000342,Standard,One year,2711.95,2021-04-30,,True
+CUST_000343,Standard,Month-to-month,2529.17,2025-08-07,,True
+CUST_000344,Standard,Two year,3971.29,2025-07-08,,True
+CUST_000345,Standard,One year,2891.67,2023-01-20,,True
+CUST_000346,Standard,One year,1617.37,2024-04-14,,True
+CUST_000347,Standard,Month-to-month,3114.62,2020-07-04,,True
+CUST_000348,Standard,Month-to-month,3413.88,2024-02-14,,False
+CUST_000349,Standard,Two year,1133.54,2022-02-24,,True
+CUST_000350,Standard,One year,299.72,2025-07-08,,True
+CUST_000351,Standard,One year,412.27,2025-03-10,,True
+CUST_000352,Standard,Two year,4198.76,2024-05-14,,True
+CUST_000353,Standard,Two year,3608.99,2024-09-11,,True
+CUST_000354,Standard,Month-to-month,1973.6,2023-08-18,,True
+CUST_000355,Standard,One year,3016.8,2026-03-05,,True
+CUST_000356,Standard,Month-to-month,1459.5,2025-09-06,,True
+CUST_000357,Standard,Month-to-month,2001.2,2023-04-20,,True
+CUST_000358,Standard,One year,1465.3,2025-03-10,,True
+CUST_000359,Standard,One year,1667.16,2026-03-05,,True
+CUST_000360,Standard,Month-to-month,583.12,2025-07-08,,True
+CUST_000361,Standard,Two year,2591.33,2023-12-16,,True
+CUST_000362,Standard,One year,2513.26,2025-09-06,,True
+CUST_000363,Standard,Month-to-month,1138.2,2026-03-05,,False
+CUST_000364,Standard,Two year,1797.23,2024-06-13,,True
+CUST_000365,Standard,Month-to-month,3910.03,2024-08-12,,True
+CUST_000366,Standard,Month-to-month,2218.11,2020-07-04,,True
+CUST_000367,Standard,One year,3020.5,2022-12-21,,True
+CUST_000368,Standard,One year,1675.59,2024-01-15,,True
+CUST_000369,Standard,Two year,2344.93,2025-11-05,,True
+CUST_000370,Standard,Month-to-month,3057.23,2024-04-14,,True
+CUST_000371,Standard,Month-to-month,2034.25,2023-12-16,,True
+CUST_000372,Standard,One year,716.99,2021-03-01,,True
+CUST_000373,Standard,One year,1186.89,2021-05-30,,True
+CUST_000374,Standard,Month-to-month,2224.05,2024-03-15,,True
+CUST_000375,Standard,Month-to-month,3106.34,2021-10-27,,True
+CUST_000376,Standard,Month-to-month,2728.12,2024-03-15,,True
+CUST_000377,Standard,Two year,1643.74,2025-08-07,,True
+CUST_000378,Standard,Month-to-month,3911.32,2020-12-31,,False
+CUST_000379,Standard,Month-to-month,1108.12,2024-10-11,,True
+CUST_000380,Standard,One year,3455.83,2023-10-17,,True
+CUST_000381,Standard,Month-to-month,1634.14,2026-03-05,,False
+CUST_000382,Standard,One year,3561.1,2026-02-03,,False
+CUST_000383,Standard,Month-to-month,1661.49,2025-03-10,,True
+CUST_000384,Standard,Month-to-month,5000.0,2025-06-08,,False
+CUST_000385,Standard,Month-to-month,4314.91,2023-06-19,,False
+CUST_000386,Standard,One year,1106.16,2022-08-23,,True
+CUST_000387,Standard,One year,1355.74,2026-01-04,,True
+CUST_000388,Standard,Month-to-month,3066.17,2022-07-24,,False
+CUST_000389,Standard,One year,1212.52,2022-01-25,,True
+CUST_000390,Standard,Month-to-month,1654.88,2025-09-06,,True
+CUST_000391,Standard,One year,1980.02,2023-08-18,,True
+CUST_000392,Standard,One year,4280.78,2024-09-11,,True
+CUST_000393,Standard,Month-to-month,1100.69,2024-11-10,,True
+CUST_000394,Standard,Month-to-month,2469.89,2026-02-03,,True
+CUST_000395,Standard,One year,1632.32,2026-04-04,,False
+CUST_000396,Standard,One year,2190.65,2023-10-17,,True
+CUST_000397,Standard,Month-to-month,589.22,2023-12-16,,True
+CUST_000398,Standard,One year,2766.45,2024-12-10,,True
+CUST_000399,Standard,Month-to-month,1411.18,2023-10-17,,True
+CUST_000400,Standard,One year,3663.01,2025-06-08,,True
+CUST_000401,Standard,Month-to-month,2263.68,2025-12-05,,True
+CUST_000402,Standard,Month-to-month,2936.44,2026-03-05,,False
+CUST_000403,Standard,One year,2238.06,2026-04-04,,True
+CUST_000404,Standard,One year,1033.54,2023-03-21,,True
+CUST_000405,Standard,Month-to-month,952.82,2025-06-08,,True
+CUST_000406,Standard,One year,5000.0,2026-02-03,,True
+CUST_000407,Standard,One year,1405.73,2025-02-08,,True
+CUST_000408,Standard,Two year,2274.58,2025-01-09,,True
+CUST_000409,Standard,Month-to-month,1718.72,2026-05-04,,True
+CUST_000410,Standard,Two year,1876.38,2026-01-04,,True
+CUST_000411,Standard,Two year,1799.13,2022-11-21,,True
+CUST_000412,Standard,Month-to-month,1695.27,2024-03-15,,True
+CUST_000413,Standard,One year,1590.75,2025-08-07,,True
+CUST_000414,Standard,Month-to-month,1543.45,2026-05-04,,False
+CUST_000415,Standard,One year,1935.95,2025-10-06,,True
+CUST_000416,Standard,Month-to-month,1494.81,2020-07-04,,True
+CUST_000417,Standard,Two year,1923.93,2022-03-26,,True
+CUST_000418,Standard,One year,1802.13,2024-09-11,,True
+CUST_000419,Standard,Two year,1530.0,2024-07-13,,True
+CUST_000420,Standard,Month-to-month,1345.8,2025-02-08,,True
+CUST_000421,Standard,Two year,1243.38,2025-02-08,,True
+CUST_000422,Standard,One year,1075.08,2026-04-04,,True
+CUST_000423,Standard,One year,2022.75,2026-02-03,,True
+CUST_000424,Standard,Two year,1383.64,2026-04-04,,True
+CUST_000425,Standard,One year,1734.16,2023-11-16,,True
+CUST_000426,Standard,One year,2391.49,2026-05-04,,True
+CUST_000427,Standard,Month-to-month,1422.8,2025-10-06,,True
+CUST_000428,Standard,Month-to-month,5000.0,2023-09-17,,False
+CUST_000429,Standard,Month-to-month,3039.13,2025-03-10,,False
+CUST_000430,Standard,Two year,663.88,2024-12-10,,True
+CUST_000431,Standard,One year,1602.7,2022-09-22,,True
+CUST_000432,Standard,Month-to-month,1763.0,2026-01-04,,True
+CUST_000433,Standard,Two year,1608.63,2022-05-25,,True
+CUST_000434,Standard,Month-to-month,5000.0,2024-08-12,,True
+CUST_000435,Standard,Month-to-month,1248.27,2025-01-09,,True
+CUST_000436,Standard,Two year,894.61,2024-08-12,,True
+CUST_000437,Standard,Month-to-month,1053.74,2026-05-04,,False
+CUST_000438,Standard,One year,1082.18,2026-05-04,,True
+CUST_000439,Standard,Month-to-month,2135.66,2024-01-15,,True
+CUST_000440,Standard,Month-to-month,2265.32,2026-03-05,,False
+CUST_000441,Standard,Two year,1133.72,2025-06-08,,True
+CUST_000442,Standard,Month-to-month,4640.29,2023-08-18,,True
+CUST_000443,Standard,Month-to-month,2424.06,2023-07-19,,True
+CUST_000444,Standard,One year,4956.68,2024-05-14,,True
+CUST_000445,Standard,One year,4046.69,2025-08-07,,True
+CUST_000446,Standard,Two year,5000.0,2025-08-07,,True
+CUST_000447,Standard,Month-to-month,531.24,2023-01-20,,True
+CUST_000448,Standard,Month-to-month,1380.9,2025-04-09,,True
+CUST_000449,Standard,One year,1236.7,2026-05-04,,True
+CUST_000450,Standard,One year,776.5,2026-02-03,,True
+CUST_000451,Standard,Month-to-month,1503.9,2022-10-22,,True
+CUST_000452,Standard,One year,2037.94,2026-01-04,,True
+CUST_000453,Standard,One year,4044.94,2026-02-03,,True
+CUST_000454,Standard,One year,3699.81,2025-07-08,,True
+CUST_000455,Standard,One year,1006.38,2025-11-05,,True
+CUST_000456,Standard,Month-to-month,845.99,2024-09-11,,True
+CUST_000457,Standard,One year,861.36,2026-02-03,,True
+CUST_000458,Standard,One year,5000.0,2024-03-15,,True
+CUST_000459,Standard,Month-to-month,915.99,2022-11-21,,True
+CUST_000460,Standard,One year,1119.22,2026-03-05,,True
+CUST_000461,Standard,Month-to-month,916.88,2026-04-04,,False
+CUST_000462,Standard,Two year,2740.85,2023-12-16,,True
+CUST_000463,Standard,One year,3730.09,2022-12-21,,True
+CUST_000464,Standard,Month-to-month,1386.68,2025-09-06,,True
+CUST_000465,Standard,Month-to-month,656.51,2026-01-04,,False
+CUST_000466,Standard,Month-to-month,1767.58,2022-12-21,,True
+CUST_000467,Standard,Month-to-month,339.44,2024-10-11,,True
+CUST_000468,Standard,Two year,2282.45,2023-06-19,,True
+CUST_000469,Standard,One year,1809.93,2023-04-20,,True
+CUST_000470,Standard,Month-to-month,1380.28,2021-12-26,,True
+CUST_000471,Standard,One year,1812.55,2026-02-03,,True
+CUST_000472,Standard,One year,1370.27,2026-03-05,,True
+CUST_000473,Standard,One year,2454.06,2021-12-26,,True
+CUST_000474,Standard,Two year,1444.04,2022-03-26,,True
+CUST_000475,Standard,Month-to-month,3554.73,2026-03-05,,False
+CUST_000476,Standard,Month-to-month,2601.06,2025-04-09,,True
+CUST_000477,Standard,One year,1231.16,2024-05-14,,True
+CUST_000478,Standard,Two year,1733.42,2026-04-04,,True
+CUST_000479,Standard,One year,3701.26,2026-05-04,,False
+CUST_000480,Standard,Two year,1669.4,2026-02-03,,True
+CUST_000481,Standard,Two year,2325.95,2023-10-17,,True
+CUST_000482,Standard,Two year,1809.92,2025-11-05,,True
+CUST_000483,Standard,One year,2703.29,2025-09-06,,True
+CUST_000484,Standard,Month-to-month,1543.78,2026-01-04,,True
+CUST_000485,Standard,One year,1867.04,2025-05-09,,True
+CUST_000486,Standard,Two year,2671.14,2026-04-04,,True
+CUST_000487,Standard,Two year,2934.99,2020-07-04,,True
+CUST_000488,Standard,One year,2427.23,2026-05-04,,True
+CUST_000489,Standard,Month-to-month,1452.93,2025-08-07,,True
+CUST_000490,Standard,One year,2169.69,2020-07-04,,True
+CUST_000491,Standard,Month-to-month,1418.46,2025-08-07,,True
+CUST_000492,Standard,One year,4470.84,2025-02-08,,True
+CUST_000493,Standard,Two year,1950.01,2020-07-04,,True
+CUST_000494,Standard,One year,3067.74,2022-07-24,,True
+CUST_000495,Standard,Two year,1974.91,2025-05-09,,True
+CUST_000496,Standard,Two year,930.98,2026-03-05,,True
+CUST_000497,Standard,Month-to-month,4107.28,2026-01-04,,False
+CUST_000498,Standard,Two year,2673.72,2025-07-08,,True
+CUST_000499,Standard,One year,2174.27,2025-12-05,,True
+CUST_000500,Standard,Month-to-month,1163.14,2020-07-04,,True
+CUST_000501,Standard,One year,2027.66,2026-03-05,,True
+CUST_000502,Standard,One year,1353.96,2025-09-06,,True
+CUST_000503,Standard,Month-to-month,1464.12,2026-04-04,,True
+CUST_000504,Standard,Month-to-month,1339.34,2025-01-09,,True
+CUST_000505,Standard,Two year,3407.09,2023-04-20,,True
+CUST_000506,Standard,Month-to-month,944.28,2024-11-10,,True
+CUST_000507,Standard,Month-to-month,1210.99,2024-04-14,,True
+CUST_000508,Standard,One year,1280.68,2024-12-10,,True
+CUST_000509,Standard,One year,3420.62,2026-05-04,,True
+CUST_000510,Standard,One year,1587.11,2022-03-26,,True
+CUST_000511,Standard,Month-to-month,1672.82,2025-05-09,,True
+CUST_000512,Standard,Two year,4723.88,2024-12-10,,True
+CUST_000513,Standard,Month-to-month,1602.5,2024-07-13,,True
+CUST_000514,Standard,Two year,706.44,2022-07-24,,True
+CUST_000515,Standard,Two year,732.18,2025-08-07,,True
+CUST_000516,Standard,Month-to-month,2932.1,2022-08-23,,True
+CUST_000517,Standard,Two year,2731.81,2024-10-11,,True
+CUST_000518,Standard,One year,2837.17,2026-01-04,,True
+CUST_000519,Standard,One year,2243.54,2025-07-08,,True
+CUST_000520,Standard,One year,2015.11,2026-01-04,,True
+CUST_000521,Standard,One year,1351.53,2025-05-09,,True
+CUST_000522,Standard,One year,1284.26,2024-06-13,,True
+CUST_000523,Standard,Two year,4218.26,2020-07-04,,True
+CUST_000524,Standard,One year,1807.27,2023-04-20,,True
+CUST_000525,Standard,One year,1742.01,2025-12-05,,True
+CUST_000526,Standard,Month-to-month,1571.64,2025-03-10,,True
+CUST_000527,Standard,Two year,2380.74,2026-05-04,,True
+CUST_000528,Standard,One year,754.81,2025-03-10,,True
+CUST_000529,Standard,One year,1029.52,2025-06-08,,True
+CUST_000530,Standard,Month-to-month,1476.33,2025-12-05,,True
+CUST_000531,Standard,Month-to-month,2095.57,2023-06-19,,True
+CUST_000532,Standard,Month-to-month,1116.69,2026-04-04,,False
+CUST_000533,Standard,Month-to-month,3901.18,2022-01-25,,False
+CUST_000534,Standard,One year,2746.22,2022-09-22,,True
+CUST_000535,Standard,Two year,1025.97,2024-10-11,,True
+CUST_000536,Standard,Month-to-month,5000.0,2020-07-04,,False
+CUST_000537,Standard,One year,2017.23,2024-05-14,,True
+CUST_000538,Standard,Month-to-month,3655.49,2023-04-20,,True
+CUST_000539,Standard,One year,4368.2,2020-07-04,,True
+CUST_000540,Standard,Month-to-month,1935.25,2020-07-04,,True
+CUST_000541,Standard,One year,2903.51,2023-11-16,,True
+CUST_000542,Standard,Month-to-month,2019.44,2024-07-13,,True
+CUST_000543,Standard,One year,1926.08,2022-10-22,,True
+CUST_000544,Standard,One year,824.44,2026-04-04,,True
+CUST_000545,Standard,One year,1895.96,2022-05-25,,True
+CUST_000546,Standard,Month-to-month,662.31,2024-10-11,,True
+CUST_000547,Standard,One year,3074.7,2020-07-04,,True
+CUST_000548,Standard,Month-to-month,3333.65,2025-07-08,,False
+CUST_000549,Standard,One year,1984.0,2023-05-20,,True
+CUST_000550,Standard,Month-to-month,1502.71,2024-10-11,,True
+CUST_000551,Standard,Two year,1045.29,2025-05-09,,True
+CUST_000552,Standard,Month-to-month,518.37,2026-05-04,,False
+CUST_000553,Standard,Month-to-month,2506.53,2022-12-21,,True
+CUST_000554,Standard,One year,3443.26,2024-01-15,,True
+CUST_000555,Standard,Month-to-month,1101.14,2025-08-07,,True
+CUST_000556,Standard,One year,614.31,2025-09-06,,True
+CUST_000557,Standard,Two year,1592.5,2023-10-17,,True
+CUST_000558,Standard,Two year,768.72,2025-12-05,,True
+CUST_000559,Standard,Two year,1987.09,2024-11-10,,True
+CUST_000560,Standard,Two year,2745.92,2024-12-10,,True
+CUST_000561,Standard,One year,851.87,2020-07-04,,True
+CUST_000562,Standard,Month-to-month,1756.71,2020-07-04,,False
+CUST_000563,Standard,Two year,4273.29,2025-12-05,,True
+CUST_000564,Standard,One year,5000.0,2023-07-19,,True
+CUST_000565,Standard,Month-to-month,1134.46,2026-05-04,,False
+CUST_000566,Standard,Month-to-month,1046.5,2025-05-09,,True
+CUST_000567,Standard,Month-to-month,1646.09,2024-04-14,,True
+CUST_000568,Standard,One year,2511.96,2026-02-03,,True
+CUST_000569,Standard,Two year,506.69,2024-05-14,,True
+CUST_000570,Standard,Month-to-month,2546.03,2023-11-16,,True
+CUST_000571,Standard,Month-to-month,1665.36,2025-04-09,,True
+CUST_000572,Standard,One year,916.95,2024-07-13,,True
+CUST_000573,Standard,One year,2967.99,2024-12-10,,True
+CUST_000574,Standard,Month-to-month,1892.22,2026-03-05,,False
+CUST_000575,Standard,One year,2056.7,2023-04-20,,True
+CUST_000576,Standard,One year,3853.55,2025-10-06,,True
+CUST_000577,Standard,Two year,2276.8,2025-01-09,,True
+CUST_000578,Standard,One year,1276.75,2020-07-04,,True
+CUST_000579,Standard,One year,360.36,2023-09-17,,True
+CUST_000580,Standard,Month-to-month,2059.88,2025-07-08,,True
+CUST_000581,Standard,Month-to-month,1783.64,2026-05-04,,False
+CUST_000582,Standard,Month-to-month,1595.16,2020-07-04,,True
+CUST_000583,Standard,Month-to-month,4615.25,2026-01-04,,False
+CUST_000584,Standard,Month-to-month,3152.96,2024-03-15,,False
+CUST_000585,Standard,One year,4282.33,2025-04-09,,True
+CUST_000586,Standard,Month-to-month,3085.81,2024-07-13,,True
+CUST_000587,Standard,One year,2234.68,2025-12-05,,True
+CUST_000588,Standard,One year,4873.08,2026-04-04,,True
+CUST_000589,Standard,One year,2314.61,2025-10-06,,True
+CUST_000590,Standard,One year,2169.74,2023-05-20,,True
+CUST_000591,Standard,Month-to-month,1408.95,2025-12-05,,True
+CUST_000592,Standard,Two year,1900.61,2024-10-11,,True
+CUST_000593,Standard,Two year,1840.26,2026-04-04,,True
+CUST_000594,Standard,Month-to-month,1680.74,2025-05-09,,True
+CUST_000595,Standard,Two year,2255.01,2026-03-05,,True
+CUST_000596,Standard,Month-to-month,3997.7,2023-07-19,,False
+CUST_000597,Standard,Two year,2018.62,2024-12-10,,True
+CUST_000598,Standard,Month-to-month,1672.02,2020-07-04,,True
+CUST_000599,Standard,Month-to-month,2891.77,2025-03-10,,True
+CUST_000600,Standard,Two year,2198.71,2022-09-22,,True
+CUST_000601,Standard,One year,2424.11,2025-12-05,,True
+CUST_000602,Standard,One year,1933.83,2026-05-04,,True
+CUST_000603,Standard,Two year,3684.19,2026-05-04,,True
+CUST_000604,Standard,One year,3339.54,2025-05-09,,True
+CUST_000605,Standard,Month-to-month,2695.92,2023-09-17,,True
+CUST_000606,Standard,One year,724.46,2023-08-18,,True
+CUST_000607,Standard,One year,1042.5,2026-02-03,,True
+CUST_000608,Standard,Month-to-month,836.92,2025-12-05,,True
+CUST_000609,Standard,Month-to-month,1673.74,2025-09-06,,True
+CUST_000610,Standard,Month-to-month,5000.0,2024-11-10,,False
+CUST_000611,Standard,Two year,1117.34,2025-10-06,,True
+CUST_000612,Standard,Month-to-month,4465.4,2021-04-30,,False
+CUST_000613,Standard,Month-to-month,1198.57,2025-12-05,,True
+CUST_000614,Standard,Month-to-month,697.92,2026-01-04,,True
+CUST_000615,Standard,Two year,3902.01,2020-07-04,,True
+CUST_000616,Standard,Two year,1020.07,2021-03-31,,True
+CUST_000617,Standard,One year,1544.36,2021-10-27,,True
+CUST_000618,Standard,Month-to-month,5000.0,2024-09-11,,False
+CUST_000619,Standard,Month-to-month,1486.7,2026-02-03,,False
+CUST_000620,Standard,One year,1260.74,2025-05-09,,True
+CUST_000621,Standard,Two year,1928.82,2026-02-03,,True
+CUST_000622,Standard,One year,1763.05,2025-12-05,,True
+CUST_000623,Standard,Month-to-month,934.38,2024-11-10,,True
+CUST_000624,Standard,Month-to-month,2828.81,2026-01-04,,True
+CUST_000625,Standard,Two year,2278.47,2022-01-25,,True
+CUST_000626,Standard,Month-to-month,876.72,2024-05-14,,True
+CUST_000627,Standard,Month-to-month,591.53,2024-10-11,,True
+CUST_000628,Standard,Month-to-month,1137.62,2026-05-04,,True
+CUST_000629,Standard,One year,954.03,2021-06-29,,True
+CUST_000630,Standard,One year,1867.0,2021-10-27,,True
+CUST_000631,Standard,Month-to-month,1490.33,2025-09-06,,True
+CUST_000632,Standard,Two year,1809.37,2022-10-22,,True
+CUST_000633,Standard,One year,1624.93,2024-07-13,,True
+CUST_000634,Standard,One year,5000.0,2026-02-03,,False
+CUST_000635,Standard,Month-to-month,1800.75,2024-04-14,,True
+CUST_000636,Standard,One year,5000.0,2024-06-13,,True
+CUST_000637,Standard,Month-to-month,1461.15,2026-05-04,,True
+CUST_000638,Standard,Two year,1159.38,2025-05-09,,True
+CUST_000639,Standard,Two year,1983.05,2024-06-13,,True
+CUST_000640,Standard,Month-to-month,704.15,2024-09-11,,True
+CUST_000641,Standard,One year,770.74,2025-02-08,,True
+CUST_000642,Standard,Two year,542.2,2020-07-04,,True
+CUST_000643,Standard,Two year,2690.28,2025-12-05,,True
+CUST_000644,Standard,One year,2377.14,2021-04-30,,True
+CUST_000645,Standard,Month-to-month,1040.25,2024-12-10,,True
+CUST_000646,Standard,One year,2001.13,2023-01-20,,True
+CUST_000647,Standard,Two year,1583.75,2025-11-05,,True
+CUST_000648,Standard,Two year,1140.79,2025-04-09,,True
+CUST_000649,Standard,Two year,2203.82,2025-09-06,,True
+CUST_000650,Standard,One year,3716.75,2025-06-08,,True
+CUST_000651,Standard,Month-to-month,1307.02,2025-10-06,,True
+CUST_000652,Standard,One year,1294.03,2023-02-19,,True
+CUST_000653,Standard,Month-to-month,2046.73,2025-11-05,,True
+CUST_000654,Standard,Month-to-month,444.89,2025-05-09,,True
+CUST_000655,Standard,Month-to-month,1216.38,2026-02-03,,True
+CUST_000656,Standard,Month-to-month,646.73,2021-03-31,,True
+CUST_000657,Standard,Two year,2474.82,2024-05-14,,True
+CUST_000658,Standard,One year,1855.82,2024-07-13,,True
+CUST_000659,Standard,One year,1508.67,2021-12-26,,True
+CUST_000660,Standard,Month-to-month,3901.7,2023-04-20,,True
+CUST_000661,Standard,Month-to-month,1230.45,2025-02-08,,True
+CUST_000662,Standard,One year,3799.29,2026-03-05,,True
+CUST_000663,Standard,One year,2898.24,2023-10-17,,True
+CUST_000664,Standard,Month-to-month,1183.9,2023-04-20,,True
+CUST_000665,Standard,One year,542.46,2026-03-05,,True
+CUST_000666,Standard,One year,740.03,2024-10-11,,True
+CUST_000667,Standard,Two year,1507.87,2025-02-08,,True
+CUST_000668,Standard,Month-to-month,1337.11,2024-05-14,,True
+CUST_000669,Standard,One year,1405.07,2022-02-24,,True
+CUST_000670,Standard,One year,4471.24,2025-06-08,,True
+CUST_000671,Standard,Two year,5000.0,2025-03-10,,True
+CUST_000672,Standard,Month-to-month,2267.26,2025-09-06,,True
+CUST_000673,Standard,Two year,2730.06,2025-02-08,,True
+CUST_000674,Standard,Month-to-month,445.3,2026-01-04,,False
+CUST_000675,Standard,Two year,2421.81,2025-12-05,,True
+CUST_000676,Standard,Month-to-month,3160.5,2025-12-05,,False
+CUST_000677,Standard,Month-to-month,3231.78,2025-10-06,,False
+CUST_000678,Standard,Month-to-month,3643.76,2026-02-03,,False
+CUST_000679,Standard,Two year,3044.91,2026-03-05,,True
+CUST_000680,Standard,Month-to-month,812.79,2020-07-04,,True
+CUST_000681,Standard,Month-to-month,1857.27,2026-05-04,,False
+CUST_000682,Standard,Two year,2042.39,2026-02-03,,True
+CUST_000683,Standard,Month-to-month,824.76,2025-09-06,,True
+CUST_000684,Standard,One year,2148.47,2025-06-08,,True
+CUST_000685,Standard,One year,937.86,2025-05-09,,True
+CUST_000686,Standard,One year,3060.64,2026-01-04,,True
+CUST_000687,Standard,Month-to-month,2950.08,2025-05-09,,True
+CUST_000688,Standard,Month-to-month,2574.71,2025-04-09,,True
+CUST_000689,Standard,Two year,1797.48,2026-02-03,,True
+CUST_000690,Standard,Month-to-month,1049.13,2025-09-06,,True
+CUST_000691,Standard,Month-to-month,1654.54,2024-11-10,,True
+CUST_000692,Standard,Two year,1398.68,2025-09-06,,True
+CUST_000693,Standard,One year,2315.42,2023-11-16,,True
+CUST_000694,Standard,Two year,4536.64,2025-02-08,,True
+CUST_000695,Standard,Two year,2298.89,2025-02-08,,True
+CUST_000696,Standard,Month-to-month,4568.86,2025-06-08,,False
+CUST_000697,Standard,Month-to-month,1656.36,2026-03-05,,False
+CUST_000698,Standard,Month-to-month,3418.53,2025-07-08,,True
+CUST_000699,Standard,Month-to-month,4361.52,2025-12-05,,True
+CUST_000700,Standard,Two year,512.87,2026-04-04,,True
+CUST_000701,Standard,Two year,1617.92,2020-07-04,,True
+CUST_000702,Standard,Month-to-month,1791.3,2024-12-10,,True
+CUST_000703,Standard,One year,2129.87,2025-03-10,,True
+CUST_000704,Standard,One year,2391.93,2024-09-11,,True
+CUST_000705,Standard,Month-to-month,2082.18,2023-07-19,,True
+CUST_000706,Standard,One year,1934.35,2023-05-20,,True
+CUST_000707,Standard,Month-to-month,1816.95,2025-07-08,,True
+CUST_000708,Standard,Month-to-month,1018.05,2022-09-22,,True
+CUST_000709,Standard,Month-to-month,2217.08,2026-01-04,,True
+CUST_000710,Standard,Month-to-month,2976.64,2024-08-12,,True
+CUST_000711,Standard,One year,1436.43,2025-08-07,,True
+CUST_000712,Standard,One year,5000.0,2024-03-15,,True
+CUST_000713,Standard,Month-to-month,1067.96,2026-01-04,,True
+CUST_000714,Standard,Month-to-month,1238.68,2020-12-31,,True
+CUST_000715,Standard,Month-to-month,2254.9,2021-10-27,,True
+CUST_000716,Standard,Month-to-month,2191.53,2026-05-04,,True
+CUST_000717,Standard,Two year,1612.35,2025-10-06,,True
+CUST_000718,Standard,One year,2609.76,2022-08-23,,True
+CUST_000719,Standard,Two year,1714.41,2026-05-04,,True
+CUST_000720,Standard,One year,1388.03,2024-07-13,,True
+CUST_000721,Standard,Month-to-month,2289.19,2024-11-10,,True
+CUST_000722,Standard,Month-to-month,4602.0,2023-02-19,,True
+CUST_000723,Standard,Month-to-month,5000.0,2025-09-06,,True
+CUST_000724,Standard,Month-to-month,1951.05,2025-12-05,,True
+CUST_000725,Standard,Month-to-month,727.3,2025-10-06,,True
+CUST_000726,Standard,Two year,3059.59,2025-01-09,,True
+CUST_000727,Standard,Two year,3878.18,2025-08-07,,True
+CUST_000728,Standard,Month-to-month,2184.91,2024-05-14,,True
+CUST_000729,Standard,Month-to-month,371.94,2023-06-19,,True
+CUST_000730,Standard,Two year,1437.52,2021-12-26,,True
+CUST_000731,Standard,One year,1500.49,2023-01-20,,True
+CUST_000732,Standard,Month-to-month,2606.43,2020-07-04,,True
+CUST_000733,Standard,One year,665.19,2024-03-15,,True
+CUST_000734,Standard,One year,1150.55,2021-12-26,,True
+CUST_000735,Standard,Month-to-month,2293.11,2024-09-11,,True
+CUST_000736,Standard,Month-to-month,5000.0,2025-08-07,,True
+CUST_000737,Standard,Two year,685.29,2023-08-18,,True
+CUST_000738,Standard,One year,3846.81,2026-02-03,,True
+CUST_000739,Standard,One year,2540.33,2023-02-19,,True
+CUST_000740,Standard,One year,2248.72,2022-07-24,,True
+CUST_000741,Standard,Month-to-month,3995.3,2025-06-08,,True
+CUST_000742,Standard,Month-to-month,3110.54,2025-04-09,,True
+CUST_000743,Standard,One year,777.12,2024-09-11,,True
+CUST_000744,Standard,Month-to-month,1480.46,2025-03-10,,True
+CUST_000745,Standard,Two year,1177.61,2025-10-06,,True
+CUST_000746,Standard,Month-to-month,2107.8,2023-06-19,,True
+CUST_000747,Standard,One year,1238.92,2023-08-18,,True
+CUST_000748,Standard,Two year,2917.36,2026-02-03,,True
+CUST_000749,Standard,Month-to-month,2689.0,2023-04-20,,True
+CUST_000750,Standard,Two year,3664.93,2024-01-15,,True
+CUST_000751,Standard,Month-to-month,1714.06,2026-04-04,,True
+CUST_000752,Standard,One year,2138.25,2024-11-10,,True
+CUST_000753,Standard,One year,2727.94,2024-06-13,,True
+CUST_000754,Standard,One year,1403.16,2024-03-15,,True
+CUST_000755,Standard,One year,2235.57,2026-03-05,,True
+CUST_000756,Standard,Two year,5000.0,2025-03-10,,True
+CUST_000757,Standard,Two year,688.16,2025-03-10,,True
+CUST_000758,Standard,Month-to-month,4210.3,2025-09-06,,False
+CUST_000759,Standard,Month-to-month,1597.02,2025-10-06,,True
+CUST_000760,Standard,Two year,1398.79,2025-02-08,,True
+CUST_000761,Standard,Month-to-month,2162.26,2025-07-08,,True
+CUST_000762,Standard,One year,1745.12,2026-01-04,,True
+CUST_000763,Standard,Month-to-month,2309.4,2023-11-16,,True
+CUST_000764,Standard,Month-to-month,2846.14,2025-12-05,,True
+CUST_000765,Standard,Two year,1488.77,2024-07-13,,True
+CUST_000766,Standard,One year,1844.01,2025-02-08,,True
+CUST_000767,Standard,Month-to-month,1082.9,2026-02-03,,False
+CUST_000768,Standard,One year,889.03,2025-11-05,,True
+CUST_000769,Standard,Month-to-month,2355.23,2026-01-04,,True
+CUST_000770,Standard,Month-to-month,1655.41,2025-03-10,,True
+CUST_000771,Standard,One year,856.75,2025-06-08,,True
+CUST_000772,Standard,Two year,4906.38,2025-05-09,,True
+CUST_000773,Standard,Month-to-month,1046.66,2026-05-04,,True
+CUST_000774,Standard,One year,2882.19,2025-07-08,,True
+CUST_000775,Standard,One year,2186.59,2022-10-22,,True
+CUST_000776,Standard,Month-to-month,4935.58,2025-09-06,,False
+CUST_000777,Standard,Month-to-month,1765.12,2025-05-09,,True
+CUST_000778,Standard,One year,2343.99,2024-08-12,,True
+CUST_000779,Standard,One year,1397.75,2024-11-10,,True
+CUST_000780,Standard,Month-to-month,3748.94,2025-10-06,,False
+CUST_000781,Standard,One year,4432.19,2025-11-05,,True
+CUST_000782,Standard,Month-to-month,4337.62,2026-03-05,,False
+CUST_000783,Standard,Month-to-month,2589.52,2026-03-05,,False
+CUST_000784,Standard,One year,1614.52,2022-11-21,,True
+CUST_000785,Standard,Two year,616.89,2025-06-08,,True
+CUST_000786,Standard,Month-to-month,1910.81,2024-10-11,,True
+CUST_000787,Standard,Two year,1046.99,2025-04-09,,True
+CUST_000788,Standard,Two year,768.58,2023-02-19,,True
+CUST_000789,Standard,Two year,3384.57,2026-01-04,,True
+CUST_000790,Standard,Month-to-month,438.45,2024-02-14,,True
+CUST_000791,Standard,Month-to-month,940.88,2023-11-16,,True
+CUST_000792,Standard,One year,583.74,2025-04-09,,True
+CUST_000793,Standard,One year,885.95,2026-04-04,,True
+CUST_000794,Standard,One year,1125.23,2021-06-29,,True
+CUST_000795,Standard,Month-to-month,5000.0,2023-10-17,,False
+CUST_000796,Standard,Two year,5000.0,2020-07-04,,True
+CUST_000797,Standard,One year,1620.45,2023-11-16,,True
+CUST_000798,Standard,Two year,1193.33,2022-04-25,,True
+CUST_000799,Standard,Month-to-month,2985.12,2026-03-05,,True
+CUST_000800,Standard,One year,3028.53,2023-11-16,,True
+CUST_000801,Standard,Two year,932.46,2022-10-22,,True
+CUST_000802,Standard,Month-to-month,1701.44,2025-04-09,,True
+CUST_000803,Standard,One year,2072.37,2025-07-08,,True
+CUST_000804,Standard,Two year,3752.43,2024-11-10,,True
+CUST_000805,Standard,Month-to-month,954.83,2026-02-03,,False
+CUST_000806,Standard,Two year,1585.59,2025-08-07,,True
+CUST_000807,Standard,Month-to-month,2576.3,2025-01-09,,True
+CUST_000808,Standard,Two year,2263.35,2025-07-08,,True
+CUST_000809,Standard,Month-to-month,2191.72,2025-12-05,,True
+CUST_000810,Standard,One year,2757.89,2025-05-09,,True
+CUST_000811,Standard,Month-to-month,1811.7,2026-02-03,,False
+CUST_000812,Standard,Month-to-month,1128.18,2025-11-05,,True
+CUST_000813,Standard,Two year,771.18,2025-11-05,,True
+CUST_000814,Standard,One year,1722.34,2020-07-04,,True
+CUST_000815,Standard,Month-to-month,2137.78,2025-06-08,,True
+CUST_000816,Standard,Two year,433.09,2024-10-11,,True
+CUST_000817,Standard,Month-to-month,1438.45,2026-01-04,,True
+CUST_000818,Standard,Month-to-month,2777.25,2023-12-16,,True
+CUST_000819,Standard,One year,1825.35,2024-05-14,,True
+CUST_000820,Standard,Two year,3981.9,2021-10-27,,True
+CUST_000821,Standard,One year,1207.37,2024-08-12,,True
+CUST_000822,Standard,Two year,638.5,2024-10-11,,True
+CUST_000823,Standard,One year,2239.79,2026-04-04,,True
+CUST_000824,Standard,Month-to-month,1641.5,2024-07-13,,True
+CUST_000825,Standard,Month-to-month,660.43,2025-02-08,,True
+CUST_000826,Standard,One year,2894.29,2020-07-04,,True
+CUST_000827,Standard,One year,2940.95,2024-03-15,,True
+CUST_000828,Standard,Two year,1219.51,2023-12-16,,True
+CUST_000829,Standard,One year,1709.98,2026-04-04,,True
+CUST_000830,Standard,Month-to-month,2861.28,2023-10-17,,True
+CUST_000831,Standard,Month-to-month,1566.98,2025-06-08,,True
+CUST_000832,Standard,Month-to-month,850.39,2021-12-26,,True
+CUST_000833,Standard,Month-to-month,1424.04,2026-04-04,,False
+CUST_000834,Standard,One year,5000.0,2026-03-05,,True
+CUST_000835,Standard,Month-to-month,865.73,2025-10-06,,True
+CUST_000836,Standard,One year,1039.63,2020-07-04,,True
+CUST_000837,Standard,Two year,2844.3,2025-11-05,,True
+CUST_000838,Standard,Two year,3553.1,2022-01-25,,True
+CUST_000839,Standard,Two year,1846.29,2023-01-20,,True
+CUST_000840,Standard,Two year,2857.06,2025-06-08,,True
+CUST_000841,Standard,One year,2479.99,2025-02-08,,True
+CUST_000842,Standard,One year,1543.47,2021-08-28,,True
+CUST_000843,Standard,Month-to-month,4302.33,2024-07-13,,True
+CUST_000844,Standard,Month-to-month,1163.26,2026-04-04,,False
+CUST_000845,Standard,Month-to-month,1750.58,2023-03-21,,True
+CUST_000846,Standard,Month-to-month,2841.96,2025-05-09,,True
+CUST_000847,Standard,Month-to-month,862.87,2023-10-17,,True
+CUST_000848,Standard,Month-to-month,2309.11,2022-06-24,,True
+CUST_000849,Standard,Two year,2437.49,2020-07-04,,True
+CUST_000850,Standard,Two year,1584.98,2024-09-11,,True
+CUST_000851,Standard,One year,1611.26,2024-07-13,,True
+CUST_000852,Standard,Two year,817.58,2021-07-29,,True
+CUST_000853,Standard,Month-to-month,5000.0,2022-11-21,,True
+CUST_000854,Standard,Month-to-month,1082.35,2025-10-06,,True
+CUST_000855,Standard,One year,2155.92,2024-02-14,,True
+CUST_000856,Standard,Month-to-month,762.58,2023-09-17,,True
+CUST_000857,Standard,Month-to-month,1629.6,2021-12-26,,True
+CUST_000858,Standard,Month-to-month,2827.58,2022-10-22,,True
+CUST_000859,Standard,Month-to-month,2248.26,2022-09-22,,True
+CUST_000860,Standard,Month-to-month,1064.92,2023-07-19,,True
+CUST_000861,Standard,Two year,462.97,2023-12-16,,True
+CUST_000862,Standard,Month-to-month,873.62,2020-07-04,,True
+CUST_000863,Standard,Two year,2387.16,2026-03-05,,True
+CUST_000864,Standard,Month-to-month,1657.98,2024-08-12,,True
+CUST_000865,Standard,Two year,1734.65,2023-01-20,,True
+CUST_000866,Standard,One year,3411.24,2022-11-21,,True
+CUST_000867,Standard,One year,845.29,2024-08-12,,True
+CUST_000868,Standard,One year,1155.7,2025-04-09,,True
+CUST_000869,Standard,Month-to-month,987.45,2024-05-14,,True
+CUST_000870,Standard,One year,911.3,2023-11-16,,True
+CUST_000871,Standard,Month-to-month,884.73,2024-04-14,,True
+CUST_000872,Standard,Month-to-month,1936.13,2026-03-05,,True
+CUST_000873,Standard,One year,1121.87,2024-03-15,,True
+CUST_000874,Standard,One year,1805.16,2025-08-07,,True
+CUST_000875,Standard,One year,1331.69,2025-11-05,,True
+CUST_000876,Standard,Month-to-month,3500.33,2022-05-25,,True
+CUST_000877,Standard,Two year,940.13,2026-05-04,,True
+CUST_000878,Standard,Two year,1373.07,2025-01-09,,True
+CUST_000879,Standard,Month-to-month,3847.26,2025-07-08,,False
+CUST_000880,Standard,Two year,2414.89,2026-02-03,,True
+CUST_000881,Standard,Two year,2283.65,2020-07-04,,True
+CUST_000882,Standard,Two year,2751.09,2023-02-19,,True
+CUST_000883,Standard,Month-to-month,953.26,2020-07-04,,True
+CUST_000884,Standard,Month-to-month,4296.45,2025-12-05,,True
+CUST_000885,Standard,Month-to-month,1820.23,2025-11-05,,True
+CUST_000886,Standard,One year,3535.91,2022-10-22,,True
+CUST_000887,Standard,Month-to-month,1405.78,2026-04-04,,False
+CUST_000888,Standard,Month-to-month,1376.23,2026-05-04,,True
+CUST_000889,Standard,Month-to-month,1743.48,2025-01-09,,True
+CUST_000890,Standard,Month-to-month,4033.02,2026-01-04,,False
+CUST_000891,Standard,Two year,1151.14,2026-02-03,,True
+CUST_000892,Standard,Month-to-month,1158.37,2024-03-15,,True
+CUST_000893,Standard,Month-to-month,2026.92,2022-01-25,,True
+CUST_000894,Standard,Month-to-month,3610.68,2020-07-04,,True
+CUST_000895,Standard,Two year,702.75,2025-11-05,,True
+CUST_000896,Standard,Month-to-month,2707.12,2025-07-08,,True
+CUST_000897,Standard,Two year,1621.78,2025-05-09,,True
+CUST_000898,Standard,Month-to-month,1171.84,2026-04-04,,False
+CUST_000899,Standard,One year,2680.38,2025-07-08,,True
+CUST_000900,Standard,One year,1261.47,2022-08-23,,True
+CUST_000901,Standard,One year,1861.04,2020-07-04,,True
+CUST_000902,Standard,Month-to-month,3854.21,2023-02-19,,True
+CUST_000903,Standard,Month-to-month,1264.89,2023-12-16,,False
+CUST_000904,Standard,Two year,2242.89,2026-05-04,,True
+CUST_000905,Standard,One year,2461.33,2026-04-04,,True
+CUST_000906,Standard,Month-to-month,4638.85,2026-03-05,,False
+CUST_000907,Standard,Month-to-month,3393.56,2025-05-09,,True
+CUST_000908,Standard,Month-to-month,3615.87,2025-10-06,,True
+CUST_000909,Standard,Month-to-month,790.47,2025-01-09,,True
+CUST_000910,Standard,Month-to-month,624.35,2024-04-14,,True
+CUST_000911,Standard,One year,3291.68,2025-12-05,,True
+CUST_000912,Standard,Month-to-month,3056.13,2025-06-08,,True
+CUST_000913,Standard,Month-to-month,1869.38,2025-09-06,,True
+CUST_000914,Standard,Month-to-month,1690.22,2026-04-04,,False
+CUST_000915,Standard,Month-to-month,2243.47,2025-03-10,,True
+CUST_000916,Standard,Month-to-month,2283.78,2023-09-17,,True
+CUST_000917,Standard,One year,1425.65,2025-04-09,,True
+CUST_000918,Standard,Month-to-month,1318.98,2022-09-22,,True
+CUST_000919,Standard,Month-to-month,1099.21,2021-06-29,,True
+CUST_000920,Standard,Month-to-month,966.4,2026-03-05,,False
+CUST_000921,Standard,Month-to-month,994.19,2023-04-20,,True
+CUST_000922,Standard,Two year,1714.07,2025-12-05,,True
+CUST_000923,Standard,Month-to-month,1454.87,2025-08-07,,True
+CUST_000924,Standard,Two year,1247.37,2023-11-16,,True
+CUST_000925,Standard,One year,2431.97,2025-05-09,,True
+CUST_000926,Standard,One year,3111.08,2024-01-15,,True
+CUST_000927,Standard,Two year,3582.58,2025-02-08,,True
+CUST_000928,Standard,One year,1024.89,2026-01-04,,True
+CUST_000929,Standard,Month-to-month,1389.01,2025-07-08,,True
+CUST_000930,Standard,Month-to-month,4232.18,2020-07-04,,True
+CUST_000931,Standard,One year,627.52,2026-01-04,,True
+CUST_000932,Standard,Month-to-month,5000.0,2026-02-03,,False
+CUST_000933,Standard,One year,2789.16,2024-03-15,,True
+CUST_000934,Standard,Month-to-month,2780.35,2025-08-07,,True
+CUST_000935,Standard,Month-to-month,683.73,2026-03-05,,False
+CUST_000936,Standard,Month-to-month,1043.53,2024-01-15,,True
+CUST_000937,Standard,Month-to-month,3352.09,2024-01-15,,False
+CUST_000938,Standard,Two year,3098.69,2025-01-09,,True
+CUST_000939,Standard,Month-to-month,1074.13,2026-02-03,,False
+CUST_000940,Standard,One year,2489.67,2020-07-04,,True
+CUST_000941,Standard,Month-to-month,3819.47,2024-02-14,,True
+CUST_000942,Standard,Two year,1629.68,2024-09-11,,True
+CUST_000943,Standard,Month-to-month,4958.09,2025-12-05,,True
+CUST_000944,Standard,Two year,1442.21,2025-01-09,,True
+CUST_000945,Standard,One year,2469.07,2020-07-04,,True
+CUST_000946,Standard,Two year,2772.51,2025-08-07,,True
+CUST_000947,Standard,Two year,1650.04,2023-05-20,,True
+CUST_000948,Standard,Month-to-month,5000.0,2023-01-20,,False
+CUST_000949,Standard,One year,4275.67,2024-05-14,,True
+CUST_000950,Standard,Month-to-month,1316.51,2021-10-27,,True
+CUST_000951,Standard,One year,379.08,2021-06-29,,True
+CUST_000952,Standard,Month-to-month,2360.82,2026-02-03,,False
+CUST_000953,Standard,Month-to-month,1122.09,2024-12-10,,True
+CUST_000954,Standard,One year,3310.67,2024-07-13,,True
+CUST_000955,Standard,Two year,2956.74,2025-07-08,,True
+CUST_000956,Standard,One year,1495.54,2025-08-07,,True
+CUST_000957,Standard,Month-to-month,5000.0,2025-02-08,,True
+CUST_000958,Standard,One year,1321.23,2025-02-08,,True
+CUST_000959,Standard,One year,926.79,2024-01-15,,True
+CUST_000960,Standard,One year,2028.34,2023-01-20,,True
+CUST_000961,Standard,Month-to-month,754.09,2026-04-04,,False
+CUST_000962,Standard,Month-to-month,1103.61,2023-10-17,,True
+CUST_000963,Standard,Two year,1593.31,2020-12-31,,True
+CUST_000964,Standard,One year,2227.76,2025-08-07,,True
+CUST_000965,Standard,One year,1235.09,2025-12-05,,True
+CUST_000966,Standard,Month-to-month,1173.09,2025-09-06,,True
+CUST_000967,Standard,Two year,5000.0,2022-07-24,,True
+CUST_000968,Standard,Two year,1694.35,2023-12-16,,True
+CUST_000969,Standard,One year,3712.15,2020-11-01,,True
+CUST_000970,Standard,Month-to-month,2048.35,2023-07-19,,True
+CUST_000971,Standard,Two year,2162.49,2023-12-16,,True
+CUST_000972,Standard,Month-to-month,1150.6,2023-09-17,,True
+CUST_000973,Standard,One year,3918.28,2024-02-14,,True
+CUST_000974,Standard,Month-to-month,964.53,2024-02-14,,True
+CUST_000975,Standard,One year,897.31,2026-05-04,,True
+CUST_000976,Standard,One year,5000.0,2025-11-05,,True
+CUST_000977,Standard,Month-to-month,3920.48,2026-01-04,,False
+CUST_000978,Standard,One year,1928.09,2024-01-15,,True
+CUST_000979,Standard,Two year,1217.3,2026-03-05,,True
+CUST_000980,Standard,Month-to-month,1050.87,2021-03-01,,True
+CUST_000981,Standard,Two year,1241.2,2024-12-10,,True
+CUST_000982,Standard,One year,1753.95,2025-04-09,,True
+CUST_000983,Standard,Two year,2040.08,2022-06-24,,True
+CUST_000984,Standard,Month-to-month,2560.73,2024-03-15,,True
+CUST_000985,Standard,Month-to-month,1303.58,2025-03-10,,True
+CUST_000986,Standard,One year,2813.49,2023-09-17,,True
+CUST_000987,Standard,One year,1278.86,2026-04-04,,True
+CUST_000988,Standard,Month-to-month,4347.99,2025-12-05,,True
+CUST_000989,Standard,Month-to-month,1959.65,2021-03-01,,True
+CUST_000990,Standard,One year,2726.91,2023-03-21,,True
+CUST_000991,Standard,Month-to-month,2106.58,2024-07-13,,True
+CUST_000992,Standard,Month-to-month,303.25,2025-09-06,,True
+CUST_000993,Standard,Month-to-month,620.71,2022-09-22,,True
+CUST_000994,Standard,Two year,1093.12,2025-03-10,,True
+CUST_000995,Standard,Two year,3596.8,2024-06-13,,True
+CUST_000996,Standard,Month-to-month,2292.72,2021-11-26,,True
+CUST_000997,Standard,Month-to-month,1835.71,2025-09-06,,True
+CUST_000998,Standard,One year,2067.47,2025-05-09,,True
+CUST_000999,Standard,Two year,1557.92,2022-02-24,,True
+CUST_001000,Standard,Two year,1412.44,2023-11-16,,True
+CUST_001001,Standard,Month-to-month,2113.99,2025-02-08,,True
+CUST_001002,Standard,Two year,2721.65,2026-02-03,,True
+CUST_001003,Standard,One year,1655.2,2025-07-08,,True
+CUST_001004,Standard,One year,2090.56,2025-10-06,,True
+CUST_001005,Standard,One year,2106.59,2024-04-14,,True
+CUST_001006,Standard,One year,5000.0,2025-03-10,,True
+CUST_001007,Standard,Month-to-month,2587.86,2025-09-06,,True
+CUST_001008,Standard,Month-to-month,590.73,2024-01-15,,True
+CUST_001009,Standard,One year,1287.98,2023-02-19,,True
+CUST_001010,Standard,Month-to-month,2210.76,2023-02-19,,True
+CUST_001011,Standard,Two year,817.05,2023-09-17,,True
+CUST_001012,Standard,One year,603.45,2026-05-04,,True
+CUST_001013,Standard,Month-to-month,1111.46,2024-08-12,,True
+CUST_001014,Standard,Two year,2825.95,2020-08-03,,True
+CUST_001015,Standard,One year,3593.64,2022-09-22,,True
+CUST_001016,Standard,One year,903.36,2025-04-09,,True
+CUST_001017,Standard,One year,2180.02,2024-03-15,,True
+CUST_001018,Standard,One year,1033.08,2024-10-11,,True
+CUST_001019,Standard,One year,1583.86,2022-04-25,,True
+CUST_001020,Standard,Month-to-month,4726.61,2026-05-04,,False
+CUST_001021,Standard,Month-to-month,1502.29,2025-11-05,,True
+CUST_001022,Standard,One year,898.98,2023-10-17,,True
+CUST_001023,Standard,One year,5000.0,2026-03-05,,True
+CUST_001024,Standard,One year,929.25,2025-12-05,,True
+CUST_001025,Standard,One year,547.67,2025-03-10,,True
+CUST_001026,Standard,Month-to-month,4729.07,2024-05-14,,False
+CUST_001027,Standard,Two year,1798.91,2022-06-24,,True
+CUST_001028,Standard,Month-to-month,863.75,2025-06-08,,True
+CUST_001029,Standard,Month-to-month,1806.54,2023-03-21,,True
+CUST_001030,Standard,Month-to-month,299.0,2026-03-05,,False
+CUST_001031,Standard,Month-to-month,1547.49,2024-07-13,,True
+CUST_001032,Standard,One year,2365.13,2025-04-09,,True
+CUST_001033,Standard,Month-to-month,1338.84,2026-04-04,,False
+CUST_001034,Standard,Month-to-month,1297.84,2025-08-07,,True
+CUST_001035,Standard,Two year,1609.77,2024-08-12,,True
+CUST_001036,Standard,Month-to-month,608.05,2022-09-22,,True
+CUST_001037,Standard,Month-to-month,1643.18,2020-07-04,,True
+CUST_001038,Standard,Two year,4111.45,2020-10-02,,True
+CUST_001039,Standard,Month-to-month,1979.5,2023-01-20,,True
+CUST_001040,Standard,Two year,2177.16,2024-11-10,,True
+CUST_001041,Standard,Month-to-month,733.48,2026-01-04,,False
+CUST_001042,Standard,Two year,2013.87,2026-05-04,,True
+CUST_001043,Standard,One year,1296.62,2025-11-05,,True
+CUST_001044,Standard,Month-to-month,5000.0,2023-08-18,,True
+CUST_001045,Standard,Month-to-month,724.5,2024-11-10,,True
+CUST_001046,Standard,Two year,3224.98,2026-05-04,,True
+CUST_001047,Standard,Month-to-month,993.52,2026-04-04,,False
+CUST_001048,Standard,One year,3299.81,2024-12-10,,True
+CUST_001049,Standard,One year,1865.89,2023-12-16,,True
+CUST_001050,Standard,Two year,2775.22,2026-01-04,,True
+CUST_001051,Standard,One year,1537.66,2023-06-19,,True
+CUST_001052,Standard,Month-to-month,1083.17,2025-10-06,,True
+CUST_001053,Standard,One year,1447.09,2023-08-18,,True
+CUST_001054,Standard,Two year,3747.86,2025-07-08,,True
+CUST_001055,Standard,Month-to-month,680.88,2024-12-10,,True
+CUST_001056,Standard,Two year,1531.1,2020-10-02,,True
+CUST_001057,Standard,Month-to-month,654.97,2024-02-14,,True
+CUST_001058,Standard,Two year,1772.2,2024-01-15,,True
+CUST_001059,Standard,Two year,1736.73,2021-09-27,,True
+CUST_001060,Standard,One year,1856.02,2024-08-12,,True
+CUST_001061,Standard,Two year,2174.92,2025-07-08,,True
+CUST_001062,Standard,Month-to-month,2215.05,2026-05-04,,False
+CUST_001063,Standard,Two year,1173.95,2025-11-05,,True
+CUST_001064,Standard,Month-to-month,904.74,2024-11-10,,True
+CUST_001065,Standard,One year,2959.42,2024-06-13,,True
+CUST_001066,Standard,Month-to-month,1860.63,2023-11-16,,True
+CUST_001067,Standard,One year,3902.24,2026-04-04,,True
+CUST_001068,Standard,Month-to-month,5000.0,2020-07-04,,True
+CUST_001069,Standard,Month-to-month,2644.91,2025-10-06,,True
+CUST_001070,Standard,Month-to-month,2935.55,2023-06-19,,True
+CUST_001071,Standard,Two year,531.37,2026-04-04,,True
+CUST_001072,Standard,One year,1125.07,2022-11-21,,True
+CUST_001073,Standard,Month-to-month,1932.48,2026-05-04,,False
+CUST_001074,Standard,One year,5000.0,2023-11-16,,True
+CUST_001075,Standard,Two year,1843.6,2024-07-13,,True
+CUST_001076,Standard,Month-to-month,1382.56,2024-09-11,,True
+CUST_001077,Standard,Month-to-month,916.02,2025-07-08,,False
+CUST_001078,Standard,One year,1330.88,2024-01-15,,True
+CUST_001079,Standard,Month-to-month,1721.01,2024-07-13,,True
+CUST_001080,Standard,Two year,1518.38,2026-04-04,,True
+CUST_001081,Standard,One year,1390.25,2025-10-06,,True
+CUST_001082,Standard,One year,920.82,2026-05-04,,True
+CUST_001083,Standard,Month-to-month,1206.45,2023-09-17,,True
+CUST_001084,Standard,Two year,2142.16,2025-02-08,,True
+CUST_001085,Standard,Month-to-month,2931.32,2025-07-08,,True
+CUST_001086,Standard,One year,5000.0,2026-04-04,,True
+CUST_001087,Standard,Month-to-month,836.7,2025-10-06,,True
+CUST_001088,Standard,Month-to-month,2233.49,2025-09-06,,True
+CUST_001089,Standard,Month-to-month,1862.41,2026-03-05,,False
+CUST_001090,Standard,One year,1428.07,2025-05-09,,True
+CUST_001091,Standard,One year,1329.81,2025-04-09,,True
+CUST_001092,Standard,Two year,535.37,2026-04-04,,True
+CUST_001093,Standard,One year,2875.81,2023-04-20,,True
+CUST_001094,Standard,Month-to-month,831.62,2026-03-05,,True
+CUST_001095,Standard,One year,3422.3,2026-05-04,,True
+CUST_001096,Standard,Month-to-month,1173.34,2026-02-03,,False
+CUST_001097,Standard,Month-to-month,2764.68,2024-02-14,,True
+CUST_001098,Standard,Two year,1974.52,2022-09-22,,True
+CUST_001099,Standard,Month-to-month,1041.29,2021-05-30,,True
+CUST_001100,Standard,Month-to-month,945.6,2020-07-04,,True
+CUST_001101,Standard,One year,3922.87,2023-04-20,,True
+CUST_001102,Standard,Month-to-month,2817.33,2023-04-20,,True
+CUST_001103,Standard,One year,3492.69,2024-01-15,,True
+CUST_001104,Standard,Month-to-month,2937.85,2022-10-22,,True
+CUST_001105,Standard,Month-to-month,1359.42,2020-07-04,,True
+CUST_001106,Standard,One year,1170.04,2021-11-26,,True
+CUST_001107,Standard,Two year,1823.53,2024-09-11,,True
+CUST_001108,Standard,Month-to-month,1490.57,2026-04-04,,False
+CUST_001109,Standard,Month-to-month,5000.0,2020-07-04,,False
+CUST_001110,Standard,One year,2787.63,2025-06-08,,True
+CUST_001111,Standard,Month-to-month,2441.38,2026-02-03,,False
+CUST_001112,Standard,Month-to-month,2159.56,2022-09-22,,True
+CUST_001113,Standard,Month-to-month,1556.12,2026-04-04,,False
+CUST_001114,Standard,Month-to-month,770.8,2023-03-21,,True
+CUST_001115,Standard,One year,901.56,2026-01-04,,True
+CUST_001116,Standard,Month-to-month,659.36,2025-01-09,,True
+CUST_001117,Standard,Month-to-month,4211.38,2023-04-20,,False
+CUST_001118,Standard,Month-to-month,4842.11,2025-09-06,,True
+CUST_001119,Standard,Month-to-month,2278.38,2025-08-07,,True
+CUST_001120,Standard,Two year,2667.49,2023-07-19,,True
+CUST_001121,Standard,Month-to-month,1079.33,2024-10-11,,True
+CUST_001122,Standard,One year,1775.19,2022-06-24,,True
+CUST_001123,Standard,Month-to-month,3668.67,2025-11-05,,True
+CUST_001124,Standard,Month-to-month,3886.37,2021-07-29,,False
+CUST_001125,Standard,Two year,1676.81,2023-06-19,,True
+CUST_001126,Standard,Month-to-month,2300.19,2020-07-04,,True
+CUST_001127,Standard,Month-to-month,1449.91,2026-02-03,,False
+CUST_001128,Standard,Month-to-month,2518.18,2024-03-15,,True
+CUST_001129,Standard,Month-to-month,1865.95,2025-05-09,,True
+CUST_001130,Standard,One year,5000.0,2021-05-30,,True
+CUST_001131,Standard,Two year,1097.09,2025-10-06,,True
+CUST_001132,Standard,Two year,1363.26,2025-05-09,,True
+CUST_001133,Standard,Month-to-month,1360.58,2026-04-04,,False
+CUST_001134,Standard,Month-to-month,2067.37,2025-03-10,,True
+CUST_001135,Standard,One year,588.74,2023-12-16,,True
+CUST_001136,Standard,Month-to-month,1571.4,2021-03-31,,True
+CUST_001137,Standard,Two year,947.15,2020-12-31,,True
+CUST_001138,Standard,Two year,3660.99,2026-05-04,,True
+CUST_001139,Standard,One year,2412.61,2022-07-24,,True
+CUST_001140,Standard,One year,929.87,2025-09-06,,True
+CUST_001141,Standard,Month-to-month,2134.45,2026-05-04,,False
+CUST_001142,Standard,Two year,1981.12,2025-11-05,,True
+CUST_001143,Standard,One year,1376.7,2026-05-04,,True
+CUST_001144,Standard,One year,1685.89,2021-06-29,,True
+CUST_001145,Standard,One year,1793.92,2024-12-10,,True
+CUST_001146,Standard,One year,611.52,2025-07-08,,True
+CUST_001147,Standard,Month-to-month,1750.65,2025-11-05,,True
+CUST_001148,Standard,Two year,1568.53,2025-10-06,,True
+CUST_001149,Standard,Month-to-month,1903.86,2020-07-04,,True
+CUST_001150,Standard,Two year,5000.0,2026-02-03,,True
+CUST_001151,Standard,One year,2214.71,2024-07-13,,True
+CUST_001152,Standard,Month-to-month,1392.62,2025-11-05,,True
+CUST_001153,Standard,Month-to-month,1412.14,2026-02-03,,False
+CUST_001154,Standard,Two year,1601.4,2023-12-16,,True
+CUST_001155,Standard,One year,1854.44,2021-03-01,,True
+CUST_001156,Standard,Month-to-month,1015.1,2025-08-07,,True
+CUST_001157,Standard,Two year,672.14,2026-05-04,,True
+CUST_001158,Standard,Month-to-month,3552.89,2026-04-04,,False
+CUST_001159,Standard,Two year,1366.42,2026-05-04,,True
+CUST_001160,Standard,Month-to-month,4382.91,2021-07-29,,True
+CUST_001161,Standard,Two year,1553.39,2026-05-04,,True
+CUST_001162,Standard,Two year,2673.28,2023-12-16,,True
+CUST_001163,Standard,One year,3274.54,2025-04-09,,True
+CUST_001164,Standard,One year,1676.16,2025-07-08,,True
+CUST_001165,Standard,Month-to-month,2768.32,2024-10-11,,True
+CUST_001166,Standard,One year,971.3,2025-10-06,,True
+CUST_001167,Standard,Month-to-month,2663.5,2023-10-17,,False
+CUST_001168,Standard,Two year,1297.51,2026-01-04,,True
+CUST_001169,Standard,Two year,3175.46,2026-05-04,,False
+CUST_001170,Standard,Month-to-month,5000.0,2024-05-14,,True
+CUST_001171,Standard,One year,1605.37,2024-06-13,,True
+CUST_001172,Standard,One year,934.33,2026-05-04,,True
+CUST_001173,Standard,Month-to-month,1401.35,2024-01-15,,True
+CUST_001174,Standard,Month-to-month,1393.2,2024-11-10,,True
+CUST_001175,Standard,Two year,2522.72,2025-11-05,,True
+CUST_001176,Standard,Two year,815.92,2021-05-30,,True
+CUST_001177,Standard,Month-to-month,1772.5,2025-05-09,,True
+CUST_001178,Standard,One year,1302.16,2026-01-04,,True
+CUST_001179,Standard,Month-to-month,667.91,2022-02-24,,True
+CUST_001180,Standard,Two year,4067.56,2024-03-15,,True
+CUST_001181,Standard,One year,1144.74,2025-12-05,,True
+CUST_001182,Standard,Two year,2534.85,2022-04-25,,True
+CUST_001183,Standard,Two year,900.22,2025-11-05,,True
+CUST_001184,Standard,One year,4709.91,2020-07-04,,True
+CUST_001185,Standard,Month-to-month,928.74,2023-11-16,,True
+CUST_001186,Standard,One year,2155.36,2024-11-10,,True
+CUST_001187,Standard,Month-to-month,2198.61,2025-09-06,,True
+CUST_001188,Standard,Month-to-month,1061.37,2026-05-04,,False
+CUST_001189,Standard,Two year,3412.01,2024-08-12,,True
+CUST_001190,Standard,One year,1632.78,2025-08-07,,True
+CUST_001191,Standard,Month-to-month,1836.93,2026-05-04,,False
+CUST_001192,Standard,Month-to-month,655.06,2025-04-09,,True
+CUST_001193,Standard,Two year,2270.38,2022-02-24,,True
+CUST_001194,Standard,Month-to-month,1486.54,2020-07-04,,True
+CUST_001195,Standard,One year,3569.66,2024-12-10,,True
+CUST_001196,Standard,Month-to-month,1531.91,2024-11-10,,True
+CUST_001197,Standard,Month-to-month,5000.0,2025-03-10,,True
+CUST_001198,Standard,One year,1394.64,2024-05-14,,True
+CUST_001199,Standard,Month-to-month,1692.91,2023-08-18,,True
+CUST_001200,Standard,Month-to-month,2080.56,2026-01-04,,False
+CUST_001201,Standard,One year,803.27,2025-10-06,,True
+CUST_001202,Standard,Month-to-month,4117.97,2022-09-22,,True
+CUST_001203,Standard,Month-to-month,1460.28,2026-05-04,,True
+CUST_001204,Standard,Two year,1756.72,2024-10-11,,True
+CUST_001205,Standard,Two year,1232.72,2020-11-01,,True
+CUST_001206,Standard,Two year,648.97,2025-09-06,,True
+CUST_001207,Standard,Month-to-month,1661.45,2020-07-04,,True
+CUST_001208,Standard,Month-to-month,3045.44,2024-02-14,,False
+CUST_001209,Standard,One year,630.58,2024-12-10,,True
+CUST_001210,Standard,Month-to-month,2323.73,2026-01-04,,True
+CUST_001211,Standard,Month-to-month,1088.6,2025-04-09,,True
+CUST_001212,Standard,One year,1939.22,2026-03-05,,True
+CUST_001213,Standard,Month-to-month,1348.87,2024-09-11,,True
+CUST_001214,Standard,Month-to-month,2069.12,2024-10-11,,True
+CUST_001215,Standard,Month-to-month,1465.83,2025-07-08,,True
+CUST_001216,Standard,Two year,2894.29,2023-02-19,,True
+CUST_001217,Standard,One year,928.18,2025-07-08,,True
+CUST_001218,Standard,Month-to-month,2108.97,2025-01-09,,True
+CUST_001219,Standard,Month-to-month,1597.42,2022-02-24,,True
+CUST_001220,Standard,One year,1183.42,2020-07-04,,True
+CUST_001221,Standard,One year,1704.36,2022-07-24,,True
+CUST_001222,Standard,Month-to-month,882.69,2024-09-11,,True
+CUST_001223,Standard,Month-to-month,2112.89,2026-05-04,,False
+CUST_001224,Standard,One year,2020.0,2025-12-05,,True
+CUST_001225,Standard,Month-to-month,511.14,2025-02-08,,True
+CUST_001226,Standard,Two year,1856.81,2025-08-07,,True
+CUST_001227,Standard,Month-to-month,2674.87,2022-02-24,,True
+CUST_001228,Standard,One year,786.95,2024-07-13,,True
+CUST_001229,Standard,Month-to-month,1817.23,2023-06-19,,True
+CUST_001230,Standard,Month-to-month,1663.15,2025-08-07,,True
+CUST_001231,Standard,Month-to-month,1832.14,2025-02-08,,True
+CUST_001232,Standard,Month-to-month,814.03,2021-06-29,,True
+CUST_001233,Standard,Two year,1623.38,2025-12-05,,True
+CUST_001234,Standard,One year,746.31,2023-11-16,,True
+CUST_001235,Standard,One year,1218.1,2024-04-14,,True
+CUST_001236,Standard,Two year,904.35,2024-10-11,,True
+CUST_001237,Standard,One year,2129.53,2025-12-05,,True
+CUST_001238,Standard,Two year,1238.35,2024-07-13,,True
+CUST_001239,Standard,Month-to-month,822.95,2024-02-14,,True
+CUST_001240,Standard,One year,1907.45,2025-03-10,,True
+CUST_001241,Standard,Month-to-month,930.22,2022-05-25,,True
+CUST_001242,Standard,Two year,1096.64,2023-01-20,,True
+CUST_001243,Standard,One year,2103.15,2023-06-19,,True
+CUST_001244,Standard,One year,1692.2,2026-01-04,,True
+CUST_001245,Standard,One year,1797.49,2022-08-23,,True
+CUST_001246,Standard,Month-to-month,3049.91,2025-11-05,,True
+CUST_001247,Standard,One year,1051.48,2023-08-18,,True
+CUST_001248,Standard,Month-to-month,1467.27,2022-01-25,,True
+CUST_001249,Standard,One year,2079.65,2024-10-11,,True
+CUST_001250,Standard,One year,1632.39,2020-07-04,,True
+CUST_001251,Standard,Month-to-month,371.51,2020-07-04,,True
+CUST_001252,Standard,Two year,1830.31,2023-06-19,,True
+CUST_001253,Standard,Month-to-month,1997.44,2025-05-09,,True
+CUST_001254,Standard,Month-to-month,2100.27,2025-09-06,,True
+CUST_001255,Standard,Month-to-month,2293.81,2026-01-04,,True
+CUST_001256,Standard,Month-to-month,1419.34,2022-10-22,,True
+CUST_001257,Standard,Month-to-month,1695.36,2026-04-04,,False
+CUST_001258,Standard,One year,1142.0,2026-01-04,,True
+CUST_001259,Standard,One year,3087.55,2026-02-03,,True
+CUST_001260,Standard,Month-to-month,2367.19,2025-05-09,,True
+CUST_001261,Standard,Two year,2028.6,2025-09-06,,True
+CUST_001262,Standard,One year,2734.09,2026-03-05,,True
+CUST_001263,Standard,Month-to-month,1320.05,2021-03-31,,True
+CUST_001264,Standard,One year,1182.48,2026-05-04,,True
+CUST_001265,Standard,Two year,5000.0,2024-08-12,,True
+CUST_001266,Standard,One year,1171.51,2023-11-16,,True
+CUST_001267,Standard,Two year,2669.14,2025-07-08,,True
+CUST_001268,Standard,Month-to-month,1922.2,2025-08-07,,True
+CUST_001269,Standard,Two year,4784.7,2025-12-05,,True
+CUST_001270,Standard,One year,544.12,2020-07-04,,True
+CUST_001271,Standard,One year,1464.81,2026-04-04,,True
+CUST_001272,Standard,Two year,3002.17,2024-11-10,,True
+CUST_001273,Standard,One year,1589.57,2025-11-05,,True
+CUST_001274,Standard,One year,3909.3,2025-09-06,,True
+CUST_001275,Standard,One year,1480.58,2026-03-05,,True
+CUST_001276,Standard,One year,2293.36,2022-10-22,,True
+CUST_001277,Standard,Two year,1631.25,2025-12-05,,True
+CUST_001278,Standard,One year,580.34,2024-10-11,,True
+CUST_001279,Standard,Month-to-month,966.78,2024-01-15,,True
+CUST_001280,Standard,One year,995.18,2025-08-07,,True
+CUST_001281,Standard,One year,5000.0,2025-07-08,,True
+CUST_001282,Standard,Month-to-month,933.66,2023-06-19,,True
+CUST_001283,Standard,Month-to-month,758.31,2025-02-08,,True
+CUST_001284,Standard,Month-to-month,1992.76,2024-08-12,,True
+CUST_001285,Standard,Month-to-month,3357.37,2022-05-25,,True
+CUST_001286,Standard,Month-to-month,2366.58,2024-03-15,,True
+CUST_001287,Standard,Month-to-month,1223.27,2026-03-05,,False
+CUST_001288,Standard,Two year,1446.69,2023-09-17,,True
+CUST_001289,Standard,Two year,1749.76,2025-12-05,,True
+CUST_001290,Standard,Month-to-month,1303.88,2026-01-04,,False
+CUST_001291,Standard,Two year,2254.05,2022-11-21,,True
+CUST_001292,Standard,One year,1265.86,2025-05-09,,True
+CUST_001293,Standard,One year,1270.35,2023-12-16,,True
+CUST_001294,Standard,One year,2070.18,2024-06-13,,True
+CUST_001295,Standard,One year,621.46,2025-08-07,,True
+CUST_001296,Standard,Two year,1234.21,2024-09-11,,True
+CUST_001297,Standard,One year,1469.25,2024-09-11,,True
+CUST_001298,Standard,One year,2545.53,2024-12-10,,True
+CUST_001299,Standard,Month-to-month,1737.09,2026-02-03,,False
+CUST_001300,Standard,Two year,4721.46,2026-02-03,,True
+CUST_001301,Standard,Two year,3477.89,2024-05-14,,True
+CUST_001302,Standard,One year,1748.68,2025-07-08,,True
+CUST_001303,Standard,One year,2790.32,2026-05-04,,True
+CUST_001304,Standard,Month-to-month,1438.22,2025-11-05,,True
+CUST_001305,Standard,Month-to-month,906.92,2022-05-25,,True
+CUST_001306,Standard,Month-to-month,2914.55,2023-03-21,,True
+CUST_001307,Standard,Month-to-month,900.65,2026-05-04,,True
+CUST_001308,Standard,One year,4857.91,2020-11-01,,True
+CUST_001309,Standard,Month-to-month,1496.81,2021-06-29,,True
+CUST_001310,Standard,Month-to-month,1259.94,2025-07-08,,True
+CUST_001311,Standard,Two year,4138.27,2023-05-20,,True
+CUST_001312,Standard,Month-to-month,1711.53,2023-02-19,,True
+CUST_001313,Standard,One year,1521.84,2024-01-15,,True
+CUST_001314,Standard,Month-to-month,1755.06,2020-07-04,,True
+CUST_001315,Standard,Month-to-month,5000.0,2024-09-11,,True
+CUST_001316,Standard,Month-to-month,2080.98,2025-12-05,,True
+CUST_001317,Standard,Month-to-month,3888.77,2024-10-11,,True
+CUST_001318,Standard,One year,2116.66,2021-11-26,,True
+CUST_001319,Standard,Two year,3175.2,2026-01-04,,True
+CUST_001320,Standard,One year,2160.13,2026-01-04,,True
+CUST_001321,Standard,Month-to-month,1295.68,2025-04-09,,True
+CUST_001322,Standard,Month-to-month,3649.94,2024-12-10,,True
+CUST_001323,Standard,Month-to-month,615.5,2023-11-16,,True
+CUST_001324,Standard,One year,1133.24,2025-06-08,,True
+CUST_001325,Standard,Month-to-month,509.43,2024-12-10,,True
+CUST_001326,Standard,One year,2364.38,2026-05-04,,True
+CUST_001327,Standard,Month-to-month,2654.01,2026-03-05,,False
+CUST_001328,Standard,Month-to-month,1999.54,2025-04-09,,True
+CUST_001329,Standard,Month-to-month,1178.46,2022-02-24,,True
+CUST_001330,Standard,Month-to-month,1700.09,2026-03-05,,False
+CUST_001331,Standard,Month-to-month,2142.12,2023-03-21,,True
+CUST_001332,Standard,One year,2086.29,2023-06-19,,True
+CUST_001333,Standard,Two year,799.13,2024-09-11,,True
+CUST_001334,Standard,One year,1031.59,2026-03-05,,True
+CUST_001335,Standard,One year,1938.85,2024-10-11,,True
+CUST_001336,Standard,Two year,1489.01,2025-05-09,,True
+CUST_001337,Standard,Month-to-month,2726.74,2021-08-28,,True
+CUST_001338,Standard,Month-to-month,3781.93,2023-04-20,,True
+CUST_001339,Standard,Month-to-month,1878.74,2023-08-18,,True
+CUST_001340,Standard,Two year,864.21,2024-07-13,,True
+CUST_001341,Standard,Month-to-month,1627.35,2025-11-05,,True
+CUST_001342,Standard,One year,2245.08,2022-02-24,,True
+CUST_001343,Standard,Two year,1441.76,2024-02-14,,True
+CUST_001344,Standard,Month-to-month,4459.56,2024-04-14,,True
+CUST_001345,Standard,Month-to-month,558.74,2025-01-09,,True
+CUST_001346,Standard,One year,2054.21,2024-09-11,,True
+CUST_001347,Standard,One year,773.73,2025-02-08,,True
+CUST_001348,Standard,Month-to-month,5000.0,2023-05-20,,False
+CUST_001349,Standard,Month-to-month,3615.46,2025-09-06,,False
+CUST_001350,Standard,Month-to-month,1699.42,2026-01-04,,True
+CUST_001351,Standard,Month-to-month,3020.52,2020-07-04,,True
+CUST_001352,Standard,One year,1730.95,2021-04-30,,True
+CUST_001353,Standard,One year,745.91,2023-01-20,,True
+CUST_001354,Standard,Two year,1849.15,2022-01-25,,True
+CUST_001355,Standard,Two year,2470.43,2022-12-21,,True
+CUST_001356,Standard,Month-to-month,3242.86,2021-12-26,,False
+CUST_001357,Standard,Month-to-month,1708.86,2023-01-20,,True
+CUST_001358,Standard,Month-to-month,1003.44,2025-09-06,,True
+CUST_001359,Standard,One year,2283.79,2026-01-04,,True
+CUST_001360,Standard,One year,1354.73,2023-07-19,,True
+CUST_001361,Standard,Month-to-month,3182.18,2026-02-03,,False
+CUST_001362,Standard,Month-to-month,5000.0,2024-03-15,,False
+CUST_001363,Standard,Month-to-month,1068.16,2020-07-04,,False
+CUST_001364,Standard,Two year,1297.98,2020-07-04,,True
+CUST_001365,Standard,Month-to-month,2122.82,2023-11-16,,True
+CUST_001366,Standard,Month-to-month,949.24,2025-02-08,,True
+CUST_001367,Standard,One year,1718.49,2024-07-13,,True
+CUST_001368,Standard,Month-to-month,1294.04,2022-09-22,,True
+CUST_001369,Standard,Month-to-month,1633.28,2025-10-06,,True
+CUST_001370,Standard,Month-to-month,1452.82,2026-03-05,,False
+CUST_001371,Standard,Month-to-month,3068.72,2024-04-14,,True
+CUST_001372,Standard,Month-to-month,1104.15,2026-01-04,,False
+CUST_001373,Standard,Two year,1683.54,2023-07-19,,True
+CUST_001374,Standard,One year,1354.13,2024-06-13,,True
+CUST_001375,Standard,Month-to-month,1217.94,2024-08-12,,True
+CUST_001376,Standard,Two year,458.25,2024-10-11,,True
+CUST_001377,Standard,One year,3392.04,2023-02-19,,True
+CUST_001378,Standard,One year,1080.1,2022-09-22,,True
+CUST_001379,Standard,Month-to-month,1584.03,2026-04-04,,True
+CUST_001380,Standard,Month-to-month,2229.19,2025-11-05,,True
+CUST_001381,Standard,Month-to-month,480.2,2021-11-26,,True
+CUST_001382,Standard,Month-to-month,3228.43,2020-07-04,,True
+CUST_001383,Standard,Two year,3178.03,2024-02-14,,True
+CUST_001384,Standard,One year,3230.99,2024-10-11,,True
+CUST_001385,Standard,One year,1811.08,2023-03-21,,True
+CUST_001386,Standard,Two year,1101.65,2026-03-05,,True
+CUST_001387,Standard,Month-to-month,1977.28,2026-02-03,,True
+CUST_001388,Standard,One year,1015.43,2024-10-11,,True
+CUST_001389,Standard,One year,3460.18,2025-02-08,,True
+CUST_001390,Standard,One year,1472.26,2026-01-04,,True
+CUST_001391,Standard,One year,3688.61,2025-07-08,,True
+CUST_001392,Standard,Month-to-month,3562.22,2025-09-06,,True
+CUST_001393,Standard,Month-to-month,1059.13,2024-07-13,,True
+CUST_001394,Standard,Month-to-month,3751.5,2026-03-05,,False
+CUST_001395,Standard,Two year,4210.33,2025-04-09,,True
+CUST_001396,Standard,Month-to-month,1951.36,2024-09-11,,True
+CUST_001397,Standard,Month-to-month,1399.23,2026-02-03,,False
+CUST_001398,Standard,One year,4655.55,2024-08-12,,True
+CUST_001399,Standard,One year,3514.23,2024-11-10,,True
+CUST_001400,Standard,Month-to-month,1490.71,2025-10-06,,True
+CUST_001401,Standard,One year,3129.13,2025-10-06,,True
+CUST_001402,Standard,Month-to-month,4984.49,2026-03-05,,False
+CUST_001403,Standard,Month-to-month,1270.45,2025-05-09,,True
+CUST_001404,Standard,Two year,448.96,2025-04-09,,True
+CUST_001405,Standard,One year,1987.95,2020-07-04,,True
+CUST_001406,Standard,One year,636.86,2020-07-04,,True
+CUST_001407,Standard,Month-to-month,892.4,2020-07-04,,True
+CUST_001408,Standard,Month-to-month,828.96,2024-03-15,,True
+CUST_001409,Standard,Month-to-month,1344.06,2023-07-19,,True
+CUST_001410,Standard,Two year,3371.52,2024-10-11,,True
+CUST_001411,Standard,One year,1112.6,2024-12-10,,True
+CUST_001412,Standard,One year,1934.87,2024-01-15,,True
+CUST_001413,Standard,One year,2424.04,2025-10-06,,True
+CUST_001414,Standard,One year,2698.47,2022-07-24,,True
+CUST_001415,Standard,Two year,2334.45,2025-02-08,,True
+CUST_001416,Standard,Month-to-month,1460.97,2023-10-17,,True
+CUST_001417,Standard,Month-to-month,2377.55,2024-01-15,,True
+CUST_001418,Standard,Two year,2383.2,2025-12-05,,True
+CUST_001419,Standard,Month-to-month,831.99,2026-01-04,,False
+CUST_001420,Standard,Month-to-month,1484.49,2025-11-05,,True
+CUST_001421,Standard,Month-to-month,1202.43,2026-04-04,,True
+CUST_001422,Standard,Month-to-month,4851.0,2024-01-15,,True
+CUST_001423,Standard,Month-to-month,2504.09,2026-04-04,,True
+CUST_001424,Standard,One year,3361.37,2021-01-30,,True
+CUST_001425,Standard,Month-to-month,5000.0,2025-01-09,,True
+CUST_001426,Standard,One year,2114.18,2026-04-04,,True
+CUST_001427,Standard,Two year,719.83,2023-11-16,,True
+CUST_001428,Standard,Two year,605.47,2024-06-13,,True
+CUST_001429,Standard,One year,593.85,2024-08-12,,True
+CUST_001430,Standard,One year,3613.13,2022-07-24,,True
+CUST_001431,Standard,Two year,3431.02,2026-03-05,,True
+CUST_001432,Standard,Month-to-month,861.53,2026-02-03,,True
+CUST_001433,Standard,Month-to-month,2633.22,2026-03-05,,True
+CUST_001434,Standard,One year,1540.18,2025-12-05,,True
+CUST_001435,Standard,One year,1658.67,2024-01-15,,True
+CUST_001436,Standard,Month-to-month,2306.92,2024-08-12,,True
+CUST_001437,Standard,Month-to-month,1656.66,2020-07-04,,True
+CUST_001438,Standard,Month-to-month,561.81,2021-08-28,,True
+CUST_001439,Standard,One year,4705.65,2023-03-21,,True
+CUST_001440,Standard,One year,657.76,2024-07-13,,True
+CUST_001441,Standard,Month-to-month,2472.59,2024-08-12,,True
+CUST_001442,Standard,Month-to-month,887.38,2023-01-20,,True
+CUST_001443,Standard,Two year,2959.19,2025-03-10,,True
+CUST_001444,Standard,One year,1991.08,2026-01-04,,True
+CUST_001445,Standard,One year,1091.39,2022-04-25,,True
+CUST_001446,Standard,One year,1353.57,2026-05-04,,True
+CUST_001447,Standard,One year,2367.34,2023-05-20,,True
+CUST_001448,Standard,Month-to-month,2321.58,2025-06-08,,True
+CUST_001449,Standard,Month-to-month,1233.56,2026-04-04,,False
+CUST_001450,Standard,One year,2113.66,2023-08-18,,True
+CUST_001451,Standard,Month-to-month,1651.51,2022-06-24,,True
+CUST_001452,Standard,Month-to-month,510.11,2023-06-19,,True
+CUST_001453,Standard,Month-to-month,3320.9,2020-12-01,,False
+CUST_001454,Standard,Month-to-month,1539.03,2025-10-06,,True
+CUST_001455,Standard,One year,1751.19,2023-12-16,,True
+CUST_001456,Standard,One year,1488.12,2024-05-14,,True
+CUST_001457,Standard,One year,2276.23,2024-06-13,,True
+CUST_001458,Standard,Month-to-month,2453.5,2025-09-06,,True
+CUST_001459,Standard,Month-to-month,1476.13,2022-06-24,,True
+CUST_001460,Standard,Month-to-month,3172.74,2025-02-08,,True
+CUST_001461,Standard,Two year,623.42,2020-07-04,,True
+CUST_001462,Standard,Two year,1686.86,2024-08-12,,True
+CUST_001463,Standard,One year,4931.9,2023-02-19,,True
+CUST_001464,Standard,Month-to-month,2160.04,2021-03-31,,True
+CUST_001465,Standard,Two year,2735.96,2025-02-08,,True
+CUST_001466,Standard,Month-to-month,1852.48,2023-01-20,,True
+CUST_001467,Standard,Month-to-month,2484.58,2022-04-25,,True
+CUST_001468,Standard,Two year,3306.05,2025-10-06,,True
+CUST_001469,Standard,Two year,1294.23,2021-09-27,,True
+CUST_001470,Standard,Month-to-month,3178.43,2024-12-10,,True
+CUST_001471,Standard,One year,1436.16,2025-09-06,,True
+CUST_001472,Standard,Month-to-month,1729.16,2020-09-02,,True
+CUST_001473,Standard,Month-to-month,4032.56,2026-02-03,,False
+CUST_001474,Standard,One year,1859.7,2024-10-11,,True
+CUST_001475,Standard,Month-to-month,2645.9,2025-12-05,,True
+CUST_001476,Standard,One year,3005.45,2022-09-22,,True
+CUST_001477,Standard,Month-to-month,1516.48,2021-04-30,,True
+CUST_001478,Standard,One year,3566.49,2025-03-10,,True
+CUST_001479,Standard,Month-to-month,1177.49,2024-02-14,,True
+CUST_001480,Standard,One year,2928.23,2024-08-12,,True
+CUST_001481,Standard,Month-to-month,2057.54,2021-03-31,,True
+CUST_001482,Standard,Two year,994.52,2025-11-05,,True
+CUST_001483,Standard,Month-to-month,2173.45,2025-04-09,,True
+CUST_001484,Standard,Month-to-month,1947.11,2025-10-06,,True
+CUST_001485,Standard,One year,3428.48,2024-03-15,,True
+CUST_001486,Standard,Month-to-month,2061.72,2026-03-05,,True
+CUST_001487,Standard,Month-to-month,1183.94,2023-01-20,,True
+CUST_001488,Standard,One year,3508.99,2025-06-08,,True
+CUST_001489,Standard,Two year,2120.98,2026-02-03,,True
+CUST_001490,Standard,Two year,1154.98,2025-08-07,,True
+CUST_001491,Standard,Two year,1097.03,2025-12-05,,True
+CUST_001492,Standard,Month-to-month,3157.69,2025-01-09,,True
+CUST_001493,Standard,One year,1629.87,2023-04-20,,True
+CUST_001494,Standard,One year,1858.02,2021-08-28,,True
+CUST_001495,Standard,Month-to-month,2685.1,2026-05-04,,False
+CUST_001496,Standard,Two year,1058.36,2026-04-04,,True
+CUST_001497,Standard,One year,2364.25,2026-03-05,,True
+CUST_001498,Standard,Month-to-month,5000.0,2024-09-11,,True
+CUST_001499,Standard,Month-to-month,2563.22,2024-06-13,,True
+CUST_001500,Standard,Month-to-month,4756.84,2025-01-09,,True
+CUST_001501,Standard,Two year,1008.68,2020-12-31,,True
+CUST_001502,Standard,Two year,4038.38,2022-05-25,,True
+CUST_001503,Standard,One year,1192.28,2023-11-16,,True
+CUST_001504,Standard,One year,2408.31,2022-11-21,,True
+CUST_001505,Standard,Two year,1349.19,2025-12-05,,True
+CUST_001506,Standard,Month-to-month,2411.6,2024-03-15,,True
+CUST_001507,Standard,Month-to-month,1104.7,2024-06-13,,True
+CUST_001508,Standard,One year,2235.24,2024-05-14,,True
+CUST_001509,Standard,One year,1558.25,2026-02-03,,True
+CUST_001510,Standard,One year,3866.55,2025-01-09,,True
+CUST_001511,Standard,Two year,3486.79,2024-09-11,,True
+CUST_001512,Standard,One year,3354.41,2022-01-25,,True
+CUST_001513,Standard,One year,5000.0,2025-02-08,,True
+CUST_001514,Standard,Month-to-month,1217.01,2025-07-08,,True
+CUST_001515,Standard,Month-to-month,988.68,2025-01-09,,True
+CUST_001516,Standard,Two year,1687.1,2025-05-09,,True
+CUST_001517,Standard,Month-to-month,1824.1,2024-04-14,,True
+CUST_001518,Standard,Two year,2077.06,2026-01-04,,True
+CUST_001519,Standard,One year,436.25,2025-02-08,,True
+CUST_001520,Standard,One year,1006.83,2025-05-09,,True
+CUST_001521,Standard,Month-to-month,3165.74,2026-04-04,,False
+CUST_001522,Standard,One year,2249.83,2022-11-21,,True
+CUST_001523,Standard,One year,2239.76,2025-11-05,,True
+CUST_001524,Standard,Two year,3543.69,2024-05-14,,True
+CUST_001525,Standard,Month-to-month,2398.93,2025-03-10,,True
+CUST_001526,Standard,One year,2108.0,2026-03-05,,True
+CUST_001527,Standard,Month-to-month,3109.05,2024-11-10,,True
+CUST_001528,Standard,Month-to-month,594.79,2023-04-20,,True
+CUST_001529,Standard,Month-to-month,2568.76,2024-02-14,,True
+CUST_001530,Standard,One year,1398.4,2025-09-06,,True
+CUST_001531,Standard,Month-to-month,2182.98,2025-11-05,,True
+CUST_001532,Standard,Month-to-month,2678.28,2026-01-04,,False
+CUST_001533,Standard,Month-to-month,1214.79,2021-08-28,,True
+CUST_001534,Standard,One year,1423.58,2025-11-05,,True
+CUST_001535,Standard,Month-to-month,1013.62,2026-04-04,,True
+CUST_001536,Standard,Month-to-month,624.9,2026-05-04,,False
+CUST_001537,Standard,Month-to-month,1135.53,2023-09-17,,True
+CUST_001538,Standard,Month-to-month,1480.73,2020-07-04,,True
+CUST_001539,Standard,One year,4307.29,2022-04-25,,True
+CUST_001540,Standard,Month-to-month,1578.08,2026-04-04,,True
+CUST_001541,Standard,One year,1559.04,2025-01-09,,True
+CUST_001542,Standard,Month-to-month,2383.14,2024-01-15,,True
+CUST_001543,Standard,Two year,5000.0,2025-05-09,,True
+CUST_001544,Standard,One year,1239.93,2025-04-09,,True
+CUST_001545,Standard,Month-to-month,1070.78,2025-08-07,,True
+CUST_001546,Standard,Month-to-month,1545.07,2023-11-16,,True
+CUST_001547,Standard,Month-to-month,1095.19,2026-03-05,,False
+CUST_001548,Standard,One year,1238.76,2023-05-20,,True
+CUST_001549,Standard,Month-to-month,1888.5,2023-11-16,,True
+CUST_001550,Standard,One year,859.66,2025-11-05,,True
+CUST_001551,Standard,One year,1441.82,2026-05-04,,True
+CUST_001552,Standard,One year,3838.98,2025-09-06,,True
+CUST_001553,Standard,Month-to-month,4227.5,2025-09-06,,True
+CUST_001554,Standard,One year,1533.6,2025-04-09,,True
+CUST_001555,Standard,Month-to-month,2210.61,2026-01-04,,False
+CUST_001556,Standard,Month-to-month,1406.78,2025-03-10,,True
+CUST_001557,Standard,One year,3169.32,2022-10-22,,True
+CUST_001558,Standard,One year,1167.99,2025-11-05,,True
+CUST_001559,Standard,Two year,1575.52,2026-05-04,,True
+CUST_001560,Standard,Month-to-month,418.81,2026-05-04,,False
+CUST_001561,Standard,One year,831.04,2023-12-16,,True
+CUST_001562,Standard,Month-to-month,641.26,2023-08-18,,True
+CUST_001563,Standard,Month-to-month,2126.98,2026-02-03,,False
+CUST_001564,Standard,Month-to-month,1904.5,2024-02-14,,True
+CUST_001565,Standard,Month-to-month,1360.76,2023-08-18,,True
+CUST_001566,Standard,Month-to-month,1663.79,2024-11-10,,True
+CUST_001567,Standard,Month-to-month,1525.41,2023-04-20,,True
+CUST_001568,Standard,One year,1089.32,2021-01-30,,True
+CUST_001569,Standard,One year,596.28,2026-01-04,,True
+CUST_001570,Standard,One year,2639.55,2025-02-08,,True
+CUST_001571,Standard,One year,1741.45,2022-05-25,,True
+CUST_001572,Standard,Month-to-month,2759.26,2025-09-06,,True
+CUST_001573,Standard,One year,1276.9,2022-09-22,,True
+CUST_001574,Standard,Two year,1059.92,2024-06-13,,True
+CUST_001575,Standard,Two year,2693.83,2025-12-05,,True
+CUST_001576,Standard,Month-to-month,2663.62,2025-02-08,,True
+CUST_001577,Standard,One year,4414.09,2023-09-17,,True
+CUST_001578,Standard,One year,1280.0,2024-09-11,,True
+CUST_001579,Standard,Two year,704.04,2025-12-05,,True
+CUST_001580,Standard,Two year,2286.15,2026-02-03,,True
+CUST_001581,Standard,One year,2275.05,2024-06-13,,True
+CUST_001582,Standard,One year,939.25,2024-04-14,,True
+CUST_001583,Standard,Month-to-month,695.65,2025-11-05,,True
+CUST_001584,Standard,Month-to-month,2419.58,2026-02-03,,True
+CUST_001585,Standard,Month-to-month,2652.54,2026-01-04,,True
+CUST_001586,Standard,One year,970.79,2025-08-07,,True
+CUST_001587,Standard,Two year,1392.76,2024-05-14,,True
+CUST_001588,Standard,Month-to-month,1742.89,2025-07-08,,True
+CUST_001589,Standard,Month-to-month,1705.97,2026-03-05,,False
+CUST_001590,Standard,One year,3920.57,2025-04-09,,True
+CUST_001591,Standard,Two year,3046.17,2024-10-11,,True
+CUST_001592,Standard,One year,3891.12,2022-11-21,,True
+CUST_001593,Standard,Month-to-month,1729.19,2023-02-19,,True
+CUST_001594,Standard,Two year,1767.35,2024-05-14,,True
+CUST_001595,Standard,One year,1701.52,2023-07-19,,True
+CUST_001596,Standard,One year,1513.78,2026-05-04,,True
+CUST_001597,Standard,Two year,1626.83,2024-02-14,,True
+CUST_001598,Standard,One year,1561.5,2024-07-13,,True
+CUST_001599,Standard,Month-to-month,1269.59,2022-04-25,,True
+CUST_001600,Standard,One year,3415.4,2020-10-02,,True
+CUST_001601,Standard,Two year,799.65,2024-03-15,,True
+CUST_001602,Standard,Two year,1575.4,2025-06-08,,True
+CUST_001603,Standard,Month-to-month,1704.86,2026-04-04,,True
+CUST_001604,Standard,One year,1746.82,2024-06-13,,True
+CUST_001605,Standard,Month-to-month,936.96,2021-09-27,,True
+CUST_001606,Standard,Month-to-month,1409.33,2025-04-09,,True
+CUST_001607,Standard,Two year,2345.03,2024-04-14,,True
+CUST_001608,Standard,One year,1020.29,2026-02-03,,True
+CUST_001609,Standard,One year,2420.26,2025-08-07,,True
+CUST_001610,Standard,Month-to-month,1288.13,2024-08-12,,True
+CUST_001611,Standard,Month-to-month,1194.72,2022-07-24,,True
+CUST_001612,Standard,Month-to-month,3130.92,2026-03-05,,False
+CUST_001613,Standard,Month-to-month,1581.54,2025-12-05,,True
+CUST_001614,Standard,Two year,5000.0,2022-07-24,,True
+CUST_001615,Standard,Month-to-month,1597.18,2022-08-23,,True
+CUST_001616,Standard,One year,3836.11,2020-07-04,,True
+CUST_001617,Standard,One year,1242.96,2025-08-07,,True
+CUST_001618,Standard,One year,1772.74,2025-04-09,,True
+CUST_001619,Standard,Two year,1886.7,2026-01-04,,True
+CUST_001620,Standard,Month-to-month,5000.0,2025-04-09,,True
+CUST_001621,Standard,Month-to-month,5000.0,2024-10-11,,True
+CUST_001622,Standard,Two year,1984.3,2025-10-06,,True
+CUST_001623,Standard,Month-to-month,808.29,2025-02-08,,True
+CUST_001624,Standard,Month-to-month,870.48,2025-09-06,,True
+CUST_001625,Standard,Month-to-month,1338.54,2024-10-11,,True
+CUST_001626,Standard,One year,1538.92,2024-12-10,,True
+CUST_001627,Standard,Month-to-month,1952.53,2025-06-08,,True
+CUST_001628,Standard,One year,831.1,2024-09-11,,True
+CUST_001629,Standard,Month-to-month,2058.9,2026-05-04,,True
+CUST_001630,Standard,One year,1397.44,2024-12-10,,True
+CUST_001631,Standard,Month-to-month,2154.35,2025-01-09,,True
+CUST_001632,Standard,One year,933.84,2024-11-10,,True
+CUST_001633,Standard,One year,2838.03,2026-04-04,,True
+CUST_001634,Standard,Month-to-month,5000.0,2025-11-05,,True
+CUST_001635,Standard,One year,1895.78,2026-04-04,,True
+CUST_001636,Standard,Month-to-month,2832.98,2026-01-04,,False
+CUST_001637,Standard,Month-to-month,765.91,2020-07-04,,True
+CUST_001638,Standard,Month-to-month,2683.97,2026-05-04,,False
+CUST_001639,Standard,One year,1478.16,2026-01-04,,True
+CUST_001640,Standard,One year,2034.97,2025-12-05,,True
+CUST_001641,Standard,Two year,2982.01,2025-09-06,,True
+CUST_001642,Standard,Month-to-month,2812.68,2024-08-12,,True
+CUST_001643,Standard,Month-to-month,2296.15,2024-09-11,,True
+CUST_001644,Standard,Two year,3348.95,2024-01-15,,True
+CUST_001645,Standard,Month-to-month,865.28,2025-07-08,,True
+CUST_001646,Standard,Two year,1883.81,2023-05-20,,True
+CUST_001647,Standard,One year,2380.06,2022-04-25,,True
+CUST_001648,Standard,Month-to-month,1447.36,2026-02-03,,True
+CUST_001649,Standard,One year,1272.7,2025-10-06,,True
+CUST_001650,Standard,Month-to-month,878.74,2025-02-08,,True
+CUST_001651,Standard,Month-to-month,1393.01,2026-03-05,,False
+CUST_001652,Standard,Two year,3672.69,2023-10-17,,True
+CUST_001653,Standard,One year,3164.97,2020-07-04,,True
+CUST_001654,Standard,Month-to-month,2983.24,2023-01-20,,True
+CUST_001655,Standard,One year,3568.53,2025-09-06,,True
+CUST_001656,Standard,Two year,1597.67,2024-07-13,,True
+CUST_001657,Standard,Month-to-month,1948.86,2023-04-20,,True
+CUST_001658,Standard,One year,1386.26,2025-11-05,,True
+CUST_001659,Standard,Two year,1762.3,2025-02-08,,True
+CUST_001660,Standard,Two year,816.02,2022-04-25,,True
+CUST_001661,Standard,One year,913.11,2025-09-06,,True
+CUST_001662,Standard,One year,2324.68,2023-04-20,,True
+CUST_001663,Standard,One year,1507.36,2023-09-17,,True
+CUST_001664,Standard,One year,2163.27,2021-04-30,,True
+CUST_001665,Standard,One year,1210.11,2025-08-07,,True
+CUST_001666,Standard,One year,1586.44,2024-11-10,,True
+CUST_001667,Standard,Two year,818.78,2024-12-10,,True
+CUST_001668,Standard,One year,1154.74,2021-01-30,,True
+CUST_001669,Standard,Two year,4260.17,2026-04-04,,False
+CUST_001670,Standard,Month-to-month,2385.4,2025-11-05,,True
+CUST_001671,Standard,Month-to-month,2781.22,2025-08-07,,True
+CUST_001672,Standard,Two year,3835.61,2024-09-11,,True
+CUST_001673,Standard,One year,2098.88,2023-07-19,,True
+CUST_001674,Standard,Month-to-month,1146.47,2025-07-08,,True
+CUST_001675,Standard,Month-to-month,1475.57,2026-01-04,,False
+CUST_001676,Standard,One year,2434.96,2025-08-07,,True
+CUST_001677,Standard,Month-to-month,1685.04,2024-07-13,,True
+CUST_001678,Standard,One year,4319.39,2025-12-05,,True
+CUST_001679,Standard,Two year,3075.61,2026-03-05,,True
+CUST_001680,Standard,Month-to-month,3390.93,2023-10-17,,False
+CUST_001681,Standard,Month-to-month,1424.31,2025-12-05,,True
+CUST_001682,Standard,Month-to-month,1882.86,2025-05-09,,True
+CUST_001683,Standard,One year,2117.6,2021-12-26,,True
+CUST_001684,Standard,One year,2994.99,2023-02-19,,True
+CUST_001685,Standard,Month-to-month,2431.73,2026-04-04,,False
+CUST_001686,Standard,Month-to-month,1417.05,2025-10-06,,True
+CUST_001687,Standard,Month-to-month,2616.63,2026-05-04,,False
+CUST_001688,Standard,One year,1099.52,2025-08-07,,True
+CUST_001689,Standard,Month-to-month,862.12,2022-09-22,,True
+CUST_001690,Standard,One year,2117.92,2021-11-26,,True
+CUST_001691,Standard,One year,5000.0,2024-04-14,,True
+CUST_001692,Standard,One year,3803.43,2025-11-05,,True
+CUST_001693,Standard,Two year,987.68,2024-09-11,,True
+CUST_001694,Standard,One year,2449.11,2025-11-05,,True
+CUST_001695,Standard,Month-to-month,2908.09,2025-10-06,,True
+CUST_001696,Standard,Month-to-month,3084.05,2026-02-03,,False
+CUST_001697,Standard,Month-to-month,1110.0,2025-10-06,,True
+CUST_001698,Standard,One year,2670.85,2025-12-05,,True
+CUST_001699,Standard,One year,1189.29,2023-10-17,,True
+CUST_001700,Standard,One year,1397.71,2026-01-04,,True
+CUST_001701,Standard,One year,1014.54,2026-05-04,,True
+CUST_001702,Standard,Month-to-month,931.83,2021-10-27,,True
+CUST_001703,Standard,One year,5000.0,2025-02-08,,True
+CUST_001704,Standard,Two year,2532.18,2026-02-03,,True
+CUST_001705,Standard,Month-to-month,2251.78,2026-05-04,,True
+CUST_001706,Standard,One year,1162.04,2024-09-11,,True
+CUST_001707,Standard,Two year,3294.43,2024-01-15,,True
+CUST_001708,Standard,One year,1198.07,2026-04-04,,True
+CUST_001709,Standard,Month-to-month,2590.05,2024-07-13,,True
+CUST_001710,Standard,Two year,2824.42,2022-09-22,,True
+CUST_001711,Standard,Month-to-month,2348.65,2024-11-10,,True
+CUST_001712,Standard,Month-to-month,583.97,2024-09-11,,True
+CUST_001713,Standard,One year,2078.04,2026-01-04,,True
+CUST_001714,Standard,Two year,647.22,2024-04-14,,True
+CUST_001715,Standard,Month-to-month,1456.06,2024-01-15,,True
+CUST_001716,Standard,One year,1114.63,2020-12-01,,True
+CUST_001717,Standard,One year,4285.98,2026-01-04,,True
+CUST_001718,Standard,Month-to-month,697.59,2025-11-05,,True
+CUST_001719,Standard,Two year,706.22,2025-02-08,,True
+CUST_001720,Standard,One year,3364.59,2023-03-21,,True
+CUST_001721,Standard,Month-to-month,962.78,2025-12-05,,True
+CUST_001722,Standard,Month-to-month,1242.88,2024-05-14,,True
+CUST_001723,Standard,Two year,1761.28,2020-07-04,,True
+CUST_001724,Standard,Month-to-month,1495.21,2025-05-09,,True
+CUST_001725,Standard,One year,903.25,2022-11-21,,True
+CUST_001726,Standard,Month-to-month,1811.77,2024-03-15,,True
+CUST_001727,Standard,Month-to-month,1276.34,2025-08-07,,True
+CUST_001728,Standard,One year,5000.0,2025-06-08,,True
+CUST_001729,Standard,Two year,1773.79,2024-11-10,,True
+CUST_001730,Standard,One year,4376.62,2025-08-07,,True
+CUST_001731,Standard,Two year,2211.22,2025-05-09,,True
+CUST_001732,Standard,Month-to-month,1251.59,2026-04-04,,True
+CUST_001733,Standard,Two year,1040.4,2025-12-05,,True
+CUST_001734,Standard,Two year,4223.38,2025-04-09,,True
+CUST_001735,Standard,One year,2398.38,2024-03-15,,True
+CUST_001736,Standard,Month-to-month,4088.3,2024-06-13,,False
+CUST_001737,Standard,Month-to-month,1561.32,2020-07-04,,True
+CUST_001738,Standard,Month-to-month,1276.89,2023-12-16,,True
+CUST_001739,Standard,One year,3364.89,2022-07-24,,True
+CUST_001740,Standard,Month-to-month,1475.08,2026-02-03,,False
+CUST_001741,Standard,One year,675.67,2023-04-20,,True
+CUST_001742,Standard,Two year,1601.77,2024-03-15,,True
+CUST_001743,Standard,One year,650.65,2022-02-24,,True
+CUST_001744,Standard,Month-to-month,2483.51,2023-05-20,,True
+CUST_001745,Standard,Month-to-month,3173.92,2024-12-10,,False
+CUST_001746,Standard,Month-to-month,437.18,2026-05-04,,False
+CUST_001747,Standard,One year,2578.89,2025-05-09,,True
+CUST_001748,Standard,Month-to-month,2674.8,2026-05-04,,True
+CUST_001749,Standard,Two year,2108.71,2025-06-08,,True
+CUST_001750,Standard,Month-to-month,1906.14,2022-11-21,,True
+CUST_001751,Standard,One year,1381.8,2024-10-11,,True
+CUST_001752,Standard,Two year,1493.83,2022-02-24,,True
+CUST_001753,Standard,One year,2451.33,2025-05-09,,True
+CUST_001754,Standard,One year,5000.0,2020-08-03,,True
+CUST_001755,Standard,One year,2952.19,2023-01-20,,True
+CUST_001756,Standard,Month-to-month,1587.58,2022-03-26,,True
+CUST_001757,Standard,One year,3863.23,2026-03-05,,True
+CUST_001758,Standard,Month-to-month,1355.34,2022-08-23,,True
+CUST_001759,Standard,Month-to-month,1550.31,2023-08-18,,True
+CUST_001760,Standard,Month-to-month,2781.44,2025-02-08,,True
+CUST_001761,Standard,Month-to-month,5000.0,2025-05-09,,True
+CUST_001762,Standard,One year,2444.59,2025-12-05,,True
+CUST_001763,Standard,Two year,4391.34,2023-10-17,,True
+CUST_001764,Standard,One year,891.83,2024-10-11,,True
+CUST_001765,Standard,Month-to-month,4907.31,2023-10-17,,False
+CUST_001766,Standard,Two year,1419.12,2026-05-04,,True
+CUST_001767,Standard,Month-to-month,5000.0,2023-08-18,,True
+CUST_001768,Standard,One year,4878.01,2025-05-09,,True
+CUST_001769,Standard,One year,5000.0,2026-05-04,,True
+CUST_001770,Standard,Month-to-month,1553.93,2020-07-04,,True
+CUST_001771,Standard,Month-to-month,2237.07,2025-04-09,,True
+CUST_001772,Standard,Month-to-month,3712.94,2025-09-06,,True
+CUST_001773,Standard,One year,1871.79,2020-07-04,,True
+CUST_001774,Standard,One year,1556.36,2025-08-07,,True
+CUST_001775,Standard,Month-to-month,1478.83,2025-12-05,,True
+CUST_001776,Standard,One year,3257.5,2024-06-13,,True
+CUST_001777,Standard,Month-to-month,1698.95,2021-06-29,,True
+CUST_001778,Standard,Two year,2025.38,2025-05-09,,True
+CUST_001779,Standard,Two year,1207.38,2023-06-19,,True
+CUST_001780,Standard,Two year,2590.54,2021-03-31,,True
+CUST_001781,Standard,Two year,2156.64,2024-11-10,,True
+CUST_001782,Standard,Month-to-month,1064.07,2022-07-24,,True
+CUST_001783,Standard,Month-to-month,3630.42,2025-12-05,,False
+CUST_001784,Standard,Two year,2239.26,2021-07-29,,True
+CUST_001785,Standard,Month-to-month,4519.83,2021-06-29,,True
+CUST_001786,Standard,Two year,1197.48,2026-01-04,,True
+CUST_001787,Standard,Month-to-month,1730.55,2024-05-14,,True
+CUST_001788,Standard,Two year,931.34,2026-04-04,,True
+CUST_001789,Standard,One year,1370.65,2022-03-26,,True
+CUST_001790,Standard,Month-to-month,2670.24,2021-08-28,,True
+CUST_001791,Standard,Month-to-month,1193.62,2020-07-04,,True
+CUST_001792,Standard,One year,1260.86,2025-10-06,,True
+CUST_001793,Standard,One year,964.47,2024-04-14,,True
+CUST_001794,Standard,Month-to-month,2818.17,2025-03-10,,True
+CUST_001795,Standard,Two year,1183.93,2024-11-10,,True
+CUST_001796,Standard,One year,2086.76,2026-01-04,,True
+CUST_001797,Standard,Month-to-month,2940.89,2023-09-17,,True
+CUST_001798,Standard,One year,4295.3,2025-01-09,,True
+CUST_001799,Standard,Month-to-month,1909.44,2026-02-03,,True
+CUST_001800,Standard,Month-to-month,3404.69,2024-10-11,,True
+CUST_001801,Standard,Month-to-month,1667.45,2022-06-24,,True
+CUST_001802,Standard,Month-to-month,1242.91,2025-03-10,,True
+CUST_001803,Standard,One year,2077.26,2023-05-20,,True
+CUST_001804,Standard,Two year,1807.36,2021-12-26,,True
+CUST_001805,Standard,Month-to-month,1296.96,2023-02-19,,True
+CUST_001806,Standard,One year,3630.81,2025-09-06,,True
+CUST_001807,Standard,Month-to-month,5000.0,2025-04-09,,False
+CUST_001808,Standard,One year,2692.05,2023-08-18,,True
+CUST_001809,Standard,One year,2211.16,2021-08-28,,True
+CUST_001810,Standard,One year,774.08,2024-06-13,,True
+CUST_001811,Standard,Month-to-month,1013.18,2026-03-05,,False
+CUST_001812,Standard,Two year,2542.3,2026-05-04,,True
+CUST_001813,Standard,Month-to-month,1231.92,2026-02-03,,True
+CUST_001814,Standard,One year,5000.0,2021-05-30,,True
+CUST_001815,Standard,One year,1880.9,2022-09-22,,True
+CUST_001816,Standard,Two year,4948.62,2025-03-10,,True
+CUST_001817,Standard,Month-to-month,828.64,2024-10-11,,True
+CUST_001818,Standard,One year,2247.77,2025-11-05,,True
+CUST_001819,Standard,Month-to-month,1141.26,2026-04-04,,False
+CUST_001820,Standard,One year,2970.43,2025-09-06,,True
+CUST_001821,Standard,Two year,2408.03,2025-06-08,,True
+CUST_001822,Standard,Two year,2849.14,2025-05-09,,True
+CUST_001823,Standard,One year,1514.51,2025-02-08,,True
+CUST_001824,Standard,Month-to-month,1086.47,2025-07-08,,True
+CUST_001825,Standard,One year,2929.98,2025-05-09,,True
+CUST_001826,Standard,Month-to-month,818.69,2022-04-25,,True
+CUST_001827,Standard,Month-to-month,799.09,2026-04-04,,False
+CUST_001828,Standard,One year,1536.13,2022-12-21,,True
+CUST_001829,Standard,One year,1553.4,2026-04-04,,True
+CUST_001830,Standard,One year,1895.28,2024-02-14,,True
+CUST_001831,Standard,Two year,1293.36,2021-01-30,,True
+CUST_001832,Standard,One year,584.57,2024-03-15,,True
+CUST_001833,Standard,One year,3220.06,2026-02-03,,True
+CUST_001834,Standard,Two year,2355.48,2024-01-15,,True
+CUST_001835,Standard,Two year,1148.28,2022-10-22,,True
+CUST_001836,Standard,Month-to-month,1179.9,2025-10-06,,True
+CUST_001837,Standard,Month-to-month,1571.31,2025-10-06,,True
+CUST_001838,Standard,Month-to-month,479.27,2024-11-10,,True
+CUST_001839,Standard,Month-to-month,3700.47,2025-12-05,,True
+CUST_001840,Standard,Month-to-month,5000.0,2024-10-11,,True
+CUST_001841,Standard,One year,1368.77,2025-11-05,,True
+CUST_001842,Standard,Month-to-month,1280.77,2025-12-05,,True
+CUST_001843,Standard,Month-to-month,1194.88,2025-03-10,,True
+CUST_001844,Standard,One year,1469.2,2022-01-25,,True
+CUST_001845,Standard,Month-to-month,690.07,2025-12-05,,True
+CUST_001846,Standard,Month-to-month,2774.09,2024-09-11,,True
+CUST_001847,Standard,One year,1077.77,2026-01-04,,True
+CUST_001848,Standard,Two year,2541.08,2020-07-04,,True
+CUST_001849,Standard,One year,1231.01,2020-07-04,,True
+CUST_001850,Standard,Month-to-month,2127.89,2024-06-13,,True
+CUST_001851,Standard,One year,3487.48,2020-07-04,,True
+CUST_001852,Standard,Two year,1351.15,2022-12-21,,True
+CUST_001853,Standard,Month-to-month,1431.56,2026-05-04,,False
+CUST_001854,Standard,Month-to-month,739.81,2021-05-30,,True
+CUST_001855,Standard,Two year,5000.0,2025-09-06,,True
+CUST_001856,Standard,One year,3992.17,2026-01-04,,True
+CUST_001857,Standard,One year,1099.93,2025-04-09,,True
+CUST_001858,Standard,Two year,3060.25,2022-05-25,,True
+CUST_001859,Standard,Month-to-month,1183.33,2020-07-04,,True
+CUST_001860,Standard,Month-to-month,1549.14,2025-12-05,,True
+CUST_001861,Standard,One year,2459.0,2026-04-04,,True
+CUST_001862,Standard,One year,440.22,2025-04-09,,True
+CUST_001863,Standard,Two year,2575.38,2024-12-10,,True
+CUST_001864,Standard,One year,2292.4,2025-07-08,,True
+CUST_001865,Standard,One year,1883.3,2024-12-10,,True
+CUST_001866,Standard,Month-to-month,1853.35,2026-03-05,,False
+CUST_001867,Standard,Two year,1035.3,2026-02-03,,True
+CUST_001868,Standard,Month-to-month,3632.7,2025-07-08,,False
+CUST_001869,Standard,One year,928.17,2025-09-06,,True
+CUST_001870,Standard,Two year,952.54,2024-11-10,,True
+CUST_001871,Standard,Month-to-month,985.44,2022-02-24,,True
+CUST_001872,Standard,Month-to-month,3299.07,2026-04-04,,False
+CUST_001873,Standard,One year,2095.13,2021-11-26,,True
+CUST_001874,Standard,One year,1461.31,2025-01-09,,True
+CUST_001875,Standard,Two year,1667.21,2021-10-27,,True
+CUST_001876,Standard,Month-to-month,3007.36,2021-10-27,,True
+CUST_001877,Standard,Month-to-month,2455.83,2025-02-08,,True
+CUST_001878,Standard,One year,1957.69,2020-12-31,,True
+CUST_001879,Standard,Month-to-month,1691.29,2022-03-26,,True
+CUST_001880,Standard,One year,830.31,2023-09-17,,True
+CUST_001881,Standard,One year,997.31,2025-06-08,,True
+CUST_001882,Standard,One year,2114.8,2024-05-14,,True
+CUST_001883,Standard,One year,911.81,2023-11-16,,True
+CUST_001884,Standard,Two year,1425.95,2025-04-09,,True
+CUST_001885,Standard,One year,1833.29,2024-11-10,,True
+CUST_001886,Standard,Two year,1033.04,2026-02-03,,True
+CUST_001887,Standard,Two year,1978.45,2025-05-09,,True
+CUST_001888,Standard,Month-to-month,4424.04,2023-06-19,,True
+CUST_001889,Standard,Two year,2363.68,2024-02-14,,True
+CUST_001890,Standard,One year,995.19,2020-07-04,,True
+CUST_001891,Standard,Two year,2694.17,2025-09-06,,True
+CUST_001892,Standard,One year,1736.83,2025-11-05,,True
+CUST_001893,Standard,One year,683.88,2025-03-10,,True
+CUST_001894,Standard,Month-to-month,5000.0,2023-03-21,,True
+CUST_001895,Standard,Month-to-month,5000.0,2024-11-10,,True
+CUST_001896,Standard,Month-to-month,1107.2,2024-12-10,,True
+CUST_001897,Standard,Month-to-month,1637.66,2024-07-13,,True
+CUST_001898,Standard,One year,830.97,2024-08-12,,True
+CUST_001899,Standard,One year,3309.71,2025-06-08,,True
+CUST_001900,Standard,One year,1379.02,2026-01-04,,True
+CUST_001901,Standard,Month-to-month,1607.89,2025-10-06,,True
+CUST_001902,Standard,Month-to-month,419.2,2026-03-05,,False
+CUST_001903,Standard,Month-to-month,891.42,2022-07-24,,True
+CUST_001904,Standard,Two year,491.72,2025-11-05,,True
+CUST_001905,Standard,One year,3185.37,2024-08-12,,True
+CUST_001906,Standard,One year,3687.97,2026-01-04,,True
+CUST_001907,Standard,Two year,5000.0,2025-02-08,,True
+CUST_001908,Standard,Month-to-month,1778.52,2025-12-05,,True
+CUST_001909,Standard,Two year,2156.96,2025-02-08,,True
+CUST_001910,Standard,Two year,1897.46,2025-05-09,,True
+CUST_001911,Standard,Month-to-month,5000.0,2026-04-04,,False
+CUST_001912,Standard,Month-to-month,1499.48,2026-02-03,,False
+CUST_001913,Standard,Month-to-month,1632.62,2025-10-06,,True
+CUST_001914,Standard,Month-to-month,3867.66,2023-08-18,,True
+CUST_001915,Standard,One year,1560.07,2026-02-03,,True
+CUST_001916,Standard,Month-to-month,5000.0,2025-10-06,,True
+CUST_001917,Standard,Month-to-month,1883.21,2025-07-08,,True
+CUST_001918,Standard,Month-to-month,776.57,2026-02-03,,True
+CUST_001919,Standard,One year,5000.0,2025-03-10,,True
+CUST_001920,Standard,Two year,1964.3,2024-02-14,,True
+CUST_001921,Standard,Month-to-month,827.57,2026-02-03,,True
+CUST_001922,Standard,Two year,1447.66,2024-04-14,,True
+CUST_001923,Standard,One year,2747.48,2025-07-08,,True
+CUST_001924,Standard,Month-to-month,1064.02,2025-03-10,,True
+CUST_001925,Standard,Month-to-month,1969.91,2025-06-08,,True
+CUST_001926,Standard,One year,5000.0,2025-09-06,,True
+CUST_001927,Standard,One year,4609.14,2024-09-11,,True
+CUST_001928,Standard,Two year,1257.88,2026-01-04,,True
+CUST_001929,Standard,Month-to-month,3009.2,2022-06-24,,True
+CUST_001930,Standard,One year,1366.35,2024-03-15,,True
+CUST_001931,Standard,Two year,1949.2,2020-07-04,,True
+CUST_001932,Standard,Month-to-month,1918.48,2022-02-24,,True
+CUST_001933,Standard,Two year,620.02,2025-10-06,,True
+CUST_001934,Standard,Month-to-month,1770.49,2023-08-18,,True
+CUST_001935,Standard,Month-to-month,570.43,2026-05-04,,False
+CUST_001936,Standard,Month-to-month,3650.52,2023-09-17,,False
+CUST_001937,Standard,Two year,2078.24,2021-11-26,,True
+CUST_001938,Standard,Month-to-month,1267.83,2023-01-20,,True
+CUST_001939,Standard,Two year,1157.15,2025-09-06,,True
+CUST_001940,Standard,One year,2798.76,2025-01-09,,True
+CUST_001941,Standard,One year,1031.1,2025-05-09,,True
+CUST_001942,Standard,Month-to-month,1544.25,2024-09-11,,True
+CUST_001943,Standard,Two year,996.85,2026-01-04,,True
+CUST_001944,Standard,One year,4942.48,2023-05-20,,True
+CUST_001945,Standard,Two year,1349.58,2024-11-10,,True
+CUST_001946,Standard,Month-to-month,855.29,2024-05-14,,True
+CUST_001947,Standard,Month-to-month,5000.0,2021-03-31,,True
+CUST_001948,Standard,Month-to-month,3579.69,2026-03-05,,False
+CUST_001949,Standard,One year,2586.68,2026-04-04,,True
+CUST_001950,Standard,Two year,915.07,2022-07-24,,True
+CUST_001951,Standard,One year,2353.11,2025-02-08,,True
+CUST_001952,Standard,Month-to-month,1100.68,2020-07-04,,True
+CUST_001953,Standard,Month-to-month,3205.97,2024-11-10,,True
+CUST_001954,Standard,Month-to-month,2428.62,2021-11-26,,True
+CUST_001955,Standard,Month-to-month,1103.52,2022-08-23,,True
+CUST_001956,Standard,Month-to-month,1231.84,2025-12-05,,True
+CUST_001957,Standard,Month-to-month,1936.65,2020-07-04,,True
+CUST_001958,Standard,Month-to-month,813.5,2025-02-08,,True
+CUST_001959,Standard,Month-to-month,875.85,2020-10-02,,True
+CUST_001960,Standard,Month-to-month,1786.96,2023-10-17,,True
+CUST_001961,Standard,Month-to-month,1780.98,2025-11-05,,True
+CUST_001962,Standard,Two year,710.76,2026-02-03,,True
+CUST_001963,Standard,Two year,2895.73,2026-04-04,,True
+CUST_001964,Standard,One year,830.61,2026-04-04,,True
+CUST_001965,Standard,Two year,1997.22,2023-03-21,,True
+CUST_001966,Standard,Two year,2672.63,2025-11-05,,True
+CUST_001967,Standard,One year,2317.09,2025-03-10,,True
+CUST_001968,Standard,Month-to-month,1290.23,2026-04-04,,False
+CUST_001969,Standard,One year,943.03,2026-01-04,,True
+CUST_001970,Standard,Month-to-month,921.7,2026-04-04,,False
+CUST_001971,Standard,Month-to-month,1802.81,2024-08-12,,True
+CUST_001972,Standard,Two year,2475.27,2026-02-03,,True
+CUST_001973,Standard,Month-to-month,1325.15,2024-09-11,,True
+CUST_001974,Standard,One year,2929.15,2025-03-10,,True
+CUST_001975,Standard,Month-to-month,1936.39,2024-11-10,,True
+CUST_001976,Standard,Month-to-month,1930.27,2024-04-14,,True
+CUST_001977,Standard,Month-to-month,2412.88,2025-03-10,,True
+CUST_001978,Standard,One year,1261.05,2025-08-07,,True
+CUST_001979,Standard,Two year,1331.92,2026-05-04,,True
+CUST_001980,Standard,One year,1678.94,2023-01-20,,True
+CUST_001981,Standard,Month-to-month,5000.0,2024-11-10,,False
+CUST_001982,Standard,Month-to-month,4445.58,2026-01-04,,False
+CUST_001983,Standard,Month-to-month,924.9,2024-04-14,,True
+CUST_001984,Standard,Two year,5000.0,2025-07-08,,True
+CUST_001985,Standard,Month-to-month,1272.2,2024-10-11,,True
+CUST_001986,Standard,Month-to-month,1724.35,2025-09-06,,True
+CUST_001987,Standard,Month-to-month,1106.54,2025-02-08,,True
+CUST_001988,Standard,Two year,1760.25,2025-05-09,,True
+CUST_001989,Standard,Two year,2131.63,2025-02-08,,True
+CUST_001990,Standard,One year,2858.18,2025-05-09,,True
+CUST_001991,Standard,Month-to-month,1139.69,2024-11-10,,True
+CUST_001992,Standard,Month-to-month,3083.57,2025-10-06,,False
+CUST_001993,Standard,Month-to-month,1771.75,2025-11-05,,True
+CUST_001994,Standard,Month-to-month,3343.79,2020-12-31,,True
+CUST_001995,Standard,Month-to-month,1827.41,2020-10-02,,True
+CUST_001996,Standard,Two year,2122.39,2024-10-11,,True
+CUST_001997,Standard,One year,968.32,2026-01-04,,True
+CUST_001998,Standard,Month-to-month,1297.23,2026-04-04,,False
+CUST_001999,Standard,Month-to-month,1165.55,2024-04-14,,True
+CUST_002000,Standard,Month-to-month,1804.47,2025-12-05,,True

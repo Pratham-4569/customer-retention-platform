@@ -1,0 +1,17 @@
+feature,mean_abs_shap,driver_label
+complaint_count,5.9153757,Poor Service Experience
+avg_satisfaction,1.1303308,Low Satisfaction
+ticket_count,0.062549666,High Support Volume
+total_revenue,0.015895573,Low Revenue Contribution
+tenure_months,0.0126056485,Short Tenure
+monthly_charges,0.011140781,Price Increase
+age,0.0,Age
+txn_count,0.0,Low Usage
+late_payments,0.0,Payment Issues
+avg_payment,0.0,Avg Payment
+campaigns_received,0.0,Campaigns Received
+response_rate,0.0,Low Marketing Engagement
+acceptance_rate,0.0,Offer Rejection
+recency,0.0,Low Recent Activity
+frequency,0.0,Low Purchase Frequency
+monetary,0.0,Low Monetary Value

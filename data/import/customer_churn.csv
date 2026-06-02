@@ -1,0 +1,2001 @@
+customerID,gender,tenure,MonthlyCharges,Contract,InternetService,Churn
+CUST_000001,Male,5,2816.02,Month-to-month,Basic,No
+CUST_000002,Female,36,5000.0,Month-to-month,Standard,No
+CUST_000003,Male,1,5000.0,One year,Basic,No
+CUST_000004,Male,29,1929.91,Two year,Standard,No
+CUST_000005,Female,2,708.87,Month-to-month,Premium,Yes
+CUST_000006,Male,5,1666.65,Month-to-month,Premium,No
+CUST_000007,Male,25,1673.97,One year,Premium,No
+CUST_000008,Male,38,1794.81,One year,Basic,No
+CUST_000009,Male,32,818.82,Two year,Enterprise,No
+CUST_000010,Male,4,2252.87,Month-to-month,Basic,Yes
+CUST_000011,Male,12,4851.2,Month-to-month,Basic,No
+CUST_000012,Male,5,1143.72,Month-to-month,Standard,Yes
+CUST_000013,Female,7,2822.61,One year,Standard,No
+CUST_000014,Male,29,679.03,Month-to-month,Standard,No
+CUST_000015,Male,22,1823.22,Two year,Basic,No
+CUST_000016,Other,11,1450.72,One year,Enterprise,No
+CUST_000017,Male,14,2076.2,Two year,Premium,No
+CUST_000018,Female,25,1525.4,Month-to-month,Premium,No
+CUST_000019,Male,28,3263.62,One year,Enterprise,No
+CUST_000020,Other,5,896.65,Month-to-month,Enterprise,Yes
+CUST_000021,Male,15,3505.89,Month-to-month,Standard,Yes
+CUST_000022,Male,2,695.87,Month-to-month,Premium,No
+CUST_000023,Female,4,2051.53,One year,Premium,No
+CUST_000024,Male,3,794.87,Month-to-month,Standard,Yes
+CUST_000025,Male,36,4886.31,Month-to-month,Premium,No
+CUST_000026,Female,24,2039.91,Two year,Basic,No
+CUST_000027,Female,3,5000.0,One year,Premium,No
+CUST_000028,Male,23,2721.06,Month-to-month,Premium,No
+CUST_000029,Female,16,3125.74,Two year,Basic,No
+CUST_000030,Female,16,1416.97,Month-to-month,Enterprise,No
+CUST_000031,Male,11,1003.7,One year,Premium,No
+CUST_000032,Female,7,1583.27,One year,Enterprise,No
+CUST_000033,Female,33,1460.91,Two year,Basic,No
+CUST_000034,Female,33,2238.81,One year,Basic,No
+CUST_000035,Female,5,1381.56,One year,Standard,No
+CUST_000036,Female,9,2247.43,One year,Premium,No
+CUST_000037,Female,18,2560.04,One year,Basic,No
+CUST_000038,Male,2,1336.91,Two year,Premium,No
+CUST_000039,Female,1,1417.46,Month-to-month,Enterprise,Yes
+CUST_000040,Female,43,2025.86,Month-to-month,Standard,No
+CUST_000041,Female,11,2000.58,Month-to-month,Premium,No
+CUST_000042,Male,5,1418.66,Two year,Premium,No
+CUST_000043,Other,16,1949.74,Month-to-month,Standard,No
+CUST_000044,Female,14,2822.14,One year,Standard,No
+CUST_000045,Female,24,5000.0,Month-to-month,Basic,No
+CUST_000046,Female,54,3012.54,Two year,Standard,No
+CUST_000047,Female,23,1183.09,One year,Premium,No
+CUST_000048,Female,5,1103.83,Month-to-month,Premium,Yes
+CUST_000049,Female,35,771.84,Month-to-month,Standard,No
+CUST_000050,Male,4,1598.86,Month-to-month,Basic,Yes
+CUST_000051,Male,17,2749.84,Two year,Basic,No
+CUST_000052,Female,2,814.86,Month-to-month,Enterprise,Yes
+CUST_000053,Male,3,4934.82,Month-to-month,Premium,Yes
+CUST_000054,Male,13,1856.17,One year,Standard,No
+CUST_000055,Male,12,2866.67,One year,Standard,No
+CUST_000056,Female,8,1529.39,Month-to-month,Basic,No
+CUST_000057,Male,11,4644.06,Month-to-month,Enterprise,No
+CUST_000058,Female,23,2324.64,Two year,Standard,No
+CUST_000059,Female,36,1163.86,One year,Premium,No
+CUST_000060,Male,39,5000.0,Month-to-month,Standard,Yes
+CUST_000061,Male,20,1457.13,One year,Standard,No
+CUST_000062,Female,38,4074.13,One year,Basic,No
+CUST_000063,Female,19,1109.73,Month-to-month,Premium,No
+CUST_000064,Male,11,1855.39,Two year,Basic,No
+CUST_000065,Male,21,1508.59,One year,Standard,No
+CUST_000066,Female,25,844.21,One year,Premium,No
+CUST_000067,Male,14,575.01,One year,Basic,No
+CUST_000068,Female,8,904.5,Month-to-month,Premium,No
+CUST_000069,Female,72,2599.66,Two year,Standard,No
+CUST_000070,Male,43,1738.35,Month-to-month,Basic,No
+CUST_000071,Female,3,1420.56,One year,Basic,No
+CUST_000072,Female,22,2448.8,Month-to-month,Premium,No
+CUST_000073,Male,42,1195.86,One year,Premium,No
+CUST_000074,Other,40,1121.77,One year,Standard,No
+CUST_000075,Female,65,1695.25,One year,Standard,No
+CUST_000076,Male,72,2909.99,Month-to-month,Standard,No
+CUST_000077,Male,2,1424.24,Month-to-month,Enterprise,Yes
+CUST_000078,Male,3,2056.86,One year,Basic,No
+CUST_000079,Male,29,2799.67,Month-to-month,Premium,No
+CUST_000080,Male,20,906.78,One year,Standard,No
+CUST_000081,Male,10,1203.29,Month-to-month,Standard,Yes
+CUST_000082,Male,16,1432.24,One year,Basic,No
+CUST_000083,Male,8,1512.34,Month-to-month,Basic,No
+CUST_000084,Male,9,4776.22,Two year,Premium,No
+CUST_000085,Female,14,648.8,Two year,Standard,No
+CUST_000086,Male,3,1090.42,Two year,Enterprise,No
+CUST_000087,Female,26,1004.95,One year,Standard,No
+CUST_000088,Female,72,1238.91,Month-to-month,Basic,No
+CUST_000089,Male,11,485.59,One year,Premium,No
+CUST_000090,Female,5,1346.09,One year,Basic,No
+CUST_000091,Female,34,2371.39,Month-to-month,Standard,No
+CUST_000092,Female,3,2955.08,Month-to-month,Basic,Yes
+CUST_000093,Male,72,4053.07,One year,Standard,No
+CUST_000094,Male,56,1015.04,Two year,Basic,No
+CUST_000095,Female,11,2450.9,Month-to-month,Standard,No
+CUST_000096,Male,15,768.16,Month-to-month,Basic,No
+CUST_000097,Female,9,3282.2,Two year,Premium,No
+CUST_000098,Female,26,4906.12,One year,Premium,No
+CUST_000099,Female,1,955.37,One year,Standard,No
+CUST_000100,Male,16,2181.11,Month-to-month,Standard,No
+CUST_000101,Male,72,2822.33,One year,Standard,No
+CUST_000102,Female,4,567.64,One year,Standard,No
+CUST_000103,Male,21,1449.01,Month-to-month,Premium,No
+CUST_000104,Male,23,1281.81,Month-to-month,Premium,No
+CUST_000105,Female,2,1230.72,Two year,Premium,No
+CUST_000106,Male,3,734.89,One year,Standard,No
+CUST_000107,Male,1,3771.7,Two year,Standard,No
+CUST_000108,Male,46,3885.42,Month-to-month,Standard,No
+CUST_000109,Female,1,3623.39,Two year,Basic,Yes
+CUST_000110,Male,51,5000.0,Month-to-month,Standard,No
+CUST_000111,Female,17,2075.47,One year,Premium,No
+CUST_000112,Female,10,1267.84,One year,Standard,No
+CUST_000113,Female,1,2704.95,One year,Standard,No
+CUST_000114,Male,2,1671.45,Month-to-month,Standard,Yes
+CUST_000115,Male,12,1870.48,Two year,Basic,No
+CUST_000116,Male,27,3897.65,Month-to-month,Enterprise,No
+CUST_000117,Female,25,1607.65,Two year,Standard,No
+CUST_000118,Female,72,2269.47,One year,Standard,No
+CUST_000119,Female,6,2449.2,Month-to-month,Premium,No
+CUST_000120,Female,44,1656.93,Month-to-month,Standard,No
+CUST_000121,Female,72,3497.11,Month-to-month,Standard,No
+CUST_000122,Female,7,2755.99,Month-to-month,Premium,No
+CUST_000123,Female,11,5000.0,Month-to-month,Premium,No
+CUST_000124,Male,52,682.52,One year,Basic,No
+CUST_000125,Male,27,1529.62,Two year,Basic,No
+CUST_000126,Male,13,1346.23,Month-to-month,Premium,No
+CUST_000127,Male,4,1329.98,Month-to-month,Basic,No
+CUST_000128,Female,3,2817.51,Month-to-month,Premium,Yes
+CUST_000129,Female,21,953.64,Month-to-month,Premium,No
+CUST_000130,Male,50,678.02,Month-to-month,Basic,No
+CUST_000131,Male,15,4275.96,One year,Basic,No
+CUST_000132,Male,3,1588.47,One year,Standard,No
+CUST_000133,Male,6,433.96,Two year,Standard,No
+CUST_000134,Female,8,716.05,Month-to-month,Enterprise,No
+CUST_000135,Male,64,1987.52,Month-to-month,Premium,No
+CUST_000136,Male,72,3718.81,One year,Basic,No
+CUST_000137,Male,23,1243.33,Two year,Basic,No
+CUST_000138,Female,24,1336.05,Month-to-month,Premium,No
+CUST_000139,Male,19,2277.79,Month-to-month,Basic,No
+CUST_000140,Male,26,4544.34,Month-to-month,Standard,No
+CUST_000141,Female,18,1340.81,Month-to-month,Basic,No
+CUST_000142,Male,13,886.14,One year,Basic,No
+CUST_000143,Male,1,2580.45,One year,Premium,No
+CUST_000144,Female,1,2783.6,Month-to-month,Enterprise,Yes
+CUST_000145,Female,15,1260.04,Two year,Standard,No
+CUST_000146,Female,20,2090.34,Month-to-month,Enterprise,No
+CUST_000147,Male,51,2487.42,Two year,Basic,No
+CUST_000148,Female,4,2217.25,Month-to-month,Standard,Yes
+CUST_000149,Female,23,1846.96,Month-to-month,Enterprise,No
+CUST_000150,Female,7,808.66,One year,Standard,No
+CUST_000151,Female,13,3690.57,One year,Premium,No
+CUST_000152,Female,10,3484.97,One year,Enterprise,No
+CUST_000153,Male,59,2487.92,Two year,Enterprise,No
+CUST_000154,Female,1,2990.52,Two year,Premium,No
+CUST_000155,Female,9,1185.34,One year,Premium,No
+CUST_000156,Male,13,406.07,Month-to-month,Enterprise,No
+CUST_000157,Female,18,974.95,Month-to-month,Standard,No
+CUST_000158,Male,13,1288.67,Month-to-month,Standard,No
+CUST_000159,Male,4,955.65,Two year,Premium,No
+CUST_000160,Male,10,999.53,One year,Standard,No
+CUST_000161,Male,37,1921.83,Month-to-month,Enterprise,No
+CUST_000162,Male,3,1647.18,One year,Premium,No
+CUST_000163,Male,50,2634.92,One year,Basic,No
+CUST_000164,Female,33,1217.96,One year,Standard,No
+CUST_000165,Male,15,5000.0,Month-to-month,Standard,No
+CUST_000166,Male,6,1160.01,One year,Standard,No
+CUST_000167,Male,1,2010.27,Month-to-month,Basic,Yes
+CUST_000168,Male,67,2202.91,Month-to-month,Standard,No
+CUST_000169,Male,22,5000.0,Month-to-month,Standard,No
+CUST_000170,Other,46,711.81,Month-to-month,Basic,No
+CUST_000171,Female,34,2509.01,One year,Standard,No
+CUST_000172,Female,11,2047.74,One year,Standard,No
+CUST_000173,Male,36,5000.0,One year,Enterprise,No
+CUST_000174,Female,48,1705.96,Two year,Basic,No
+CUST_000175,Male,35,690.44,Two year,Basic,No
+CUST_000176,Male,36,3139.82,One year,Basic,No
+CUST_000177,Male,44,1602.0,Two year,Enterprise,No
+CUST_000178,Female,29,1441.64,One year,Enterprise,No
+CUST_000179,Male,3,3363.01,Two year,Basic,No
+CUST_000180,Female,2,2637.43,Two year,Premium,No
+CUST_000181,Male,2,1713.82,Month-to-month,Standard,Yes
+CUST_000182,Male,32,3663.6,One year,Standard,No
+CUST_000183,Male,30,4272.39,Month-to-month,Enterprise,Yes
+CUST_000184,Female,1,1622.56,Two year,Standard,No
+CUST_000185,Female,10,1467.46,Two year,Standard,No
+CUST_000186,Male,5,1640.63,One year,Enterprise,No
+CUST_000187,Male,31,4335.61,Two year,Basic,No
+CUST_000188,Male,1,2369.85,Month-to-month,Premium,No
+CUST_000189,Male,36,2010.65,Month-to-month,Enterprise,No
+CUST_000190,Female,14,768.17,One year,Enterprise,No
+CUST_000191,Male,24,4689.56,Two year,Basic,No
+CUST_000192,Female,3,2534.38,Month-to-month,Standard,No
+CUST_000193,Male,26,2511.09,Month-to-month,Premium,No
+CUST_000194,Male,22,2123.62,One year,Standard,No
+CUST_000195,Male,37,1114.43,One year,Basic,No
+CUST_000196,Male,9,4004.97,One year,Standard,No
+CUST_000197,Male,42,1184.03,One year,Basic,No
+CUST_000198,Male,29,1480.89,Month-to-month,Basic,No
+CUST_000199,Female,14,1076.19,Two year,Basic,No
+CUST_000200,Male,3,2008.5,Month-to-month,Enterprise,No
+CUST_000201,Male,13,1250.17,One year,Enterprise,No
+CUST_000202,Female,17,2177.14,Month-to-month,Enterprise,No
+CUST_000203,Male,15,1968.23,One year,Standard,No
+CUST_000204,Female,46,1588.67,Month-to-month,Enterprise,No
+CUST_000205,Female,11,2082.65,Month-to-month,Standard,No
+CUST_000206,Female,2,1905.34,Month-to-month,Basic,Yes
+CUST_000207,Male,70,4482.54,Month-to-month,Premium,No
+CUST_000208,Female,14,2122.61,Month-to-month,Basic,No
+CUST_000209,Male,5,1923.58,Month-to-month,Enterprise,Yes
+CUST_000210,Female,68,2263.99,Month-to-month,Premium,No
+CUST_000211,Male,70,3014.4,One year,Basic,No
+CUST_000212,Male,25,5000.0,One year,Premium,No
+CUST_000213,Female,71,1325.2,Month-to-month,Basic,No
+CUST_000214,Female,8,1813.72,Two year,Basic,No
+CUST_000215,Female,35,1665.54,Month-to-month,Standard,No
+CUST_000216,Female,65,1948.13,One year,Basic,No
+CUST_000217,Male,1,3137.09,Month-to-month,Basic,Yes
+CUST_000218,Male,8,1729.54,One year,Standard,No
+CUST_000219,Male,5,3741.69,One year,Basic,Yes
+CUST_000220,Male,68,1892.2,Two year,Basic,No
+CUST_000221,Female,43,2286.35,Month-to-month,Premium,No
+CUST_000222,Female,12,3027.22,Month-to-month,Enterprise,No
+CUST_000223,Female,58,1036.03,One year,Standard,No
+CUST_000224,Male,10,674.52,Month-to-month,Enterprise,No
+CUST_000225,Male,2,4370.66,Month-to-month,Basic,Yes
+CUST_000226,Male,1,5000.0,One year,Enterprise,No
+CUST_000227,Female,11,4084.54,One year,Standard,No
+CUST_000228,Male,24,1005.65,Two year,Standard,No
+CUST_000229,Male,10,1365.94,Two year,Basic,No
+CUST_000230,Male,6,1605.18,One year,Standard,No
+CUST_000231,Female,31,712.93,One year,Standard,No
+CUST_000232,Female,3,1457.79,One year,Premium,No
+CUST_000233,Male,4,3472.27,Two year,Basic,No
+CUST_000234,Male,45,912.63,Month-to-month,Premium,No
+CUST_000235,Female,31,586.85,One year,Premium,No
+CUST_000236,Female,11,1207.96,Month-to-month,Standard,No
+CUST_000237,Female,33,2156.86,Month-to-month,Premium,No
+CUST_000238,Female,10,2001.4,Month-to-month,Standard,No
+CUST_000239,Female,12,2721.14,Two year,Enterprise,No
+CUST_000240,Female,31,2227.81,Month-to-month,Basic,No
+CUST_000241,Female,5,1979.5,Month-to-month,Basic,No
+CUST_000242,Female,1,1063.85,One year,Premium,No
+CUST_000243,Male,26,460.43,Month-to-month,Enterprise,No
+CUST_000244,Female,1,956.19,One year,Standard,No
+CUST_000245,Male,2,1566.07,One year,Premium,No
+CUST_000246,Female,14,1406.71,One year,Basic,No
+CUST_000247,Female,5,1334.99,One year,Standard,No
+CUST_000248,Male,2,1593.79,Month-to-month,Basic,No
+CUST_000249,Female,4,1421.87,Month-to-month,Enterprise,Yes
+CUST_000250,Male,38,689.55,Month-to-month,Premium,No
+CUST_000251,Male,29,3038.64,One year,Enterprise,No
+CUST_000252,Female,40,2820.23,One year,Standard,No
+CUST_000253,Female,20,4962.12,One year,Standard,No
+CUST_000254,Male,13,804.0,One year,Standard,No
+CUST_000255,Female,34,5000.0,Two year,Standard,No
+CUST_000256,Male,37,1635.5,One year,Standard,No
+CUST_000257,Female,25,4368.01,Month-to-month,Premium,Yes
+CUST_000258,Male,26,5000.0,Month-to-month,Basic,Yes
+CUST_000259,Female,24,2150.13,One year,Standard,No
+CUST_000260,Female,14,1579.18,Two year,Basic,No
+CUST_000261,Male,2,3619.47,Month-to-month,Enterprise,Yes
+CUST_000262,Female,33,4289.7,One year,Premium,No
+CUST_000263,Female,1,1231.23,Two year,Basic,No
+CUST_000264,Female,72,856.77,Two year,Basic,No
+CUST_000265,Male,25,4290.1,Month-to-month,Premium,Yes
+CUST_000266,Male,20,3667.42,Two year,Enterprise,No
+CUST_000267,Male,23,2246.54,Month-to-month,Standard,No
+CUST_000268,Female,22,4142.72,One year,Standard,No
+CUST_000269,Female,11,1065.87,Month-to-month,Standard,No
+CUST_000270,Other,4,1430.02,One year,Premium,No
+CUST_000271,Male,4,2316.23,Two year,Standard,No
+CUST_000272,Female,12,2244.58,One year,Premium,No
+CUST_000273,Female,2,1817.69,Month-to-month,Standard,No
+CUST_000274,Female,25,5000.0,One year,Enterprise,No
+CUST_000275,Female,72,2012.69,One year,Premium,No
+CUST_000276,Male,4,5000.0,Month-to-month,Premium,Yes
+CUST_000277,Male,45,1161.7,Two year,Basic,No
+CUST_000278,Other,33,2182.61,Month-to-month,Basic,No
+CUST_000279,Female,53,4502.55,One year,Premium,No
+CUST_000280,Female,31,333.93,One year,Standard,No
+CUST_000281,Female,21,4463.73,One year,Premium,No
+CUST_000282,Female,33,1341.42,Month-to-month,Basic,No
+CUST_000283,Female,30,1307.55,Month-to-month,Enterprise,No
+CUST_000284,Male,9,1185.98,One year,Enterprise,No
+CUST_000285,Female,10,1895.0,One year,Premium,No
+CUST_000286,Other,27,1730.32,Two year,Basic,No
+CUST_000287,Male,4,1085.5,Month-to-month,Premium,Yes
+CUST_000288,Female,34,876.07,One year,Standard,No
+CUST_000289,Male,33,3290.43,One year,Standard,No
+CUST_000290,Female,10,2966.49,One year,Standard,No
+CUST_000291,Female,52,626.21,Month-to-month,Basic,No
+CUST_000292,Female,1,416.73,One year,Standard,No
+CUST_000293,Male,7,3590.27,Two year,Standard,No
+CUST_000294,Female,36,930.97,Two year,Basic,No
+CUST_000295,Male,19,2925.11,Month-to-month,Basic,No
+CUST_000296,Female,6,1157.52,Two year,Basic,No
+CUST_000297,Male,13,1687.37,One year,Premium,No
+CUST_000298,Male,60,2854.94,One year,Premium,No
+CUST_000299,Female,4,2142.65,Month-to-month,Premium,Yes
+CUST_000300,Male,5,2468.35,Two year,Standard,No
+CUST_000301,Male,3,3611.07,One year,Premium,Yes
+CUST_000302,Female,22,2268.98,Month-to-month,Premium,No
+CUST_000303,Male,26,4736.02,Two year,Enterprise,No
+CUST_000304,Male,26,1066.98,One year,Enterprise,No
+CUST_000305,Male,31,2545.72,Month-to-month,Premium,No
+CUST_000306,Female,5,1386.88,One year,Standard,No
+CUST_000307,Female,17,1504.24,Month-to-month,Standard,No
+CUST_000308,Male,22,2095.34,Two year,Standard,No
+CUST_000309,Female,56,867.37,One year,Standard,No
+CUST_000310,Female,18,2566.1,One year,Basic,No
+CUST_000311,Female,71,1669.07,One year,Standard,No
+CUST_000312,Female,10,2466.03,Month-to-month,Standard,No
+CUST_000313,Female,22,1028.12,Two year,Standard,No
+CUST_000314,Male,12,786.33,Two year,Enterprise,No
+CUST_000315,Male,14,5000.0,Month-to-month,Enterprise,No
+CUST_000316,Male,13,3274.68,Two year,Standard,No
+CUST_000317,Male,3,808.31,Month-to-month,Basic,Yes
+CUST_000318,Male,72,3786.3,One year,Basic,No
+CUST_000319,Male,12,2709.93,Month-to-month,Premium,No
+CUST_000320,Female,24,1337.81,One year,Premium,No
+CUST_000321,Male,16,808.99,Month-to-month,Basic,No
+CUST_000322,Male,9,1917.64,One year,Enterprise,No
+CUST_000323,Female,18,2856.17,One year,Basic,No
+CUST_000324,Female,17,2256.54,Month-to-month,Premium,No
+CUST_000325,Male,7,4894.35,One year,Standard,No
+CUST_000326,Male,41,4389.24,One year,Standard,No
+CUST_000327,Male,72,5000.0,Month-to-month,Standard,No
+CUST_000328,Male,44,1790.67,Two year,Enterprise,No
+CUST_000329,Female,41,1417.78,Two year,Premium,No
+CUST_000330,Male,4,1429.65,Month-to-month,Basic,Yes
+CUST_000331,Male,17,1381.93,Two year,Basic,No
+CUST_000332,Male,23,772.03,Month-to-month,Basic,No
+CUST_000333,Female,5,950.39,One year,Basic,No
+CUST_000334,Male,5,2648.06,Month-to-month,Enterprise,Yes
+CUST_000335,Female,9,839.71,Month-to-month,Premium,No
+CUST_000336,Female,16,1079.19,Month-to-month,Basic,No
+CUST_000337,Male,57,1342.73,One year,Enterprise,No
+CUST_000338,Female,7,2623.84,Month-to-month,Basic,No
+CUST_000339,Female,3,2522.31,One year,Standard,No
+CUST_000340,Male,3,1592.6,One year,Basic,No
+CUST_000341,Female,17,1754.99,Month-to-month,Standard,No
+CUST_000342,Male,62,2711.95,One year,Enterprise,No
+CUST_000343,Female,10,2529.17,Month-to-month,Standard,No
+CUST_000344,Female,11,3971.29,Two year,Basic,No
+CUST_000345,Female,41,2891.67,One year,Enterprise,No
+CUST_000346,Female,26,1617.37,One year,Standard,No
+CUST_000347,Male,72,3114.62,Month-to-month,Standard,No
+CUST_000348,Female,28,3413.88,Month-to-month,Standard,Yes
+CUST_000349,Male,52,1133.54,Two year,Basic,No
+CUST_000350,Male,11,299.72,One year,Premium,No
+CUST_000351,Female,15,412.27,One year,Premium,No
+CUST_000352,Male,25,4198.76,Two year,Standard,No
+CUST_000353,Male,21,3608.99,Two year,Basic,No
+CUST_000354,Male,34,1973.6,Month-to-month,Basic,No
+CUST_000355,Female,3,3016.8,One year,Basic,No
+CUST_000356,Male,9,1459.5,Month-to-month,Premium,No
+CUST_000357,Female,38,2001.2,Month-to-month,Enterprise,No
+CUST_000358,Female,15,1465.3,One year,Standard,No
+CUST_000359,Female,3,1667.16,One year,Enterprise,No
+CUST_000360,Female,11,583.12,Month-to-month,Standard,No
+CUST_000361,Female,30,2591.33,Two year,Enterprise,No
+CUST_000362,Female,9,2513.26,One year,Basic,No
+CUST_000363,Male,3,1138.2,Month-to-month,Enterprise,Yes
+CUST_000364,Female,24,1797.23,Two year,Enterprise,No
+CUST_000365,Male,22,3910.03,Month-to-month,Basic,No
+CUST_000366,Male,72,2218.11,Month-to-month,Enterprise,No
+CUST_000367,Male,42,3020.5,One year,Basic,No
+CUST_000368,Male,29,1675.59,One year,Standard,No
+CUST_000369,Female,7,2344.93,Two year,Basic,No
+CUST_000370,Other,26,3057.23,Month-to-month,Basic,No
+CUST_000371,Male,30,2034.25,Month-to-month,Basic,No
+CUST_000372,Female,64,716.99,One year,Basic,No
+CUST_000373,Male,61,1186.89,One year,Standard,No
+CUST_000374,Female,27,2224.05,Month-to-month,Standard,No
+CUST_000375,Male,56,3106.34,Month-to-month,Basic,No
+CUST_000376,Male,27,2728.12,Month-to-month,Premium,No
+CUST_000377,Female,10,1643.74,Two year,Basic,No
+CUST_000378,Male,66,3911.32,Month-to-month,Standard,Yes
+CUST_000379,Male,20,1108.12,Month-to-month,Standard,No
+CUST_000380,Male,32,3455.83,One year,Enterprise,No
+CUST_000381,Female,3,1634.14,Month-to-month,Standard,Yes
+CUST_000382,Male,4,3561.1,One year,Enterprise,Yes
+CUST_000383,Male,15,1661.49,Month-to-month,Enterprise,No
+CUST_000384,Other,12,5000.0,Month-to-month,Premium,Yes
+CUST_000385,Female,36,4314.91,Month-to-month,Standard,Yes
+CUST_000386,Female,46,1106.16,One year,Basic,No
+CUST_000387,Male,5,1355.74,One year,Standard,No
+CUST_000388,Female,47,3066.17,Month-to-month,Basic,Yes
+CUST_000389,Female,53,1212.52,One year,Premium,No
+CUST_000390,Female,9,1654.88,Month-to-month,Standard,No
+CUST_000391,Male,34,1980.02,One year,Standard,No
+CUST_000392,Female,21,4280.78,One year,Premium,No
+CUST_000393,Female,19,1100.69,Month-to-month,Enterprise,No
+CUST_000394,Female,4,2469.89,Month-to-month,Standard,No
+CUST_000395,Female,2,1632.32,One year,Premium,Yes
+CUST_000396,Female,32,2190.65,One year,Standard,No
+CUST_000397,Female,30,589.22,Month-to-month,Enterprise,No
+CUST_000398,Male,18,2766.45,One year,Standard,No
+CUST_000399,Female,32,1411.18,Month-to-month,Standard,No
+CUST_000400,Male,12,3663.01,One year,Basic,No
+CUST_000401,Male,6,2263.68,Month-to-month,Enterprise,No
+CUST_000402,Male,3,2936.44,Month-to-month,Premium,Yes
+CUST_000403,Female,2,2238.06,One year,Standard,No
+CUST_000404,Other,39,1033.54,One year,Standard,No
+CUST_000405,Female,12,952.82,Month-to-month,Basic,No
+CUST_000406,Female,4,5000.0,One year,Standard,No
+CUST_000407,Female,16,1405.73,One year,Standard,No
+CUST_000408,Female,17,2274.58,Two year,Premium,No
+CUST_000409,Male,1,1718.72,Month-to-month,Standard,No
+CUST_000410,Female,5,1876.38,Two year,Standard,No
+CUST_000411,Male,43,1799.13,Two year,Enterprise,No
+CUST_000412,Female,27,1695.27,Month-to-month,Enterprise,No
+CUST_000413,Female,10,1590.75,One year,Standard,No
+CUST_000414,Male,1,1543.45,Month-to-month,Standard,Yes
+CUST_000415,Male,8,1935.95,One year,Basic,No
+CUST_000416,Other,72,1494.81,Month-to-month,Premium,No
+CUST_000417,Female,51,1923.93,Two year,Premium,No
+CUST_000418,Male,21,1802.13,One year,Enterprise,No
+CUST_000419,Male,23,1530.0,Two year,Enterprise,No
+CUST_000420,Female,16,1345.8,Month-to-month,Standard,No
+CUST_000421,Female,16,1243.38,Two year,Enterprise,No
+CUST_000422,Female,2,1075.08,One year,Basic,No
+CUST_000423,Female,4,2022.75,One year,Basic,No
+CUST_000424,Male,2,1383.64,Two year,Premium,No
+CUST_000425,Male,31,1734.16,One year,Standard,No
+CUST_000426,Female,1,2391.49,One year,Premium,No
+CUST_000427,Female,8,1422.8,Month-to-month,Standard,No
+CUST_000428,Female,33,5000.0,Month-to-month,Premium,Yes
+CUST_000429,Male,15,3039.13,Month-to-month,Standard,Yes
+CUST_000430,Female,18,663.88,Two year,Basic,No
+CUST_000431,Male,45,1602.7,One year,Standard,No
+CUST_000432,Male,5,1763.0,Month-to-month,Standard,No
+CUST_000433,Female,49,1608.63,Two year,Standard,No
+CUST_000434,Male,22,5000.0,Month-to-month,Standard,No
+CUST_000435,Female,17,1248.27,Month-to-month,Basic,No
+CUST_000436,Male,22,894.61,Two year,Premium,No
+CUST_000437,Female,1,1053.74,Month-to-month,Basic,Yes
+CUST_000438,Male,1,1082.18,One year,Premium,No
+CUST_000439,Female,29,2135.66,Month-to-month,Premium,No
+CUST_000440,Male,3,2265.32,Month-to-month,Standard,Yes
+CUST_000441,Female,12,1133.72,Two year,Premium,No
+CUST_000442,Male,34,4640.29,Month-to-month,Premium,No
+CUST_000443,Male,35,2424.06,Month-to-month,Standard,No
+CUST_000444,Male,25,4956.68,One year,Enterprise,No
+CUST_000445,Female,10,4046.69,One year,Standard,No
+CUST_000446,Male,10,5000.0,Two year,Standard,No
+CUST_000447,Female,41,531.24,Month-to-month,Standard,No
+CUST_000448,Female,14,1380.9,Month-to-month,Standard,No
+CUST_000449,Male,1,1236.7,One year,Standard,No
+CUST_000450,Male,4,776.5,One year,Standard,No
+CUST_000451,Female,44,1503.9,Month-to-month,Premium,No
+CUST_000452,Male,5,2037.94,One year,Basic,No
+CUST_000453,Male,4,4044.94,One year,Premium,No
+CUST_000454,Female,11,3699.81,One year,Enterprise,No
+CUST_000455,Male,7,1006.38,One year,Enterprise,No
+CUST_000456,Female,21,845.99,Month-to-month,Premium,No
+CUST_000457,Male,4,861.36,One year,Basic,No
+CUST_000458,Male,27,5000.0,One year,Premium,No
+CUST_000459,Female,43,915.99,Month-to-month,Basic,No
+CUST_000460,Female,3,1119.22,One year,Basic,No
+CUST_000461,Other,2,916.88,Month-to-month,Basic,Yes
+CUST_000462,Male,30,2740.85,Two year,Standard,No
+CUST_000463,Female,42,3730.09,One year,Premium,No
+CUST_000464,Male,9,1386.68,Month-to-month,Basic,No
+CUST_000465,Male,5,656.51,Month-to-month,Premium,Yes
+CUST_000466,Male,42,1767.58,Month-to-month,Premium,No
+CUST_000467,Female,20,339.44,Month-to-month,Enterprise,No
+CUST_000468,Female,36,2282.45,Two year,Standard,No
+CUST_000469,Female,38,1809.93,One year,Basic,No
+CUST_000470,Female,54,1380.28,Month-to-month,Standard,No
+CUST_000471,Female,4,1812.55,One year,Premium,No
+CUST_000472,Female,3,1370.27,One year,Standard,No
+CUST_000473,Male,54,2454.06,One year,Standard,No
+CUST_000474,Male,51,1444.04,Two year,Standard,No
+CUST_000475,Male,3,3554.73,Month-to-month,Basic,Yes
+CUST_000476,Male,14,2601.06,Month-to-month,Enterprise,No
+CUST_000477,Female,25,1231.16,One year,Standard,No
+CUST_000478,Male,2,1733.42,Two year,Enterprise,No
+CUST_000479,Female,1,3701.26,One year,Premium,Yes
+CUST_000480,Female,4,1669.4,Two year,Basic,No
+CUST_000481,Female,32,2325.95,Two year,Premium,No
+CUST_000482,Male,7,1809.92,Two year,Enterprise,No
+CUST_000483,Female,9,2703.29,One year,Standard,No
+CUST_000484,Male,5,1543.78,Month-to-month,Premium,No
+CUST_000485,Female,13,1867.04,One year,Premium,No
+CUST_000486,Male,2,2671.14,Two year,Standard,No
+CUST_000487,Male,72,2934.99,Two year,Standard,No
+CUST_000488,Female,1,2427.23,One year,Basic,No
+CUST_000489,Other,10,1452.93,Month-to-month,Basic,No
+CUST_000490,Male,72,2169.69,One year,Enterprise,No
+CUST_000491,Male,10,1418.46,Month-to-month,Premium,No
+CUST_000492,Female,16,4470.84,One year,Enterprise,No
+CUST_000493,Female,72,1950.01,Two year,Basic,No
+CUST_000494,Male,47,3067.74,One year,Premium,No
+CUST_000495,Male,13,1974.91,Two year,Premium,No
+CUST_000496,Male,3,930.98,Two year,Standard,No
+CUST_000497,Female,5,4107.28,Month-to-month,Premium,Yes
+CUST_000498,Male,11,2673.72,Two year,Basic,No
+CUST_000499,Other,6,2174.27,One year,Enterprise,No
+CUST_000500,Male,72,1163.14,Month-to-month,Basic,No
+CUST_000501,Female,3,2027.66,One year,Enterprise,No
+CUST_000502,Male,9,1353.96,One year,Standard,No
+CUST_000503,Other,2,1464.12,Month-to-month,Standard,No
+CUST_000504,Male,17,1339.34,Month-to-month,Enterprise,No
+CUST_000505,Other,38,3407.09,Two year,Basic,No
+CUST_000506,Male,19,944.28,Month-to-month,Basic,No
+CUST_000507,Male,26,1210.99,Month-to-month,Standard,No
+CUST_000508,Male,18,1280.68,One year,Standard,No
+CUST_000509,Male,1,3420.62,One year,Premium,No
+CUST_000510,Male,51,1587.11,One year,Premium,No
+CUST_000511,Female,13,1672.82,Month-to-month,Enterprise,No
+CUST_000512,Male,18,4723.88,Two year,Standard,No
+CUST_000513,Male,23,1602.5,Month-to-month,Standard,No
+CUST_000514,Female,47,706.44,Two year,Premium,No
+CUST_000515,Male,10,732.18,Two year,Basic,No
+CUST_000516,Male,46,2932.1,Month-to-month,Standard,No
+CUST_000517,Female,20,2731.81,Two year,Basic,No
+CUST_000518,Female,5,2837.17,One year,Enterprise,No
+CUST_000519,Male,11,2243.54,One year,Standard,No
+CUST_000520,Other,5,2015.11,One year,Basic,No
+CUST_000521,Male,13,1351.53,One year,Basic,No
+CUST_000522,Female,24,1284.26,One year,Standard,No
+CUST_000523,Male,72,4218.26,Two year,Standard,No
+CUST_000524,Male,38,1807.27,One year,Standard,No
+CUST_000525,Male,6,1742.01,One year,Standard,No
+CUST_000526,Female,15,1571.64,Month-to-month,Premium,No
+CUST_000527,Female,1,2380.74,Two year,Standard,No
+CUST_000528,Female,15,754.81,One year,Premium,No
+CUST_000529,Female,12,1029.52,One year,Standard,No
+CUST_000530,Male,6,1476.33,Month-to-month,Standard,No
+CUST_000531,Female,36,2095.57,Month-to-month,Standard,No
+CUST_000532,Male,2,1116.69,Month-to-month,Basic,Yes
+CUST_000533,Male,53,3901.18,Month-to-month,Premium,Yes
+CUST_000534,Female,45,2746.22,One year,Basic,No
+CUST_000535,Female,20,1025.97,Two year,Enterprise,No
+CUST_000536,Male,72,5000.0,Month-to-month,Standard,Yes
+CUST_000537,Male,25,2017.23,One year,Standard,No
+CUST_000538,Male,38,3655.49,Month-to-month,Enterprise,No
+CUST_000539,Female,72,4368.2,One year,Basic,No
+CUST_000540,Other,72,1935.25,Month-to-month,Premium,No
+CUST_000541,Female,31,2903.51,One year,Premium,No
+CUST_000542,Female,23,2019.44,Month-to-month,Premium,No
+CUST_000543,Female,44,1926.08,One year,Standard,No
+CUST_000544,Female,2,824.44,One year,Standard,No
+CUST_000545,Male,49,1895.96,One year,Enterprise,No
+CUST_000546,Male,20,662.31,Month-to-month,Standard,No
+CUST_000547,Female,72,3074.7,One year,Basic,No
+CUST_000548,Female,11,3333.65,Month-to-month,Premium,Yes
+CUST_000549,Male,37,1984.0,One year,Enterprise,No
+CUST_000550,Male,20,1502.71,Month-to-month,Premium,No
+CUST_000551,Female,13,1045.29,Two year,Standard,No
+CUST_000552,Male,1,518.37,Month-to-month,Standard,Yes
+CUST_000553,Female,42,2506.53,Month-to-month,Standard,No
+CUST_000554,Male,29,3443.26,One year,Premium,No
+CUST_000555,Female,10,1101.14,Month-to-month,Basic,No
+CUST_000556,Male,9,614.31,One year,Enterprise,No
+CUST_000557,Female,32,1592.5,Two year,Basic,No
+CUST_000558,Male,6,768.72,Two year,Basic,No
+CUST_000559,Female,19,1987.09,Two year,Basic,No
+CUST_000560,Male,18,2745.92,Two year,Standard,No
+CUST_000561,Female,72,851.87,One year,Basic,No
+CUST_000562,Male,72,1756.71,Month-to-month,Standard,Yes
+CUST_000563,Male,6,4273.29,Two year,Enterprise,No
+CUST_000564,Male,35,5000.0,One year,Basic,No
+CUST_000565,Male,1,1134.46,Month-to-month,Premium,Yes
+CUST_000566,Male,13,1046.5,Month-to-month,Standard,No
+CUST_000567,Male,26,1646.09,Month-to-month,Standard,No
+CUST_000568,Female,4,2511.96,One year,Premium,No
+CUST_000569,Female,25,506.69,Two year,Basic,No
+CUST_000570,Male,31,2546.03,Month-to-month,Standard,No
+CUST_000571,Male,14,1665.36,Month-to-month,Standard,No
+CUST_000572,Male,23,916.95,One year,Premium,No
+CUST_000573,Female,18,2967.99,One year,Basic,No
+CUST_000574,Female,3,1892.22,Month-to-month,Premium,Yes
+CUST_000575,Female,38,2056.7,One year,Premium,No
+CUST_000576,Female,8,3853.55,One year,Premium,No
+CUST_000577,Male,17,2276.8,Two year,Standard,No
+CUST_000578,Male,72,1276.75,One year,Basic,No
+CUST_000579,Male,33,360.36,One year,Enterprise,No
+CUST_000580,Male,11,2059.88,Month-to-month,Basic,No
+CUST_000581,Female,1,1783.64,Month-to-month,Standard,Yes
+CUST_000582,Male,72,1595.16,Month-to-month,Standard,No
+CUST_000583,Male,5,4615.25,Month-to-month,Standard,Yes
+CUST_000584,Male,27,3152.96,Month-to-month,Standard,Yes
+CUST_000585,Male,14,4282.33,One year,Enterprise,No
+CUST_000586,Male,23,3085.81,Month-to-month,Standard,No
+CUST_000587,Female,6,2234.68,One year,Standard,No
+CUST_000588,Male,2,4873.08,One year,Enterprise,No
+CUST_000589,Female,8,2314.61,One year,Basic,No
+CUST_000590,Male,37,2169.74,One year,Premium,No
+CUST_000591,Female,6,1408.95,Month-to-month,Premium,No
+CUST_000592,Female,20,1900.61,Two year,Standard,No
+CUST_000593,Male,2,1840.26,Two year,Enterprise,No
+CUST_000594,Male,13,1680.74,Month-to-month,Standard,No
+CUST_000595,Male,3,2255.01,Two year,Standard,No
+CUST_000596,Male,35,3997.7,Month-to-month,Basic,Yes
+CUST_000597,Male,18,2018.62,Two year,Standard,No
+CUST_000598,Male,72,1672.02,Month-to-month,Standard,No
+CUST_000599,Male,15,2891.77,Month-to-month,Standard,No
+CUST_000600,Female,45,2198.71,Two year,Basic,No
+CUST_000601,Male,6,2424.11,One year,Basic,No
+CUST_000602,Male,1,1933.83,One year,Enterprise,No
+CUST_000603,Female,1,3684.19,Two year,Premium,No
+CUST_000604,Male,13,3339.54,One year,Standard,No
+CUST_000605,Female,33,2695.92,Month-to-month,Premium,No
+CUST_000606,Female,34,724.46,One year,Premium,No
+CUST_000607,Male,4,1042.5,One year,Standard,No
+CUST_000608,Female,6,836.92,Month-to-month,Enterprise,No
+CUST_000609,Female,9,1673.74,Month-to-month,Premium,No
+CUST_000610,Female,19,5000.0,Month-to-month,Standard,Yes
+CUST_000611,Female,8,1117.34,Two year,Standard,No
+CUST_000612,Female,62,4465.4,Month-to-month,Premium,Yes
+CUST_000613,Male,6,1198.57,Month-to-month,Basic,No
+CUST_000614,Male,5,697.92,Month-to-month,Standard,No
+CUST_000615,Male,72,3902.01,Two year,Premium,No
+CUST_000616,Female,63,1020.07,Two year,Basic,No
+CUST_000617,Other,56,1544.36,One year,Standard,No
+CUST_000618,Male,21,5000.0,Month-to-month,Standard,Yes
+CUST_000619,Male,4,1486.7,Month-to-month,Premium,Yes
+CUST_000620,Female,13,1260.74,One year,Enterprise,No
+CUST_000621,Male,4,1928.82,Two year,Basic,No
+CUST_000622,Female,6,1763.05,One year,Basic,No
+CUST_000623,Female,19,934.38,Month-to-month,Standard,No
+CUST_000624,Male,5,2828.81,Month-to-month,Standard,No
+CUST_000625,Male,53,2278.47,Two year,Basic,No
+CUST_000626,Male,25,876.72,Month-to-month,Enterprise,No
+CUST_000627,Male,20,591.53,Month-to-month,Basic,No
+CUST_000628,Female,1,1137.62,Month-to-month,Standard,No
+CUST_000629,Female,60,954.03,One year,Enterprise,No
+CUST_000630,Female,56,1867.0,One year,Standard,No
+CUST_000631,Female,9,1490.33,Month-to-month,Standard,No
+CUST_000632,Female,44,1809.37,Two year,Enterprise,No
+CUST_000633,Female,23,1624.93,One year,Premium,No
+CUST_000634,Male,4,5000.0,One year,Enterprise,Yes
+CUST_000635,Male,26,1800.75,Month-to-month,Standard,No
+CUST_000636,Female,24,5000.0,One year,Premium,No
+CUST_000637,Female,1,1461.15,Month-to-month,Standard,No
+CUST_000638,Female,13,1159.38,Two year,Basic,No
+CUST_000639,Male,24,1983.05,Two year,Premium,No
+CUST_000640,Female,21,704.15,Month-to-month,Standard,No
+CUST_000641,Female,16,770.74,One year,Basic,No
+CUST_000642,Female,72,542.2,Two year,Basic,No
+CUST_000643,Female,6,2690.28,Two year,Enterprise,No
+CUST_000644,Female,62,2377.14,One year,Standard,No
+CUST_000645,Male,18,1040.25,Month-to-month,Enterprise,No
+CUST_000646,Female,41,2001.13,One year,Basic,No
+CUST_000647,Female,7,1583.75,Two year,Premium,No
+CUST_000648,Male,14,1140.79,Two year,Basic,No
+CUST_000649,Female,9,2203.82,Two year,Premium,No
+CUST_000650,Male,12,3716.75,One year,Premium,No
+CUST_000651,Male,8,1307.02,Month-to-month,Basic,No
+CUST_000652,Male,40,1294.03,One year,Premium,No
+CUST_000653,Male,7,2046.73,Month-to-month,Premium,No
+CUST_000654,Male,13,444.89,Month-to-month,Standard,No
+CUST_000655,Female,4,1216.38,Month-to-month,Premium,No
+CUST_000656,Female,63,646.73,Month-to-month,Basic,No
+CUST_000657,Female,25,2474.82,Two year,Basic,No
+CUST_000658,Male,23,1855.82,One year,Enterprise,No
+CUST_000659,Female,54,1508.67,One year,Basic,No
+CUST_000660,Female,38,3901.7,Month-to-month,Basic,No
+CUST_000661,Male,16,1230.45,Month-to-month,Enterprise,No
+CUST_000662,Female,3,3799.29,One year,Basic,No
+CUST_000663,Female,32,2898.24,One year,Basic,No
+CUST_000664,Female,38,1183.9,Month-to-month,Enterprise,No
+CUST_000665,Female,3,542.46,One year,Basic,No
+CUST_000666,Female,20,740.03,One year,Premium,No
+CUST_000667,Male,16,1507.87,Two year,Enterprise,No
+CUST_000668,Male,25,1337.11,Month-to-month,Enterprise,No
+CUST_000669,Male,52,1405.07,One year,Premium,No
+CUST_000670,Male,12,4471.24,One year,Enterprise,No
+CUST_000671,Male,15,5000.0,Two year,Standard,No
+CUST_000672,Male,9,2267.26,Month-to-month,Premium,No
+CUST_000673,Female,16,2730.06,Two year,Basic,No
+CUST_000674,Female,5,445.3,Month-to-month,Standard,Yes
+CUST_000675,Female,6,2421.81,Two year,Enterprise,No
+CUST_000676,Male,6,3160.5,Month-to-month,Enterprise,Yes
+CUST_000677,Male,8,3231.78,Month-to-month,Enterprise,Yes
+CUST_000678,Female,4,3643.76,Month-to-month,Enterprise,Yes
+CUST_000679,Other,3,3044.91,Two year,Basic,No
+CUST_000680,Female,72,812.79,Month-to-month,Basic,No
+CUST_000681,Female,1,1857.27,Month-to-month,Standard,Yes
+CUST_000682,Male,4,2042.39,Two year,Standard,No
+CUST_000683,Female,9,824.76,Month-to-month,Basic,No
+CUST_000684,Male,12,2148.47,One year,Premium,No
+CUST_000685,Female,13,937.86,One year,Enterprise,No
+CUST_000686,Male,5,3060.64,One year,Standard,No
+CUST_000687,Other,13,2950.08,Month-to-month,Standard,No
+CUST_000688,Female,14,2574.71,Month-to-month,Premium,No
+CUST_000689,Female,4,1797.48,Two year,Premium,No
+CUST_000690,Female,9,1049.13,Month-to-month,Premium,No
+CUST_000691,Male,19,1654.54,Month-to-month,Basic,No
+CUST_000692,Female,9,1398.68,Two year,Premium,No
+CUST_000693,Female,31,2315.42,One year,Standard,No
+CUST_000694,Female,16,4536.64,Two year,Premium,No
+CUST_000695,Female,16,2298.89,Two year,Standard,No
+CUST_000696,Male,12,4568.86,Month-to-month,Standard,Yes
+CUST_000697,Female,3,1656.36,Month-to-month,Standard,Yes
+CUST_000698,Male,11,3418.53,Month-to-month,Standard,No
+CUST_000699,Female,6,4361.52,Month-to-month,Standard,No
+CUST_000700,Female,2,512.87,Two year,Standard,No
+CUST_000701,Male,72,1617.92,Two year,Standard,No
+CUST_000702,Male,18,1791.3,Month-to-month,Basic,No
+CUST_000703,Male,15,2129.87,One year,Premium,No
+CUST_000704,Other,21,2391.93,One year,Standard,No
+CUST_000705,Female,35,2082.18,Month-to-month,Standard,No
+CUST_000706,Female,37,1934.35,One year,Premium,No
+CUST_000707,Female,11,1816.95,Month-to-month,Standard,No
+CUST_000708,Female,45,1018.05,Month-to-month,Standard,No
+CUST_000709,Female,5,2217.08,Month-to-month,Standard,No
+CUST_000710,Male,22,2976.64,Month-to-month,Standard,No
+CUST_000711,Female,10,1436.43,One year,Basic,No
+CUST_000712,Female,27,5000.0,One year,Standard,No
+CUST_000713,Female,5,1067.96,Month-to-month,Basic,No
+CUST_000714,Male,66,1238.68,Month-to-month,Standard,No
+CUST_000715,Male,56,2254.9,Month-to-month,Premium,No
+CUST_000716,Female,1,2191.53,Month-to-month,Standard,No
+CUST_000717,Male,8,1612.35,Two year,Standard,No
+CUST_000718,Female,46,2609.76,One year,Standard,No
+CUST_000719,Other,1,1714.41,Two year,Enterprise,No
+CUST_000720,Female,23,1388.03,One year,Premium,No
+CUST_000721,Male,19,2289.19,Month-to-month,Standard,No
+CUST_000722,Female,40,4602.0,Month-to-month,Basic,No
+CUST_000723,Male,9,5000.0,Month-to-month,Standard,No
+CUST_000724,Male,6,1951.05,Month-to-month,Standard,No
+CUST_000725,Female,8,727.3,Month-to-month,Standard,No
+CUST_000726,Male,17,3059.59,Two year,Enterprise,No
+CUST_000727,Male,10,3878.18,Two year,Premium,No
+CUST_000728,Female,25,2184.91,Month-to-month,Premium,No
+CUST_000729,Female,36,371.94,Month-to-month,Standard,No
+CUST_000730,Other,54,1437.52,Two year,Enterprise,No
+CUST_000731,Male,41,1500.49,One year,Enterprise,No
+CUST_000732,Male,72,2606.43,Month-to-month,Basic,No
+CUST_000733,Male,27,665.19,One year,Basic,No
+CUST_000734,Male,54,1150.55,One year,Enterprise,No
+CUST_000735,Male,21,2293.11,Month-to-month,Premium,No
+CUST_000736,Female,10,5000.0,Month-to-month,Basic,No
+CUST_000737,Male,34,685.29,Two year,Premium,No
+CUST_000738,Female,4,3846.81,One year,Standard,No
+CUST_000739,Male,40,2540.33,One year,Enterprise,No
+CUST_000740,Female,47,2248.72,One year,Basic,No
+CUST_000741,Female,12,3995.3,Month-to-month,Enterprise,No
+CUST_000742,Female,14,3110.54,Month-to-month,Standard,No
+CUST_000743,Male,21,777.12,One year,Basic,No
+CUST_000744,Male,15,1480.46,Month-to-month,Basic,No
+CUST_000745,Female,8,1177.61,Two year,Standard,No
+CUST_000746,Male,36,2107.8,Month-to-month,Premium,No
+CUST_000747,Male,34,1238.92,One year,Standard,No
+CUST_000748,Male,4,2917.36,Two year,Premium,No
+CUST_000749,Female,38,2689.0,Month-to-month,Premium,No
+CUST_000750,Female,29,3664.93,Two year,Premium,No
+CUST_000751,Female,2,1714.06,Month-to-month,Premium,No
+CUST_000752,Male,19,2138.25,One year,Enterprise,No
+CUST_000753,Male,24,2727.94,One year,Basic,No
+CUST_000754,Female,27,1403.16,One year,Premium,No
+CUST_000755,Female,3,2235.57,One year,Standard,No
+CUST_000756,Male,15,5000.0,Two year,Standard,No
+CUST_000757,Female,15,688.16,Two year,Premium,No
+CUST_000758,Male,9,4210.3,Month-to-month,Standard,Yes
+CUST_000759,Male,8,1597.02,Month-to-month,Premium,No
+CUST_000760,Male,16,1398.79,Two year,Standard,No
+CUST_000761,Male,11,2162.26,Month-to-month,Premium,No
+CUST_000762,Other,5,1745.12,One year,Standard,No
+CUST_000763,Male,31,2309.4,Month-to-month,Standard,No
+CUST_000764,Female,6,2846.14,Month-to-month,Premium,No
+CUST_000765,Other,23,1488.77,Two year,Basic,No
+CUST_000766,Male,16,1844.01,One year,Basic,No
+CUST_000767,Male,4,1082.9,Month-to-month,Premium,Yes
+CUST_000768,Other,7,889.03,One year,Standard,No
+CUST_000769,Male,5,2355.23,Month-to-month,Basic,No
+CUST_000770,Female,15,1655.41,Month-to-month,Standard,No
+CUST_000771,Female,12,856.75,One year,Basic,No
+CUST_000772,Female,13,4906.38,Two year,Premium,No
+CUST_000773,Male,1,1046.66,Month-to-month,Enterprise,No
+CUST_000774,Male,11,2882.19,One year,Standard,No
+CUST_000775,Female,44,2186.59,One year,Basic,No
+CUST_000776,Female,9,4935.58,Month-to-month,Premium,Yes
+CUST_000777,Female,13,1765.12,Month-to-month,Premium,No
+CUST_000778,Female,22,2343.99,One year,Premium,No
+CUST_000779,Male,19,1397.75,One year,Standard,No
+CUST_000780,Male,8,3748.94,Month-to-month,Standard,Yes
+CUST_000781,Female,7,4432.19,One year,Standard,No
+CUST_000782,Male,3,4337.62,Month-to-month,Premium,Yes
+CUST_000783,Male,3,2589.52,Month-to-month,Premium,Yes
+CUST_000784,Male,43,1614.52,One year,Standard,No
+CUST_000785,Female,12,616.89,Two year,Standard,No
+CUST_000786,Other,20,1910.81,Month-to-month,Standard,No
+CUST_000787,Female,14,1046.99,Two year,Standard,No
+CUST_000788,Male,40,768.58,Two year,Standard,No
+CUST_000789,Male,5,3384.57,Two year,Premium,No
+CUST_000790,Female,28,438.45,Month-to-month,Premium,No
+CUST_000791,Male,31,940.88,Month-to-month,Premium,No
+CUST_000792,Female,14,583.74,One year,Basic,No
+CUST_000793,Female,2,885.95,One year,Standard,No
+CUST_000794,Female,60,1125.23,One year,Enterprise,No
+CUST_000795,Male,32,5000.0,Month-to-month,Basic,Yes
+CUST_000796,Male,72,5000.0,Two year,Standard,No
+CUST_000797,Female,31,1620.45,One year,Enterprise,No
+CUST_000798,Female,50,1193.33,Two year,Premium,No
+CUST_000799,Female,3,2985.12,Month-to-month,Standard,No
+CUST_000800,Male,31,3028.53,One year,Premium,No
+CUST_000801,Female,44,932.46,Two year,Basic,No
+CUST_000802,Female,14,1701.44,Month-to-month,Standard,No
+CUST_000803,Other,11,2072.37,One year,Basic,No
+CUST_000804,Male,19,3752.43,Two year,Standard,No
+CUST_000805,Male,4,954.83,Month-to-month,Standard,Yes
+CUST_000806,Male,10,1585.59,Two year,Enterprise,No
+CUST_000807,Male,17,2576.3,Month-to-month,Enterprise,No
+CUST_000808,Female,11,2263.35,Two year,Standard,No
+CUST_000809,Male,6,2191.72,Month-to-month,Standard,No
+CUST_000810,Male,13,2757.89,One year,Basic,No
+CUST_000811,Female,4,1811.7,Month-to-month,Premium,Yes
+CUST_000812,Female,7,1128.18,Month-to-month,Standard,No
+CUST_000813,Female,7,771.18,Two year,Premium,No
+CUST_000814,Female,72,1722.34,One year,Enterprise,No
+CUST_000815,Female,12,2137.78,Month-to-month,Standard,No
+CUST_000816,Female,20,433.09,Two year,Basic,No
+CUST_000817,Female,5,1438.45,Month-to-month,Enterprise,No
+CUST_000818,Male,30,2777.25,Month-to-month,Basic,No
+CUST_000819,Male,25,1825.35,One year,Premium,No
+CUST_000820,Female,56,3981.9,Two year,Standard,No
+CUST_000821,Female,22,1207.37,One year,Standard,No
+CUST_000822,Male,20,638.5,Two year,Standard,No
+CUST_000823,Male,2,2239.79,One year,Basic,No
+CUST_000824,Male,23,1641.5,Month-to-month,Premium,No
+CUST_000825,Male,16,660.43,Month-to-month,Basic,No
+CUST_000826,Female,72,2894.29,One year,Premium,No
+CUST_000827,Female,27,2940.95,One year,Standard,No
+CUST_000828,Male,30,1219.51,Two year,Standard,No
+CUST_000829,Male,2,1709.98,One year,Premium,No
+CUST_000830,Male,32,2861.28,Month-to-month,Premium,No
+CUST_000831,Female,12,1566.98,Month-to-month,Enterprise,No
+CUST_000832,Male,54,850.39,Month-to-month,Basic,No
+CUST_000833,Female,2,1424.04,Month-to-month,Premium,Yes
+CUST_000834,Male,3,5000.0,One year,Standard,No
+CUST_000835,Female,8,865.73,Month-to-month,Premium,No
+CUST_000836,Female,72,1039.63,One year,Standard,No
+CUST_000837,Other,7,2844.3,Two year,Basic,No
+CUST_000838,Male,53,3553.1,Two year,Basic,No
+CUST_000839,Female,41,1846.29,Two year,Standard,No
+CUST_000840,Male,12,2857.06,Two year,Enterprise,No
+CUST_000841,Male,16,2479.99,One year,Standard,No
+CUST_000842,Female,58,1543.47,One year,Premium,No
+CUST_000843,Female,23,4302.33,Month-to-month,Standard,No
+CUST_000844,Other,2,1163.26,Month-to-month,Standard,Yes
+CUST_000845,Male,39,1750.58,Month-to-month,Basic,No
+CUST_000846,Other,13,2841.96,Month-to-month,Standard,No
+CUST_000847,Female,32,862.87,Month-to-month,Premium,No
+CUST_000848,Female,48,2309.11,Month-to-month,Standard,No
+CUST_000849,Male,72,2437.49,Two year,Premium,No
+CUST_000850,Male,21,1584.98,Two year,Standard,No
+CUST_000851,Female,23,1611.26,One year,Premium,No
+CUST_000852,Female,59,817.58,Two year,Standard,No
+CUST_000853,Male,43,5000.0,Month-to-month,Basic,No
+CUST_000854,Male,8,1082.35,Month-to-month,Standard,No
+CUST_000855,Male,28,2155.92,One year,Premium,No
+CUST_000856,Male,33,762.58,Month-to-month,Basic,No
+CUST_000857,Female,54,1629.6,Month-to-month,Basic,No
+CUST_000858,Male,44,2827.58,Month-to-month,Premium,No
+CUST_000859,Male,45,2248.26,Month-to-month,Basic,No
+CUST_000860,Female,35,1064.92,Month-to-month,Premium,No
+CUST_000861,Male,30,462.97,Two year,Premium,No
+CUST_000862,Male,72,873.62,Month-to-month,Premium,No
+CUST_000863,Female,3,2387.16,Two year,Enterprise,No
+CUST_000864,Male,22,1657.98,Month-to-month,Enterprise,No
+CUST_000865,Female,41,1734.65,Two year,Standard,No
+CUST_000866,Female,43,3411.24,One year,Enterprise,No
+CUST_000867,Male,22,845.29,One year,Basic,No
+CUST_000868,Female,14,1155.7,One year,Standard,No
+CUST_000869,Female,25,987.45,Month-to-month,Premium,No
+CUST_000870,Male,31,911.3,One year,Enterprise,No
+CUST_000871,Other,26,884.73,Month-to-month,Standard,No
+CUST_000872,Female,3,1936.13,Month-to-month,Standard,No
+CUST_000873,Female,27,1121.87,One year,Enterprise,No
+CUST_000874,Male,10,1805.16,One year,Premium,No
+CUST_000875,Male,7,1331.69,One year,Basic,No
+CUST_000876,Female,49,3500.33,Month-to-month,Basic,No
+CUST_000877,Male,1,940.13,Two year,Enterprise,No
+CUST_000878,Female,17,1373.07,Two year,Standard,No
+CUST_000879,Female,11,3847.26,Month-to-month,Basic,Yes
+CUST_000880,Male,4,2414.89,Two year,Standard,No
+CUST_000881,Male,72,2283.65,Two year,Standard,No
+CUST_000882,Female,40,2751.09,Two year,Enterprise,No
+CUST_000883,Female,72,953.26,Month-to-month,Premium,No
+CUST_000884,Other,6,4296.45,Month-to-month,Standard,No
+CUST_000885,Female,7,1820.23,Month-to-month,Premium,No
+CUST_000886,Male,44,3535.91,One year,Standard,No
+CUST_000887,Male,2,1405.78,Month-to-month,Premium,Yes
+CUST_000888,Female,1,1376.23,Month-to-month,Standard,No
+CUST_000889,Male,17,1743.48,Month-to-month,Basic,No
+CUST_000890,Male,5,4033.02,Month-to-month,Premium,Yes
+CUST_000891,Male,4,1151.14,Two year,Basic,No
+CUST_000892,Male,27,1158.37,Month-to-month,Premium,No
+CUST_000893,Male,53,2026.92,Month-to-month,Standard,No
+CUST_000894,Female,72,3610.68,Month-to-month,Standard,No
+CUST_000895,Male,7,702.75,Two year,Basic,No
+CUST_000896,Male,11,2707.12,Month-to-month,Standard,No
+CUST_000897,Male,13,1621.78,Two year,Basic,No
+CUST_000898,Female,2,1171.84,Month-to-month,Basic,Yes
+CUST_000899,Male,11,2680.38,One year,Standard,No
+CUST_000900,Male,46,1261.47,One year,Enterprise,No
+CUST_000901,Female,72,1861.04,One year,Basic,No
+CUST_000902,Female,40,3854.21,Month-to-month,Standard,No
+CUST_000903,Female,30,1264.89,Month-to-month,Enterprise,Yes
+CUST_000904,Female,1,2242.89,Two year,Premium,No
+CUST_000905,Female,2,2461.33,One year,Enterprise,No
+CUST_000906,Female,3,4638.85,Month-to-month,Basic,Yes
+CUST_000907,Male,13,3393.56,Month-to-month,Standard,No
+CUST_000908,Male,8,3615.87,Month-to-month,Enterprise,No
+CUST_000909,Male,17,790.47,Month-to-month,Enterprise,No
+CUST_000910,Female,26,624.35,Month-to-month,Basic,No
+CUST_000911,Male,6,3291.68,One year,Standard,No
+CUST_000912,Male,12,3056.13,Month-to-month,Enterprise,No
+CUST_000913,Female,9,1869.38,Month-to-month,Standard,No
+CUST_000914,Female,2,1690.22,Month-to-month,Standard,Yes
+CUST_000915,Female,15,2243.47,Month-to-month,Standard,No
+CUST_000916,Male,33,2283.78,Month-to-month,Standard,No
+CUST_000917,Female,14,1425.65,One year,Standard,No
+CUST_000918,Male,45,1318.98,Month-to-month,Premium,No
+CUST_000919,Male,60,1099.21,Month-to-month,Premium,No
+CUST_000920,Male,3,966.4,Month-to-month,Basic,Yes
+CUST_000921,Male,38,994.19,Month-to-month,Basic,No
+CUST_000922,Female,6,1714.07,Two year,Premium,No
+CUST_000923,Female,10,1454.87,Month-to-month,Enterprise,No
+CUST_000924,Male,31,1247.37,Two year,Basic,No
+CUST_000925,Female,13,2431.97,One year,Enterprise,No
+CUST_000926,Male,29,3111.08,One year,Standard,No
+CUST_000927,Male,16,3582.58,Two year,Premium,No
+CUST_000928,Female,5,1024.89,One year,Premium,No
+CUST_000929,Male,11,1389.01,Month-to-month,Basic,No
+CUST_000930,Female,72,4232.18,Month-to-month,Enterprise,No
+CUST_000931,Male,5,627.52,One year,Premium,No
+CUST_000932,Male,4,5000.0,Month-to-month,Standard,Yes
+CUST_000933,Other,27,2789.16,One year,Premium,No
+CUST_000934,Female,10,2780.35,Month-to-month,Standard,No
+CUST_000935,Male,3,683.73,Month-to-month,Basic,Yes
+CUST_000936,Male,29,1043.53,Month-to-month,Standard,No
+CUST_000937,Female,29,3352.09,Month-to-month,Premium,Yes
+CUST_000938,Female,17,3098.69,Two year,Standard,No
+CUST_000939,Female,4,1074.13,Month-to-month,Premium,Yes
+CUST_000940,Female,72,2489.67,One year,Standard,No
+CUST_000941,Male,28,3819.47,Month-to-month,Enterprise,No
+CUST_000942,Male,21,1629.68,Two year,Basic,No
+CUST_000943,Male,6,4958.09,Month-to-month,Standard,No
+CUST_000944,Male,17,1442.21,Two year,Standard,No
+CUST_000945,Male,72,2469.07,One year,Premium,No
+CUST_000946,Other,10,2772.51,Two year,Basic,No
+CUST_000947,Female,37,1650.04,Two year,Basic,No
+CUST_000948,Male,41,5000.0,Month-to-month,Basic,Yes
+CUST_000949,Female,25,4275.67,One year,Basic,No
+CUST_000950,Male,56,1316.51,Month-to-month,Standard,No
+CUST_000951,Male,60,379.08,One year,Premium,No
+CUST_000952,Male,4,2360.82,Month-to-month,Enterprise,Yes
+CUST_000953,Female,18,1122.09,Month-to-month,Standard,No
+CUST_000954,Female,23,3310.67,One year,Premium,No
+CUST_000955,Female,11,2956.74,Two year,Premium,No
+CUST_000956,Other,10,1495.54,One year,Standard,No
+CUST_000957,Male,16,5000.0,Month-to-month,Standard,No
+CUST_000958,Female,16,1321.23,One year,Basic,No
+CUST_000959,Male,29,926.79,One year,Basic,No
+CUST_000960,Male,41,2028.34,One year,Basic,No
+CUST_000961,Female,2,754.09,Month-to-month,Standard,Yes
+CUST_000962,Male,32,1103.61,Month-to-month,Standard,No
+CUST_000963,Female,66,1593.31,Two year,Standard,No
+CUST_000964,Other,10,2227.76,One year,Standard,No
+CUST_000965,Male,6,1235.09,One year,Standard,No
+CUST_000966,Female,9,1173.09,Month-to-month,Standard,No
+CUST_000967,Female,47,5000.0,Two year,Premium,No
+CUST_000968,Male,30,1694.35,Two year,Premium,No
+CUST_000969,Male,68,3712.15,One year,Premium,No
+CUST_000970,Female,35,2048.35,Month-to-month,Enterprise,No
+CUST_000971,Female,30,2162.49,Two year,Enterprise,No
+CUST_000972,Male,33,1150.6,Month-to-month,Enterprise,No
+CUST_000973,Female,28,3918.28,One year,Premium,No
+CUST_000974,Male,28,964.53,Month-to-month,Basic,No
+CUST_000975,Female,1,897.31,One year,Premium,No
+CUST_000976,Female,7,5000.0,One year,Premium,No
+CUST_000977,Female,5,3920.48,Month-to-month,Premium,Yes
+CUST_000978,Female,29,1928.09,One year,Premium,No
+CUST_000979,Female,3,1217.3,Two year,Enterprise,No
+CUST_000980,Male,64,1050.87,Month-to-month,Standard,No
+CUST_000981,Male,18,1241.2,Two year,Standard,No
+CUST_000982,Male,14,1753.95,One year,Standard,No
+CUST_000983,Female,48,2040.08,Two year,Enterprise,No
+CUST_000984,Male,27,2560.73,Month-to-month,Standard,No
+CUST_000985,Male,15,1303.58,Month-to-month,Premium,No
+CUST_000986,Male,33,2813.49,One year,Standard,No
+CUST_000987,Male,2,1278.86,One year,Premium,No
+CUST_000988,Male,6,4347.99,Month-to-month,Basic,No
+CUST_000989,Male,64,1959.65,Month-to-month,Premium,No
+CUST_000990,Male,39,2726.91,One year,Basic,No
+CUST_000991,Male,23,2106.58,Month-to-month,Premium,No
+CUST_000992,Male,9,303.25,Month-to-month,Standard,No
+CUST_000993,Female,45,620.71,Month-to-month,Standard,No
+CUST_000994,Female,15,1093.12,Two year,Standard,No
+CUST_000995,Female,24,3596.8,Two year,Standard,No
+CUST_000996,Other,55,2292.72,Month-to-month,Standard,No
+CUST_000997,Female,9,1835.71,Month-to-month,Standard,No
+CUST_000998,Male,13,2067.47,One year,Basic,No
+CUST_000999,Female,52,1557.92,Two year,Standard,No
+CUST_001000,Male,31,1412.44,Two year,Enterprise,No
+CUST_001001,Other,16,2113.99,Month-to-month,Standard,No
+CUST_001002,Female,4,2721.65,Two year,Standard,No
+CUST_001003,Male,11,1655.2,One year,Premium,No
+CUST_001004,Male,8,2090.56,One year,Premium,No
+CUST_001005,Male,26,2106.59,One year,Premium,No
+CUST_001006,Female,15,5000.0,One year,Premium,No
+CUST_001007,Male,9,2587.86,Month-to-month,Standard,No
+CUST_001008,Female,29,590.73,Month-to-month,Standard,No
+CUST_001009,Male,40,1287.98,One year,Standard,No
+CUST_001010,Female,40,2210.76,Month-to-month,Standard,No
+CUST_001011,Male,33,817.05,Two year,Basic,No
+CUST_001012,Female,1,603.45,One year,Enterprise,No
+CUST_001013,Male,22,1111.46,Month-to-month,Standard,No
+CUST_001014,Female,71,2825.95,Two year,Standard,No
+CUST_001015,Male,45,3593.64,One year,Premium,No
+CUST_001016,Female,14,903.36,One year,Premium,No
+CUST_001017,Male,27,2180.02,One year,Standard,No
+CUST_001018,Female,20,1033.08,One year,Basic,No
+CUST_001019,Female,50,1583.86,One year,Basic,No
+CUST_001020,Female,1,4726.61,Month-to-month,Basic,Yes
+CUST_001021,Female,7,1502.29,Month-to-month,Premium,No
+CUST_001022,Female,32,898.98,One year,Premium,No
+CUST_001023,Male,3,5000.0,One year,Basic,No
+CUST_001024,Male,6,929.25,One year,Basic,No
+CUST_001025,Male,15,547.67,One year,Premium,No
+CUST_001026,Female,25,4729.07,Month-to-month,Premium,Yes
+CUST_001027,Male,48,1798.91,Two year,Standard,No
+CUST_001028,Female,12,863.75,Month-to-month,Enterprise,No
+CUST_001029,Male,39,1806.54,Month-to-month,Basic,No
+CUST_001030,Male,3,299.0,Month-to-month,Basic,Yes
+CUST_001031,Female,23,1547.49,Month-to-month,Premium,No
+CUST_001032,Male,14,2365.13,One year,Standard,No
+CUST_001033,Male,2,1338.84,Month-to-month,Basic,Yes
+CUST_001034,Female,10,1297.84,Month-to-month,Premium,No
+CUST_001035,Female,22,1609.77,Two year,Basic,No
+CUST_001036,Female,45,608.05,Month-to-month,Premium,No
+CUST_001037,Female,72,1643.18,Month-to-month,Basic,No
+CUST_001038,Female,69,4111.45,Two year,Basic,No
+CUST_001039,Female,41,1979.5,Month-to-month,Premium,No
+CUST_001040,Female,19,2177.16,Two year,Premium,No
+CUST_001041,Male,5,733.48,Month-to-month,Premium,Yes
+CUST_001042,Female,1,2013.87,Two year,Basic,No
+CUST_001043,Female,7,1296.62,One year,Standard,No
+CUST_001044,Female,34,5000.0,Month-to-month,Standard,No
+CUST_001045,Female,19,724.5,Month-to-month,Premium,No
+CUST_001046,Male,1,3224.98,Two year,Standard,No
+CUST_001047,Female,2,993.52,Month-to-month,Enterprise,Yes
+CUST_001048,Female,18,3299.81,One year,Standard,No
+CUST_001049,Male,30,1865.89,One year,Premium,No
+CUST_001050,Male,5,2775.22,Two year,Enterprise,No
+CUST_001051,Female,36,1537.66,One year,Enterprise,No
+CUST_001052,Male,8,1083.17,Month-to-month,Premium,No
+CUST_001053,Female,34,1447.09,One year,Standard,No
+CUST_001054,Male,11,3747.86,Two year,Enterprise,No
+CUST_001055,Male,18,680.88,Month-to-month,Premium,No
+CUST_001056,Male,69,1531.1,Two year,Premium,No
+CUST_001057,Male,28,654.97,Month-to-month,Basic,No
+CUST_001058,Male,29,1772.2,Two year,Standard,No
+CUST_001059,Female,57,1736.73,Two year,Enterprise,No
+CUST_001060,Female,22,1856.02,One year,Basic,No
+CUST_001061,Female,11,2174.92,Two year,Standard,No
+CUST_001062,Male,1,2215.05,Month-to-month,Standard,Yes
+CUST_001063,Female,7,1173.95,Two year,Premium,No
+CUST_001064,Female,19,904.74,Month-to-month,Basic,No
+CUST_001065,Female,24,2959.42,One year,Standard,No
+CUST_001066,Male,31,1860.63,Month-to-month,Enterprise,No
+CUST_001067,Male,2,3902.24,One year,Standard,No
+CUST_001068,Female,72,5000.0,Month-to-month,Premium,No
+CUST_001069,Male,8,2644.91,Month-to-month,Standard,No
+CUST_001070,Female,36,2935.55,Month-to-month,Basic,No
+CUST_001071,Female,2,531.37,Two year,Basic,No
+CUST_001072,Male,43,1125.07,One year,Basic,No
+CUST_001073,Female,1,1932.48,Month-to-month,Premium,Yes
+CUST_001074,Female,31,5000.0,One year,Enterprise,No
+CUST_001075,Female,23,1843.6,Two year,Standard,No
+CUST_001076,Male,21,1382.56,Month-to-month,Premium,No
+CUST_001077,Male,11,916.02,Month-to-month,Premium,Yes
+CUST_001078,Female,29,1330.88,One year,Basic,No
+CUST_001079,Male,23,1721.01,Month-to-month,Standard,No
+CUST_001080,Female,2,1518.38,Two year,Enterprise,No
+CUST_001081,Male,8,1390.25,One year,Basic,No
+CUST_001082,Female,1,920.82,One year,Premium,No
+CUST_001083,Male,33,1206.45,Month-to-month,Standard,No
+CUST_001084,Male,16,2142.16,Two year,Standard,No
+CUST_001085,Female,11,2931.32,Month-to-month,Standard,No
+CUST_001086,Male,2,5000.0,One year,Standard,No
+CUST_001087,Female,8,836.7,Month-to-month,Basic,No
+CUST_001088,Male,9,2233.49,Month-to-month,Premium,No
+CUST_001089,Male,3,1862.41,Month-to-month,Standard,Yes
+CUST_001090,Male,13,1428.07,One year,Standard,No
+CUST_001091,Male,14,1329.81,One year,Premium,No
+CUST_001092,Male,2,535.37,Two year,Standard,No
+CUST_001093,Female,38,2875.81,One year,Basic,No
+CUST_001094,Other,3,831.62,Month-to-month,Standard,No
+CUST_001095,Male,1,3422.3,One year,Basic,No
+CUST_001096,Female,4,1173.34,Month-to-month,Basic,Yes
+CUST_001097,Female,28,2764.68,Month-to-month,Basic,No
+CUST_001098,Male,45,1974.52,Two year,Basic,No
+CUST_001099,Female,61,1041.29,Month-to-month,Basic,No
+CUST_001100,Male,72,945.6,Month-to-month,Standard,No
+CUST_001101,Other,38,3922.87,One year,Basic,No
+CUST_001102,Female,38,2817.33,Month-to-month,Standard,No
+CUST_001103,Male,29,3492.69,One year,Basic,No
+CUST_001104,Male,44,2937.85,Month-to-month,Basic,No
+CUST_001105,Male,72,1359.42,Month-to-month,Standard,No
+CUST_001106,Male,55,1170.04,One year,Standard,No
+CUST_001107,Male,21,1823.53,Two year,Basic,No
+CUST_001108,Male,2,1490.57,Month-to-month,Premium,Yes
+CUST_001109,Female,72,5000.0,Month-to-month,Premium,Yes
+CUST_001110,Female,12,2787.63,One year,Standard,No
+CUST_001111,Female,4,2441.38,Month-to-month,Premium,Yes
+CUST_001112,Male,45,2159.56,Month-to-month,Basic,No
+CUST_001113,Male,2,1556.12,Month-to-month,Basic,Yes
+CUST_001114,Female,39,770.8,Month-to-month,Standard,No
+CUST_001115,Male,5,901.56,One year,Standard,No
+CUST_001116,Male,17,659.36,Month-to-month,Premium,No
+CUST_001117,Female,38,4211.38,Month-to-month,Enterprise,Yes
+CUST_001118,Female,9,4842.11,Month-to-month,Standard,No
+CUST_001119,Male,10,2278.38,Month-to-month,Standard,No
+CUST_001120,Male,35,2667.49,Two year,Basic,No
+CUST_001121,Female,20,1079.33,Month-to-month,Enterprise,No
+CUST_001122,Female,48,1775.19,One year,Premium,No
+CUST_001123,Male,7,3668.67,Month-to-month,Basic,No
+CUST_001124,Male,59,3886.37,Month-to-month,Basic,Yes
+CUST_001125,Male,36,1676.81,Two year,Standard,No
+CUST_001126,Female,72,2300.19,Month-to-month,Standard,No
+CUST_001127,Female,4,1449.91,Month-to-month,Standard,Yes
+CUST_001128,Female,27,2518.18,Month-to-month,Premium,No
+CUST_001129,Female,13,1865.95,Month-to-month,Standard,No
+CUST_001130,Male,61,5000.0,One year,Enterprise,No
+CUST_001131,Male,8,1097.09,Two year,Standard,No
+CUST_001132,Female,13,1363.26,Two year,Standard,No
+CUST_001133,Male,2,1360.58,Month-to-month,Premium,Yes
+CUST_001134,Female,15,2067.37,Month-to-month,Standard,No
+CUST_001135,Female,30,588.74,One year,Premium,No
+CUST_001136,Female,63,1571.4,Month-to-month,Standard,No
+CUST_001137,Male,66,947.15,Two year,Standard,No
+CUST_001138,Male,1,3660.99,Two year,Premium,No
+CUST_001139,Female,47,2412.61,One year,Basic,No
+CUST_001140,Female,9,929.87,One year,Enterprise,No
+CUST_001141,Female,1,2134.45,Month-to-month,Enterprise,Yes
+CUST_001142,Female,7,1981.12,Two year,Standard,No
+CUST_001143,Female,1,1376.7,One year,Enterprise,No
+CUST_001144,Male,60,1685.89,One year,Premium,No
+CUST_001145,Female,18,1793.92,One year,Basic,No
+CUST_001146,Female,11,611.52,One year,Standard,No
+CUST_001147,Male,7,1750.65,Month-to-month,Standard,No
+CUST_001148,Female,8,1568.53,Two year,Premium,No
+CUST_001149,Male,72,1903.86,Month-to-month,Standard,No
+CUST_001150,Female,4,5000.0,Two year,Basic,No
+CUST_001151,Female,23,2214.71,One year,Enterprise,No
+CUST_001152,Male,7,1392.62,Month-to-month,Basic,No
+CUST_001153,Female,4,1412.14,Month-to-month,Premium,Yes
+CUST_001154,Female,30,1601.4,Two year,Premium,No
+CUST_001155,Male,64,1854.44,One year,Premium,No
+CUST_001156,Female,10,1015.1,Month-to-month,Premium,No
+CUST_001157,Female,1,672.14,Two year,Standard,No
+CUST_001158,Male,2,3552.89,Month-to-month,Standard,Yes
+CUST_001159,Male,1,1366.42,Two year,Standard,No
+CUST_001160,Female,59,4382.91,Month-to-month,Standard,No
+CUST_001161,Female,1,1553.39,Two year,Basic,No
+CUST_001162,Male,30,2673.28,Two year,Premium,No
+CUST_001163,Female,14,3274.54,One year,Basic,No
+CUST_001164,Female,11,1676.16,One year,Basic,No
+CUST_001165,Male,20,2768.32,Month-to-month,Premium,No
+CUST_001166,Female,8,971.3,One year,Premium,No
+CUST_001167,Female,32,2663.5,Month-to-month,Standard,Yes
+CUST_001168,Male,5,1297.51,Two year,Basic,No
+CUST_001169,Female,1,3175.46,Two year,Standard,Yes
+CUST_001170,Male,25,5000.0,Month-to-month,Standard,No
+CUST_001171,Male,24,1605.37,One year,Premium,No
+CUST_001172,Male,1,934.33,One year,Standard,No
+CUST_001173,Male,29,1401.35,Month-to-month,Standard,No
+CUST_001174,Male,19,1393.2,Month-to-month,Basic,No
+CUST_001175,Female,7,2522.72,Two year,Basic,No
+CUST_001176,Other,61,815.92,Two year,Enterprise,No
+CUST_001177,Male,13,1772.5,Month-to-month,Basic,No
+CUST_001178,Male,5,1302.16,One year,Enterprise,No
+CUST_001179,Female,52,667.91,Month-to-month,Premium,No
+CUST_001180,Female,27,4067.56,Two year,Standard,No
+CUST_001181,Female,6,1144.74,One year,Premium,No
+CUST_001182,Female,50,2534.85,Two year,Basic,No
+CUST_001183,Female,7,900.22,Two year,Premium,No
+CUST_001184,Male,72,4709.91,One year,Basic,No
+CUST_001185,Male,31,928.74,Month-to-month,Enterprise,No
+CUST_001186,Male,19,2155.36,One year,Enterprise,No
+CUST_001187,Female,9,2198.61,Month-to-month,Premium,No
+CUST_001188,Male,1,1061.37,Month-to-month,Standard,Yes
+CUST_001189,Male,22,3412.01,Two year,Enterprise,No
+CUST_001190,Male,10,1632.78,One year,Standard,No
+CUST_001191,Female,1,1836.93,Month-to-month,Basic,Yes
+CUST_001192,Male,14,655.06,Month-to-month,Enterprise,No
+CUST_001193,Male,52,2270.38,Two year,Standard,No
+CUST_001194,Female,72,1486.54,Month-to-month,Premium,No
+CUST_001195,Male,18,3569.66,One year,Basic,No
+CUST_001196,Male,19,1531.91,Month-to-month,Standard,No
+CUST_001197,Male,15,5000.0,Month-to-month,Basic,No
+CUST_001198,Male,25,1394.64,One year,Enterprise,No
+CUST_001199,Female,34,1692.91,Month-to-month,Standard,No
+CUST_001200,Male,5,2080.56,Month-to-month,Premium,Yes
+CUST_001201,Female,8,803.27,One year,Basic,No
+CUST_001202,Female,45,4117.97,Month-to-month,Premium,No
+CUST_001203,Female,1,1460.28,Month-to-month,Enterprise,No
+CUST_001204,Male,20,1756.72,Two year,Premium,No
+CUST_001205,Female,68,1232.72,Two year,Basic,No
+CUST_001206,Female,9,648.97,Two year,Standard,No
+CUST_001207,Female,72,1661.45,Month-to-month,Enterprise,No
+CUST_001208,Male,28,3045.44,Month-to-month,Standard,Yes
+CUST_001209,Female,18,630.58,One year,Premium,No
+CUST_001210,Male,5,2323.73,Month-to-month,Basic,No
+CUST_001211,Female,14,1088.6,Month-to-month,Premium,No
+CUST_001212,Female,3,1939.22,One year,Premium,No
+CUST_001213,Male,21,1348.87,Month-to-month,Enterprise,No
+CUST_001214,Female,20,2069.12,Month-to-month,Premium,No
+CUST_001215,Male,11,1465.83,Month-to-month,Standard,No
+CUST_001216,Female,40,2894.29,Two year,Enterprise,No
+CUST_001217,Male,11,928.18,One year,Enterprise,No
+CUST_001218,Female,17,2108.97,Month-to-month,Standard,No
+CUST_001219,Female,52,1597.42,Month-to-month,Standard,No
+CUST_001220,Female,72,1183.42,One year,Premium,No
+CUST_001221,Female,47,1704.36,One year,Premium,No
+CUST_001222,Male,21,882.69,Month-to-month,Basic,No
+CUST_001223,Female,1,2112.89,Month-to-month,Basic,Yes
+CUST_001224,Male,6,2020.0,One year,Standard,No
+CUST_001225,Female,16,511.14,Month-to-month,Standard,No
+CUST_001226,Female,10,1856.81,Two year,Basic,No
+CUST_001227,Male,52,2674.87,Month-to-month,Basic,No
+CUST_001228,Other,23,786.95,One year,Standard,No
+CUST_001229,Male,36,1817.23,Month-to-month,Premium,No
+CUST_001230,Male,10,1663.15,Month-to-month,Basic,No
+CUST_001231,Male,16,1832.14,Month-to-month,Basic,No
+CUST_001232,Female,60,814.03,Month-to-month,Basic,No
+CUST_001233,Female,6,1623.38,Two year,Enterprise,No
+CUST_001234,Male,31,746.31,One year,Standard,No
+CUST_001235,Female,26,1218.1,One year,Premium,No
+CUST_001236,Male,20,904.35,Two year,Basic,No
+CUST_001237,Male,6,2129.53,One year,Standard,No
+CUST_001238,Female,23,1238.35,Two year,Premium,No
+CUST_001239,Male,28,822.95,Month-to-month,Enterprise,No
+CUST_001240,Female,15,1907.45,One year,Basic,No
+CUST_001241,Male,49,930.22,Month-to-month,Basic,No
+CUST_001242,Male,41,1096.64,Two year,Standard,No
+CUST_001243,Female,36,2103.15,One year,Standard,No
+CUST_001244,Male,5,1692.2,One year,Premium,No
+CUST_001245,Female,46,1797.49,One year,Standard,No
+CUST_001246,Male,7,3049.91,Month-to-month,Premium,No
+CUST_001247,Female,34,1051.48,One year,Enterprise,No
+CUST_001248,Female,53,1467.27,Month-to-month,Standard,No
+CUST_001249,Female,20,2079.65,One year,Premium,No
+CUST_001250,Male,72,1632.39,One year,Premium,No
+CUST_001251,Female,72,371.51,Month-to-month,Enterprise,No
+CUST_001252,Male,36,1830.31,Two year,Premium,No
+CUST_001253,Male,13,1997.44,Month-to-month,Enterprise,No
+CUST_001254,Male,9,2100.27,Month-to-month,Standard,No
+CUST_001255,Male,5,2293.81,Month-to-month,Premium,No
+CUST_001256,Male,44,1419.34,Month-to-month,Basic,No
+CUST_001257,Female,2,1695.36,Month-to-month,Basic,Yes
+CUST_001258,Female,5,1142.0,One year,Basic,No
+CUST_001259,Female,4,3087.55,One year,Premium,No
+CUST_001260,Female,13,2367.19,Month-to-month,Standard,No
+CUST_001261,Female,9,2028.6,Two year,Basic,No
+CUST_001262,Female,3,2734.09,One year,Standard,No
+CUST_001263,Male,63,1320.05,Month-to-month,Premium,No
+CUST_001264,Female,1,1182.48,One year,Standard,No
+CUST_001265,Female,22,5000.0,Two year,Premium,No
+CUST_001266,Male,31,1171.51,One year,Basic,No
+CUST_001267,Female,11,2669.14,Two year,Premium,No
+CUST_001268,Female,10,1922.2,Month-to-month,Standard,No
+CUST_001269,Female,6,4784.7,Two year,Premium,No
+CUST_001270,Female,72,544.12,One year,Enterprise,No
+CUST_001271,Female,2,1464.81,One year,Standard,No
+CUST_001272,Female,19,3002.17,Two year,Basic,No
+CUST_001273,Female,7,1589.57,One year,Basic,No
+CUST_001274,Female,9,3909.3,One year,Premium,No
+CUST_001275,Female,3,1480.58,One year,Enterprise,No
+CUST_001276,Male,44,2293.36,One year,Basic,No
+CUST_001277,Male,6,1631.25,Two year,Premium,No
+CUST_001278,Male,20,580.34,One year,Premium,No
+CUST_001279,Female,29,966.78,Month-to-month,Basic,No
+CUST_001280,Female,10,995.18,One year,Premium,No
+CUST_001281,Female,11,5000.0,One year,Standard,No
+CUST_001282,Male,36,933.66,Month-to-month,Basic,No
+CUST_001283,Female,16,758.31,Month-to-month,Enterprise,No
+CUST_001284,Female,22,1992.76,Month-to-month,Standard,No
+CUST_001285,Female,49,3357.37,Month-to-month,Premium,No
+CUST_001286,Male,27,2366.58,Month-to-month,Enterprise,No
+CUST_001287,Male,3,1223.27,Month-to-month,Basic,Yes
+CUST_001288,Other,33,1446.69,Two year,Premium,No
+CUST_001289,Female,6,1749.76,Two year,Basic,No
+CUST_001290,Other,5,1303.88,Month-to-month,Basic,Yes
+CUST_001291,Female,43,2254.05,Two year,Basic,No
+CUST_001292,Male,13,1265.86,One year,Basic,No
+CUST_001293,Male,30,1270.35,One year,Standard,No
+CUST_001294,Male,24,2070.18,One year,Enterprise,No
+CUST_001295,Female,10,621.46,One year,Premium,No
+CUST_001296,Male,21,1234.21,Two year,Enterprise,No
+CUST_001297,Male,21,1469.25,One year,Premium,No
+CUST_001298,Female,18,2545.53,One year,Standard,No
+CUST_001299,Male,4,1737.09,Month-to-month,Standard,Yes
+CUST_001300,Female,4,4721.46,Two year,Premium,No
+CUST_001301,Female,25,3477.89,Two year,Premium,No
+CUST_001302,Female,11,1748.68,One year,Enterprise,No
+CUST_001303,Male,1,2790.32,One year,Premium,No
+CUST_001304,Male,7,1438.22,Month-to-month,Standard,No
+CUST_001305,Male,49,906.92,Month-to-month,Enterprise,No
+CUST_001306,Male,39,2914.55,Month-to-month,Standard,No
+CUST_001307,Other,1,900.65,Month-to-month,Premium,No
+CUST_001308,Male,68,4857.91,One year,Basic,No
+CUST_001309,Female,60,1496.81,Month-to-month,Basic,No
+CUST_001310,Female,11,1259.94,Month-to-month,Standard,No
+CUST_001311,Male,37,4138.27,Two year,Enterprise,No
+CUST_001312,Male,40,1711.53,Month-to-month,Premium,No
+CUST_001313,Female,29,1521.84,One year,Enterprise,No
+CUST_001314,Female,72,1755.06,Month-to-month,Premium,No
+CUST_001315,Male,21,5000.0,Month-to-month,Basic,No
+CUST_001316,Female,6,2080.98,Month-to-month,Basic,No
+CUST_001317,Male,20,3888.77,Month-to-month,Enterprise,No
+CUST_001318,Female,55,2116.66,One year,Enterprise,No
+CUST_001319,Male,5,3175.2,Two year,Basic,No
+CUST_001320,Male,5,2160.13,One year,Basic,No
+CUST_001321,Male,14,1295.68,Month-to-month,Premium,No
+CUST_001322,Female,18,3649.94,Month-to-month,Enterprise,No
+CUST_001323,Male,31,615.5,Month-to-month,Standard,No
+CUST_001324,Male,12,1133.24,One year,Premium,No
+CUST_001325,Female,18,509.43,Month-to-month,Basic,No
+CUST_001326,Male,1,2364.38,One year,Basic,No
+CUST_001327,Other,3,2654.01,Month-to-month,Basic,Yes
+CUST_001328,Female,14,1999.54,Month-to-month,Enterprise,No
+CUST_001329,Female,52,1178.46,Month-to-month,Enterprise,No
+CUST_001330,Female,3,1700.09,Month-to-month,Premium,Yes
+CUST_001331,Male,39,2142.12,Month-to-month,Standard,No
+CUST_001332,Female,36,2086.29,One year,Enterprise,No
+CUST_001333,Male,21,799.13,Two year,Basic,No
+CUST_001334,Female,3,1031.59,One year,Enterprise,No
+CUST_001335,Female,20,1938.85,One year,Standard,No
+CUST_001336,Male,13,1489.01,Two year,Enterprise,No
+CUST_001337,Male,58,2726.74,Month-to-month,Enterprise,No
+CUST_001338,Male,38,3781.93,Month-to-month,Basic,No
+CUST_001339,Male,34,1878.74,Month-to-month,Standard,No
+CUST_001340,Male,23,864.21,Two year,Premium,No
+CUST_001341,Male,7,1627.35,Month-to-month,Premium,No
+CUST_001342,Male,52,2245.08,One year,Standard,No
+CUST_001343,Female,28,1441.76,Two year,Basic,No
+CUST_001344,Female,26,4459.56,Month-to-month,Basic,No
+CUST_001345,Male,17,558.74,Month-to-month,Basic,No
+CUST_001346,Male,21,2054.21,One year,Premium,No
+CUST_001347,Female,16,773.73,One year,Basic,No
+CUST_001348,Male,37,5000.0,Month-to-month,Standard,Yes
+CUST_001349,Female,9,3615.46,Month-to-month,Standard,Yes
+CUST_001350,Male,5,1699.42,Month-to-month,Standard,No
+CUST_001351,Male,72,3020.52,Month-to-month,Standard,No
+CUST_001352,Female,62,1730.95,One year,Basic,No
+CUST_001353,Female,41,745.91,One year,Basic,No
+CUST_001354,Female,53,1849.15,Two year,Basic,No
+CUST_001355,Male,42,2470.43,Two year,Standard,No
+CUST_001356,Female,54,3242.86,Month-to-month,Basic,Yes
+CUST_001357,Male,41,1708.86,Month-to-month,Standard,No
+CUST_001358,Female,9,1003.44,Month-to-month,Basic,No
+CUST_001359,Female,5,2283.79,One year,Standard,No
+CUST_001360,Male,35,1354.73,One year,Basic,No
+CUST_001361,Male,4,3182.18,Month-to-month,Premium,Yes
+CUST_001362,Male,27,5000.0,Month-to-month,Premium,Yes
+CUST_001363,Female,72,1068.16,Month-to-month,Standard,Yes
+CUST_001364,Female,72,1297.98,Two year,Standard,No
+CUST_001365,Male,31,2122.82,Month-to-month,Premium,No
+CUST_001366,Female,16,949.24,Month-to-month,Premium,No
+CUST_001367,Female,23,1718.49,One year,Premium,No
+CUST_001368,Male,45,1294.04,Month-to-month,Premium,No
+CUST_001369,Female,8,1633.28,Month-to-month,Standard,No
+CUST_001370,Female,3,1452.82,Month-to-month,Standard,Yes
+CUST_001371,Female,26,3068.72,Month-to-month,Standard,No
+CUST_001372,Female,5,1104.15,Month-to-month,Enterprise,Yes
+CUST_001373,Female,35,1683.54,Two year,Standard,No
+CUST_001374,Male,24,1354.13,One year,Premium,No
+CUST_001375,Female,22,1217.94,Month-to-month,Basic,No
+CUST_001376,Female,20,458.25,Two year,Standard,No
+CUST_001377,Male,40,3392.04,One year,Enterprise,No
+CUST_001378,Male,45,1080.1,One year,Standard,No
+CUST_001379,Male,2,1584.03,Month-to-month,Enterprise,No
+CUST_001380,Male,7,2229.19,Month-to-month,Basic,No
+CUST_001381,Female,55,480.2,Month-to-month,Standard,No
+CUST_001382,Female,72,3228.43,Month-to-month,Premium,No
+CUST_001383,Female,28,3178.03,Two year,Standard,No
+CUST_001384,Male,20,3230.99,One year,Premium,No
+CUST_001385,Female,39,1811.08,One year,Premium,No
+CUST_001386,Male,3,1101.65,Two year,Standard,No
+CUST_001387,Female,4,1977.28,Month-to-month,Basic,No
+CUST_001388,Female,20,1015.43,One year,Enterprise,No
+CUST_001389,Female,16,3460.18,One year,Premium,No
+CUST_001390,Male,5,1472.26,One year,Enterprise,No
+CUST_001391,Female,11,3688.61,One year,Standard,No
+CUST_001392,Male,9,3562.22,Month-to-month,Basic,No
+CUST_001393,Female,23,1059.13,Month-to-month,Enterprise,No
+CUST_001394,Female,3,3751.5,Month-to-month,Standard,Yes
+CUST_001395,Female,14,4210.33,Two year,Basic,No
+CUST_001396,Male,21,1951.36,Month-to-month,Premium,No
+CUST_001397,Female,4,1399.23,Month-to-month,Standard,Yes
+CUST_001398,Male,22,4655.55,One year,Premium,No
+CUST_001399,Male,19,3514.23,One year,Premium,No
+CUST_001400,Other,8,1490.71,Month-to-month,Standard,No
+CUST_001401,Female,8,3129.13,One year,Basic,No
+CUST_001402,Female,3,4984.49,Month-to-month,Premium,Yes
+CUST_001403,Male,13,1270.45,Month-to-month,Standard,No
+CUST_001404,Male,14,448.96,Two year,Basic,No
+CUST_001405,Male,72,1987.95,One year,Standard,No
+CUST_001406,Male,72,636.86,One year,Enterprise,No
+CUST_001407,Female,72,892.4,Month-to-month,Enterprise,No
+CUST_001408,Female,27,828.96,Month-to-month,Premium,No
+CUST_001409,Male,35,1344.06,Month-to-month,Enterprise,No
+CUST_001410,Female,20,3371.52,Two year,Standard,No
+CUST_001411,Female,18,1112.6,One year,Standard,No
+CUST_001412,Female,29,1934.87,One year,Premium,No
+CUST_001413,Female,8,2424.04,One year,Premium,No
+CUST_001414,Female,47,2698.47,One year,Premium,No
+CUST_001415,Male,16,2334.45,Two year,Basic,No
+CUST_001416,Female,32,1460.97,Month-to-month,Premium,No
+CUST_001417,Male,29,2377.55,Month-to-month,Basic,No
+CUST_001418,Male,6,2383.2,Two year,Standard,No
+CUST_001419,Male,5,831.99,Month-to-month,Basic,Yes
+CUST_001420,Female,7,1484.49,Month-to-month,Standard,No
+CUST_001421,Female,2,1202.43,Month-to-month,Standard,No
+CUST_001422,Male,29,4851.0,Month-to-month,Premium,No
+CUST_001423,Male,2,2504.09,Month-to-month,Standard,No
+CUST_001424,Male,65,3361.37,One year,Premium,No
+CUST_001425,Male,17,5000.0,Month-to-month,Enterprise,No
+CUST_001426,Male,2,2114.18,One year,Enterprise,No
+CUST_001427,Female,31,719.83,Two year,Standard,No
+CUST_001428,Female,24,605.47,Two year,Standard,No
+CUST_001429,Male,22,593.85,One year,Standard,No
+CUST_001430,Female,47,3613.13,One year,Standard,No
+CUST_001431,Male,3,3431.02,Two year,Enterprise,No
+CUST_001432,Female,4,861.53,Month-to-month,Premium,No
+CUST_001433,Female,3,2633.22,Month-to-month,Premium,No
+CUST_001434,Male,6,1540.18,One year,Standard,No
+CUST_001435,Male,29,1658.67,One year,Premium,No
+CUST_001436,Male,22,2306.92,Month-to-month,Standard,No
+CUST_001437,Female,72,1656.66,Month-to-month,Standard,No
+CUST_001438,Male,58,561.81,Month-to-month,Premium,No
+CUST_001439,Male,39,4705.65,One year,Premium,No
+CUST_001440,Female,23,657.76,One year,Basic,No
+CUST_001441,Male,22,2472.59,Month-to-month,Premium,No
+CUST_001442,Female,41,887.38,Month-to-month,Premium,No
+CUST_001443,Female,15,2959.19,Two year,Premium,No
+CUST_001444,Male,5,1991.08,One year,Standard,No
+CUST_001445,Female,50,1091.39,One year,Premium,No
+CUST_001446,Male,1,1353.57,One year,Basic,No
+CUST_001447,Female,37,2367.34,One year,Standard,No
+CUST_001448,Male,12,2321.58,Month-to-month,Premium,No
+CUST_001449,Female,2,1233.56,Month-to-month,Basic,Yes
+CUST_001450,Female,34,2113.66,One year,Premium,No
+CUST_001451,Male,48,1651.51,Month-to-month,Premium,No
+CUST_001452,Male,36,510.11,Month-to-month,Enterprise,No
+CUST_001453,Female,67,3320.9,Month-to-month,Basic,Yes
+CUST_001454,Female,8,1539.03,Month-to-month,Enterprise,No
+CUST_001455,Male,30,1751.19,One year,Standard,No
+CUST_001456,Male,25,1488.12,One year,Enterprise,No
+CUST_001457,Female,24,2276.23,One year,Standard,No
+CUST_001458,Female,9,2453.5,Month-to-month,Basic,No
+CUST_001459,Female,48,1476.13,Month-to-month,Standard,No
+CUST_001460,Male,16,3172.74,Month-to-month,Enterprise,No
+CUST_001461,Other,72,623.42,Two year,Premium,No
+CUST_001462,Male,22,1686.86,Two year,Standard,No
+CUST_001463,Female,40,4931.9,One year,Enterprise,No
+CUST_001464,Female,63,2160.04,Month-to-month,Standard,No
+CUST_001465,Female,16,2735.96,Two year,Standard,No
+CUST_001466,Male,41,1852.48,Month-to-month,Standard,No
+CUST_001467,Female,50,2484.58,Month-to-month,Standard,No
+CUST_001468,Male,8,3306.05,Two year,Basic,No
+CUST_001469,Male,57,1294.23,Two year,Premium,No
+CUST_001470,Male,18,3178.43,Month-to-month,Standard,No
+CUST_001471,Female,9,1436.16,One year,Standard,No
+CUST_001472,Female,70,1729.16,Month-to-month,Enterprise,No
+CUST_001473,Female,4,4032.56,Month-to-month,Basic,Yes
+CUST_001474,Female,20,1859.7,One year,Standard,No
+CUST_001475,Male,6,2645.9,Month-to-month,Basic,No
+CUST_001476,Male,45,3005.45,One year,Basic,No
+CUST_001477,Female,62,1516.48,Month-to-month,Premium,No
+CUST_001478,Female,15,3566.49,One year,Standard,No
+CUST_001479,Male,28,1177.49,Month-to-month,Premium,No
+CUST_001480,Male,22,2928.23,One year,Standard,No
+CUST_001481,Female,63,2057.54,Month-to-month,Premium,No
+CUST_001482,Male,7,994.52,Two year,Standard,No
+CUST_001483,Male,14,2173.45,Month-to-month,Standard,No
+CUST_001484,Female,8,1947.11,Month-to-month,Basic,No
+CUST_001485,Female,27,3428.48,One year,Premium,No
+CUST_001486,Male,3,2061.72,Month-to-month,Standard,No
+CUST_001487,Female,41,1183.94,Month-to-month,Premium,No
+CUST_001488,Female,12,3508.99,One year,Premium,No
+CUST_001489,Female,4,2120.98,Two year,Standard,No
+CUST_001490,Male,10,1154.98,Two year,Standard,No
+CUST_001491,Male,6,1097.03,Two year,Enterprise,No
+CUST_001492,Female,17,3157.69,Month-to-month,Standard,No
+CUST_001493,Male,38,1629.87,One year,Basic,No
+CUST_001494,Male,58,1858.02,One year,Enterprise,No
+CUST_001495,Other,1,2685.1,Month-to-month,Standard,Yes
+CUST_001496,Other,2,1058.36,Two year,Standard,No
+CUST_001497,Female,3,2364.25,One year,Premium,No
+CUST_001498,Male,21,5000.0,Month-to-month,Standard,No
+CUST_001499,Male,24,2563.22,Month-to-month,Basic,No
+CUST_001500,Male,17,4756.84,Month-to-month,Enterprise,No
+CUST_001501,Male,66,1008.68,Two year,Standard,No
+CUST_001502,Female,49,4038.38,Two year,Premium,No
+CUST_001503,Female,31,1192.28,One year,Basic,No
+CUST_001504,Female,43,2408.31,One year,Standard,No
+CUST_001505,Female,6,1349.19,Two year,Enterprise,No
+CUST_001506,Female,27,2411.6,Month-to-month,Premium,No
+CUST_001507,Male,24,1104.7,Month-to-month,Standard,No
+CUST_001508,Male,25,2235.24,One year,Basic,No
+CUST_001509,Female,4,1558.25,One year,Basic,No
+CUST_001510,Female,17,3866.55,One year,Premium,No
+CUST_001511,Male,21,3486.79,Two year,Standard,No
+CUST_001512,Male,53,3354.41,One year,Basic,No
+CUST_001513,Female,16,5000.0,One year,Standard,No
+CUST_001514,Male,11,1217.01,Month-to-month,Basic,No
+CUST_001515,Female,17,988.68,Month-to-month,Standard,No
+CUST_001516,Male,13,1687.1,Two year,Premium,No
+CUST_001517,Male,26,1824.1,Month-to-month,Premium,No
+CUST_001518,Male,5,2077.06,Two year,Enterprise,No
+CUST_001519,Female,16,436.25,One year,Standard,No
+CUST_001520,Female,13,1006.83,One year,Enterprise,No
+CUST_001521,Female,2,3165.74,Month-to-month,Standard,Yes
+CUST_001522,Female,43,2249.83,One year,Enterprise,No
+CUST_001523,Female,7,2239.76,One year,Premium,No
+CUST_001524,Female,25,3543.69,Two year,Standard,No
+CUST_001525,Female,15,2398.93,Month-to-month,Basic,No
+CUST_001526,Female,3,2108.0,One year,Basic,No
+CUST_001527,Male,19,3109.05,Month-to-month,Basic,No
+CUST_001528,Male,38,594.79,Month-to-month,Standard,No
+CUST_001529,Female,28,2568.76,Month-to-month,Standard,No
+CUST_001530,Female,9,1398.4,One year,Basic,No
+CUST_001531,Female,7,2182.98,Month-to-month,Premium,No
+CUST_001532,Male,5,2678.28,Month-to-month,Basic,Yes
+CUST_001533,Female,58,1214.79,Month-to-month,Premium,No
+CUST_001534,Female,7,1423.58,One year,Enterprise,No
+CUST_001535,Male,2,1013.62,Month-to-month,Standard,No
+CUST_001536,Male,1,624.9,Month-to-month,Enterprise,Yes
+CUST_001537,Female,33,1135.53,Month-to-month,Basic,No
+CUST_001538,Male,72,1480.73,Month-to-month,Enterprise,No
+CUST_001539,Female,50,4307.29,One year,Premium,No
+CUST_001540,Female,2,1578.08,Month-to-month,Premium,No
+CUST_001541,Male,17,1559.04,One year,Premium,No
+CUST_001542,Female,29,2383.14,Month-to-month,Standard,No
+CUST_001543,Male,13,5000.0,Two year,Standard,No
+CUST_001544,Male,14,1239.93,One year,Standard,No
+CUST_001545,Female,10,1070.78,Month-to-month,Standard,No
+CUST_001546,Male,31,1545.07,Month-to-month,Premium,No
+CUST_001547,Male,3,1095.19,Month-to-month,Standard,Yes
+CUST_001548,Female,37,1238.76,One year,Basic,No
+CUST_001549,Female,31,1888.5,Month-to-month,Premium,No
+CUST_001550,Female,7,859.66,One year,Standard,No
+CUST_001551,Male,1,1441.82,One year,Premium,No
+CUST_001552,Male,9,3838.98,One year,Standard,No
+CUST_001553,Male,9,4227.5,Month-to-month,Premium,No
+CUST_001554,Female,14,1533.6,One year,Premium,No
+CUST_001555,Female,5,2210.61,Month-to-month,Basic,Yes
+CUST_001556,Male,15,1406.78,Month-to-month,Enterprise,No
+CUST_001557,Male,44,3169.32,One year,Basic,No
+CUST_001558,Female,7,1167.99,One year,Premium,No
+CUST_001559,Female,1,1575.52,Two year,Standard,No
+CUST_001560,Male,1,418.81,Month-to-month,Basic,Yes
+CUST_001561,Male,30,831.04,One year,Premium,No
+CUST_001562,Female,34,641.26,Month-to-month,Standard,No
+CUST_001563,Female,4,2126.98,Month-to-month,Premium,Yes
+CUST_001564,Male,28,1904.5,Month-to-month,Standard,No
+CUST_001565,Female,34,1360.76,Month-to-month,Enterprise,No
+CUST_001566,Other,19,1663.79,Month-to-month,Basic,No
+CUST_001567,Male,38,1525.41,Month-to-month,Basic,No
+CUST_001568,Female,65,1089.32,One year,Basic,No
+CUST_001569,Female,5,596.28,One year,Standard,No
+CUST_001570,Male,16,2639.55,One year,Basic,No
+CUST_001571,Male,49,1741.45,One year,Enterprise,No
+CUST_001572,Male,9,2759.26,Month-to-month,Basic,No
+CUST_001573,Male,45,1276.9,One year,Premium,No
+CUST_001574,Female,24,1059.92,Two year,Standard,No
+CUST_001575,Male,6,2693.83,Two year,Standard,No
+CUST_001576,Male,16,2663.62,Month-to-month,Basic,No
+CUST_001577,Female,33,4414.09,One year,Premium,No
+CUST_001578,Female,21,1280.0,One year,Premium,No
+CUST_001579,Female,6,704.04,Two year,Standard,No
+CUST_001580,Male,4,2286.15,Two year,Enterprise,No
+CUST_001581,Male,24,2275.05,One year,Basic,No
+CUST_001582,Female,26,939.25,One year,Enterprise,No
+CUST_001583,Other,7,695.65,Month-to-month,Premium,No
+CUST_001584,Male,4,2419.58,Month-to-month,Premium,No
+CUST_001585,Female,5,2652.54,Month-to-month,Standard,No
+CUST_001586,Female,10,970.79,One year,Standard,No
+CUST_001587,Female,25,1392.76,Two year,Premium,No
+CUST_001588,Female,11,1742.89,Month-to-month,Standard,No
+CUST_001589,Male,3,1705.97,Month-to-month,Standard,Yes
+CUST_001590,Female,14,3920.57,One year,Premium,No
+CUST_001591,Female,20,3046.17,Two year,Basic,No
+CUST_001592,Female,43,3891.12,One year,Enterprise,No
+CUST_001593,Female,40,1729.19,Month-to-month,Enterprise,No
+CUST_001594,Male,25,1767.35,Two year,Premium,No
+CUST_001595,Male,35,1701.52,One year,Premium,No
+CUST_001596,Male,1,1513.78,One year,Basic,No
+CUST_001597,Female,28,1626.83,Two year,Premium,No
+CUST_001598,Male,23,1561.5,One year,Basic,No
+CUST_001599,Female,50,1269.59,Month-to-month,Premium,No
+CUST_001600,Male,69,3415.4,One year,Standard,No
+CUST_001601,Male,27,799.65,Two year,Basic,No
+CUST_001602,Other,12,1575.4,Two year,Standard,No
+CUST_001603,Male,2,1704.86,Month-to-month,Premium,No
+CUST_001604,Female,24,1746.82,One year,Premium,No
+CUST_001605,Male,57,936.96,Month-to-month,Premium,No
+CUST_001606,Female,14,1409.33,Month-to-month,Enterprise,No
+CUST_001607,Female,26,2345.03,Two year,Enterprise,No
+CUST_001608,Male,4,1020.29,One year,Basic,No
+CUST_001609,Male,10,2420.26,One year,Basic,No
+CUST_001610,Female,22,1288.13,Month-to-month,Enterprise,No
+CUST_001611,Male,47,1194.72,Month-to-month,Premium,No
+CUST_001612,Male,3,3130.92,Month-to-month,Enterprise,Yes
+CUST_001613,Other,6,1581.54,Month-to-month,Standard,No
+CUST_001614,Male,47,5000.0,Two year,Enterprise,No
+CUST_001615,Female,46,1597.18,Month-to-month,Premium,No
+CUST_001616,Female,72,3836.11,One year,Premium,No
+CUST_001617,Male,10,1242.96,One year,Standard,No
+CUST_001618,Male,14,1772.74,One year,Enterprise,No
+CUST_001619,Female,5,1886.7,Two year,Premium,No
+CUST_001620,Male,14,5000.0,Month-to-month,Standard,No
+CUST_001621,Male,20,5000.0,Month-to-month,Basic,No
+CUST_001622,Male,8,1984.3,Two year,Standard,No
+CUST_001623,Female,16,808.29,Month-to-month,Basic,No
+CUST_001624,Male,9,870.48,Month-to-month,Enterprise,No
+CUST_001625,Male,20,1338.54,Month-to-month,Standard,No
+CUST_001626,Female,18,1538.92,One year,Premium,No
+CUST_001627,Female,12,1952.53,Month-to-month,Standard,No
+CUST_001628,Female,21,831.1,One year,Basic,No
+CUST_001629,Male,1,2058.9,Month-to-month,Premium,No
+CUST_001630,Female,18,1397.44,One year,Basic,No
+CUST_001631,Female,17,2154.35,Month-to-month,Standard,No
+CUST_001632,Male,19,933.84,One year,Standard,No
+CUST_001633,Female,2,2838.03,One year,Basic,No
+CUST_001634,Male,7,5000.0,Month-to-month,Standard,No
+CUST_001635,Other,2,1895.78,One year,Enterprise,No
+CUST_001636,Female,5,2832.98,Month-to-month,Standard,Yes
+CUST_001637,Male,72,765.91,Month-to-month,Premium,No
+CUST_001638,Male,1,2683.97,Month-to-month,Basic,Yes
+CUST_001639,Male,5,1478.16,One year,Standard,No
+CUST_001640,Male,6,2034.97,One year,Standard,No
+CUST_001641,Male,9,2982.01,Two year,Standard,No
+CUST_001642,Female,22,2812.68,Month-to-month,Standard,No
+CUST_001643,Male,21,2296.15,Month-to-month,Basic,No
+CUST_001644,Female,29,3348.95,Two year,Basic,No
+CUST_001645,Male,11,865.28,Month-to-month,Premium,No
+CUST_001646,Female,37,1883.81,Two year,Enterprise,No
+CUST_001647,Female,50,2380.06,One year,Enterprise,No
+CUST_001648,Male,4,1447.36,Month-to-month,Standard,No
+CUST_001649,Female,8,1272.7,One year,Premium,No
+CUST_001650,Female,16,878.74,Month-to-month,Standard,No
+CUST_001651,Female,3,1393.01,Month-to-month,Premium,Yes
+CUST_001652,Male,32,3672.69,Two year,Standard,No
+CUST_001653,Male,72,3164.97,One year,Basic,No
+CUST_001654,Female,41,2983.24,Month-to-month,Premium,No
+CUST_001655,Female,9,3568.53,One year,Basic,No
+CUST_001656,Female,23,1597.67,Two year,Standard,No
+CUST_001657,Male,38,1948.86,Month-to-month,Standard,No
+CUST_001658,Male,7,1386.26,One year,Standard,No
+CUST_001659,Male,16,1762.3,Two year,Premium,No
+CUST_001660,Female,50,816.02,Two year,Standard,No
+CUST_001661,Male,9,913.11,One year,Standard,No
+CUST_001662,Female,38,2324.68,One year,Premium,No
+CUST_001663,Female,33,1507.36,One year,Premium,No
+CUST_001664,Other,62,2163.27,One year,Basic,No
+CUST_001665,Male,10,1210.11,One year,Basic,No
+CUST_001666,Male,19,1586.44,One year,Standard,No
+CUST_001667,Female,18,818.78,Two year,Premium,No
+CUST_001668,Female,65,1154.74,One year,Premium,No
+CUST_001669,Male,2,4260.17,Two year,Standard,Yes
+CUST_001670,Male,7,2385.4,Month-to-month,Standard,No
+CUST_001671,Male,10,2781.22,Month-to-month,Enterprise,No
+CUST_001672,Female,21,3835.61,Two year,Basic,No
+CUST_001673,Female,35,2098.88,One year,Standard,No
+CUST_001674,Female,11,1146.47,Month-to-month,Standard,No
+CUST_001675,Female,5,1475.57,Month-to-month,Enterprise,Yes
+CUST_001676,Male,10,2434.96,One year,Standard,No
+CUST_001677,Male,23,1685.04,Month-to-month,Basic,No
+CUST_001678,Female,6,4319.39,One year,Basic,No
+CUST_001679,Male,3,3075.61,Two year,Enterprise,No
+CUST_001680,Male,32,3390.93,Month-to-month,Basic,Yes
+CUST_001681,Male,6,1424.31,Month-to-month,Standard,No
+CUST_001682,Male,13,1882.86,Month-to-month,Standard,No
+CUST_001683,Male,54,2117.6,One year,Standard,No
+CUST_001684,Male,40,2994.99,One year,Enterprise,No
+CUST_001685,Male,2,2431.73,Month-to-month,Standard,Yes
+CUST_001686,Male,8,1417.05,Month-to-month,Standard,No
+CUST_001687,Male,1,2616.63,Month-to-month,Premium,Yes
+CUST_001688,Female,10,1099.52,One year,Standard,No
+CUST_001689,Female,45,862.12,Month-to-month,Premium,No
+CUST_001690,Female,55,2117.92,One year,Premium,No
+CUST_001691,Female,26,5000.0,One year,Premium,No
+CUST_001692,Female,7,3803.43,One year,Standard,No
+CUST_001693,Female,21,987.68,Two year,Premium,No
+CUST_001694,Female,7,2449.11,One year,Basic,No
+CUST_001695,Female,8,2908.09,Month-to-month,Basic,No
+CUST_001696,Male,4,3084.05,Month-to-month,Basic,Yes
+CUST_001697,Male,8,1110.0,Month-to-month,Standard,No
+CUST_001698,Female,6,2670.85,One year,Premium,No
+CUST_001699,Female,32,1189.29,One year,Standard,No
+CUST_001700,Female,5,1397.71,One year,Enterprise,No
+CUST_001701,Male,1,1014.54,One year,Basic,No
+CUST_001702,Male,56,931.83,Month-to-month,Basic,No
+CUST_001703,Male,16,5000.0,One year,Enterprise,No
+CUST_001704,Female,4,2532.18,Two year,Premium,No
+CUST_001705,Female,1,2251.78,Month-to-month,Premium,No
+CUST_001706,Female,21,1162.04,One year,Standard,No
+CUST_001707,Female,29,3294.43,Two year,Premium,No
+CUST_001708,Female,2,1198.07,One year,Standard,No
+CUST_001709,Male,23,2590.05,Month-to-month,Standard,No
+CUST_001710,Male,45,2824.42,Two year,Basic,No
+CUST_001711,Male,19,2348.65,Month-to-month,Standard,No
+CUST_001712,Male,21,583.97,Month-to-month,Standard,No
+CUST_001713,Female,5,2078.04,One year,Premium,No
+CUST_001714,Other,26,647.22,Two year,Basic,No
+CUST_001715,Male,29,1456.06,Month-to-month,Enterprise,No
+CUST_001716,Female,67,1114.63,One year,Standard,No
+CUST_001717,Female,5,4285.98,One year,Standard,No
+CUST_001718,Male,7,697.59,Month-to-month,Standard,No
+CUST_001719,Female,16,706.22,Two year,Standard,No
+CUST_001720,Female,39,3364.59,One year,Standard,No
+CUST_001721,Female,6,962.78,Month-to-month,Enterprise,No
+CUST_001722,Female,25,1242.88,Month-to-month,Enterprise,No
+CUST_001723,Female,72,1761.28,Two year,Basic,No
+CUST_001724,Male,13,1495.21,Month-to-month,Standard,No
+CUST_001725,Male,43,903.25,One year,Basic,No
+CUST_001726,Female,27,1811.77,Month-to-month,Standard,No
+CUST_001727,Male,10,1276.34,Month-to-month,Standard,No
+CUST_001728,Male,12,5000.0,One year,Premium,No
+CUST_001729,Male,19,1773.79,Two year,Standard,No
+CUST_001730,Female,10,4376.62,One year,Standard,No
+CUST_001731,Female,13,2211.22,Two year,Basic,No
+CUST_001732,Male,2,1251.59,Month-to-month,Premium,No
+CUST_001733,Male,6,1040.4,Two year,Enterprise,No
+CUST_001734,Female,14,4223.38,Two year,Standard,No
+CUST_001735,Female,27,2398.38,One year,Standard,No
+CUST_001736,Female,24,4088.3,Month-to-month,Basic,Yes
+CUST_001737,Male,72,1561.32,Month-to-month,Standard,No
+CUST_001738,Female,30,1276.89,Month-to-month,Standard,No
+CUST_001739,Male,47,3364.89,One year,Standard,No
+CUST_001740,Female,4,1475.08,Month-to-month,Basic,Yes
+CUST_001741,Male,38,675.67,One year,Basic,No
+CUST_001742,Male,27,1601.77,Two year,Premium,No
+CUST_001743,Female,52,650.65,One year,Basic,No
+CUST_001744,Male,37,2483.51,Month-to-month,Standard,No
+CUST_001745,Male,18,3173.92,Month-to-month,Standard,Yes
+CUST_001746,Female,1,437.18,Month-to-month,Standard,Yes
+CUST_001747,Female,13,2578.89,One year,Standard,No
+CUST_001748,Male,1,2674.8,Month-to-month,Enterprise,No
+CUST_001749,Female,12,2108.71,Two year,Basic,No
+CUST_001750,Female,43,1906.14,Month-to-month,Premium,No
+CUST_001751,Female,20,1381.8,One year,Standard,No
+CUST_001752,Female,52,1493.83,Two year,Standard,No
+CUST_001753,Female,13,2451.33,One year,Basic,No
+CUST_001754,Female,71,5000.0,One year,Premium,No
+CUST_001755,Female,41,2952.19,One year,Premium,No
+CUST_001756,Female,51,1587.58,Month-to-month,Basic,No
+CUST_001757,Male,3,3863.23,One year,Standard,No
+CUST_001758,Male,46,1355.34,Month-to-month,Standard,No
+CUST_001759,Male,34,1550.31,Month-to-month,Premium,No
+CUST_001760,Female,16,2781.44,Month-to-month,Standard,No
+CUST_001761,Male,13,5000.0,Month-to-month,Standard,No
+CUST_001762,Female,6,2444.59,One year,Premium,No
+CUST_001763,Female,32,4391.34,Two year,Basic,No
+CUST_001764,Male,20,891.83,One year,Standard,No
+CUST_001765,Female,32,4907.31,Month-to-month,Standard,Yes
+CUST_001766,Male,1,1419.12,Two year,Standard,No
+CUST_001767,Female,34,5000.0,Month-to-month,Standard,No
+CUST_001768,Female,13,4878.01,One year,Enterprise,No
+CUST_001769,Male,1,5000.0,One year,Basic,No
+CUST_001770,Male,72,1553.93,Month-to-month,Premium,No
+CUST_001771,Female,14,2237.07,Month-to-month,Basic,No
+CUST_001772,Female,9,3712.94,Month-to-month,Standard,No
+CUST_001773,Female,72,1871.79,One year,Basic,No
+CUST_001774,Female,10,1556.36,One year,Standard,No
+CUST_001775,Male,6,1478.83,Month-to-month,Standard,No
+CUST_001776,Male,24,3257.5,One year,Basic,No
+CUST_001777,Female,60,1698.95,Month-to-month,Premium,No
+CUST_001778,Female,13,2025.38,Two year,Basic,No
+CUST_001779,Female,36,1207.38,Two year,Premium,No
+CUST_001780,Male,63,2590.54,Two year,Premium,No
+CUST_001781,Male,19,2156.64,Two year,Basic,No
+CUST_001782,Female,47,1064.07,Month-to-month,Standard,No
+CUST_001783,Male,6,3630.42,Month-to-month,Standard,Yes
+CUST_001784,Female,59,2239.26,Two year,Enterprise,No
+CUST_001785,Female,60,4519.83,Month-to-month,Basic,No
+CUST_001786,Male,5,1197.48,Two year,Enterprise,No
+CUST_001787,Female,25,1730.55,Month-to-month,Standard,No
+CUST_001788,Female,2,931.34,Two year,Premium,No
+CUST_001789,Female,51,1370.65,One year,Enterprise,No
+CUST_001790,Male,58,2670.24,Month-to-month,Enterprise,No
+CUST_001791,Female,72,1193.62,Month-to-month,Standard,No
+CUST_001792,Male,8,1260.86,One year,Premium,No
+CUST_001793,Female,26,964.47,One year,Premium,No
+CUST_001794,Male,15,2818.17,Month-to-month,Enterprise,No
+CUST_001795,Male,19,1183.93,Two year,Standard,No
+CUST_001796,Female,5,2086.76,One year,Premium,No
+CUST_001797,Male,33,2940.89,Month-to-month,Premium,No
+CUST_001798,Female,17,4295.3,One year,Basic,No
+CUST_001799,Male,4,1909.44,Month-to-month,Basic,No
+CUST_001800,Male,20,3404.69,Month-to-month,Basic,No
+CUST_001801,Female,48,1667.45,Month-to-month,Premium,No
+CUST_001802,Male,15,1242.91,Month-to-month,Standard,No
+CUST_001803,Male,37,2077.26,One year,Standard,No
+CUST_001804,Female,54,1807.36,Two year,Standard,No
+CUST_001805,Male,40,1296.96,Month-to-month,Premium,No
+CUST_001806,Female,9,3630.81,One year,Basic,No
+CUST_001807,Female,14,5000.0,Month-to-month,Premium,Yes
+CUST_001808,Male,34,2692.05,One year,Standard,No
+CUST_001809,Female,58,2211.16,One year,Standard,No
+CUST_001810,Female,24,774.08,One year,Premium,No
+CUST_001811,Female,3,1013.18,Month-to-month,Enterprise,Yes
+CUST_001812,Male,1,2542.3,Two year,Basic,No
+CUST_001813,Other,4,1231.92,Month-to-month,Basic,No
+CUST_001814,Female,61,5000.0,One year,Standard,No
+CUST_001815,Male,45,1880.9,One year,Standard,No
+CUST_001816,Female,15,4948.62,Two year,Basic,No
+CUST_001817,Female,20,828.64,Month-to-month,Enterprise,No
+CUST_001818,Male,7,2247.77,One year,Basic,No
+CUST_001819,Male,2,1141.26,Month-to-month,Standard,Yes
+CUST_001820,Female,9,2970.43,One year,Standard,No
+CUST_001821,Male,12,2408.03,Two year,Premium,No
+CUST_001822,Male,13,2849.14,Two year,Premium,No
+CUST_001823,Male,16,1514.51,One year,Premium,No
+CUST_001824,Male,11,1086.47,Month-to-month,Standard,No
+CUST_001825,Male,13,2929.98,One year,Standard,No
+CUST_001826,Female,50,818.69,Month-to-month,Basic,No
+CUST_001827,Male,2,799.09,Month-to-month,Basic,Yes
+CUST_001828,Male,42,1536.13,One year,Standard,No
+CUST_001829,Female,2,1553.4,One year,Basic,No
+CUST_001830,Male,28,1895.28,One year,Premium,No
+CUST_001831,Male,65,1293.36,Two year,Basic,No
+CUST_001832,Female,27,584.57,One year,Standard,No
+CUST_001833,Male,4,3220.06,One year,Enterprise,No
+CUST_001834,Male,29,2355.48,Two year,Standard,No
+CUST_001835,Female,44,1148.28,Two year,Standard,No
+CUST_001836,Male,8,1179.9,Month-to-month,Premium,No
+CUST_001837,Female,8,1571.31,Month-to-month,Enterprise,No
+CUST_001838,Male,19,479.27,Month-to-month,Premium,No
+CUST_001839,Female,6,3700.47,Month-to-month,Premium,No
+CUST_001840,Female,20,5000.0,Month-to-month,Standard,No
+CUST_001841,Male,7,1368.77,One year,Basic,No
+CUST_001842,Male,6,1280.77,Month-to-month,Standard,No
+CUST_001843,Female,15,1194.88,Month-to-month,Basic,No
+CUST_001844,Female,53,1469.2,One year,Basic,No
+CUST_001845,Female,6,690.07,Month-to-month,Basic,No
+CUST_001846,Female,21,2774.09,Month-to-month,Standard,No
+CUST_001847,Female,5,1077.77,One year,Premium,No
+CUST_001848,Female,72,2541.08,Two year,Basic,No
+CUST_001849,Male,72,1231.01,One year,Enterprise,No
+CUST_001850,Male,24,2127.89,Month-to-month,Standard,No
+CUST_001851,Female,72,3487.48,One year,Premium,No
+CUST_001852,Male,42,1351.15,Two year,Enterprise,No
+CUST_001853,Male,1,1431.56,Month-to-month,Standard,Yes
+CUST_001854,Male,61,739.81,Month-to-month,Standard,No
+CUST_001855,Male,9,5000.0,Two year,Enterprise,No
+CUST_001856,Male,5,3992.17,One year,Standard,No
+CUST_001857,Male,14,1099.93,One year,Basic,No
+CUST_001858,Male,49,3060.25,Two year,Premium,No
+CUST_001859,Male,72,1183.33,Month-to-month,Enterprise,No
+CUST_001860,Female,6,1549.14,Month-to-month,Basic,No
+CUST_001861,Male,2,2459.0,One year,Standard,No
+CUST_001862,Female,14,440.22,One year,Basic,No
+CUST_001863,Male,18,2575.38,Two year,Premium,No
+CUST_001864,Male,11,2292.4,One year,Enterprise,No
+CUST_001865,Female,18,1883.3,One year,Basic,No
+CUST_001866,Female,3,1853.35,Month-to-month,Basic,Yes
+CUST_001867,Other,4,1035.3,Two year,Premium,No
+CUST_001868,Male,11,3632.7,Month-to-month,Standard,Yes
+CUST_001869,Male,9,928.17,One year,Standard,No
+CUST_001870,Female,19,952.54,Two year,Basic,No
+CUST_001871,Male,52,985.44,Month-to-month,Premium,No
+CUST_001872,Female,2,3299.07,Month-to-month,Basic,Yes
+CUST_001873,Male,55,2095.13,One year,Enterprise,No
+CUST_001874,Female,17,1461.31,One year,Standard,No
+CUST_001875,Other,56,1667.21,Two year,Standard,No
+CUST_001876,Male,56,3007.36,Month-to-month,Premium,No
+CUST_001877,Female,16,2455.83,Month-to-month,Basic,No
+CUST_001878,Male,66,1957.69,One year,Standard,No
+CUST_001879,Male,51,1691.29,Month-to-month,Standard,No
+CUST_001880,Male,33,830.31,One year,Standard,No
+CUST_001881,Male,12,997.31,One year,Premium,No
+CUST_001882,Female,25,2114.8,One year,Standard,No
+CUST_001883,Female,31,911.81,One year,Enterprise,No
+CUST_001884,Male,14,1425.95,Two year,Basic,No
+CUST_001885,Male,19,1833.29,One year,Standard,No
+CUST_001886,Male,4,1033.04,Two year,Basic,No
+CUST_001887,Female,13,1978.45,Two year,Standard,No
+CUST_001888,Male,36,4424.04,Month-to-month,Enterprise,No
+CUST_001889,Female,28,2363.68,Two year,Standard,No
+CUST_001890,Male,72,995.19,One year,Standard,No
+CUST_001891,Female,9,2694.17,Two year,Premium,No
+CUST_001892,Female,7,1736.83,One year,Standard,No
+CUST_001893,Male,15,683.88,One year,Standard,No
+CUST_001894,Male,39,5000.0,Month-to-month,Basic,No
+CUST_001895,Male,19,5000.0,Month-to-month,Premium,No
+CUST_001896,Female,18,1107.2,Month-to-month,Basic,No
+CUST_001897,Female,23,1637.66,Month-to-month,Premium,No
+CUST_001898,Male,22,830.97,One year,Enterprise,No
+CUST_001899,Female,12,3309.71,One year,Standard,No
+CUST_001900,Male,5,1379.02,One year,Basic,No
+CUST_001901,Female,8,1607.89,Month-to-month,Premium,No
+CUST_001902,Female,3,419.2,Month-to-month,Enterprise,Yes
+CUST_001903,Female,47,891.42,Month-to-month,Standard,No
+CUST_001904,Female,7,491.72,Two year,Standard,No
+CUST_001905,Male,22,3185.37,One year,Standard,No
+CUST_001906,Female,5,3687.97,One year,Basic,No
+CUST_001907,Male,16,5000.0,Two year,Premium,No
+CUST_001908,Male,6,1778.52,Month-to-month,Basic,No
+CUST_001909,Male,16,2156.96,Two year,Standard,No
+CUST_001910,Female,13,1897.46,Two year,Enterprise,No
+CUST_001911,Female,2,5000.0,Month-to-month,Standard,Yes
+CUST_001912,Male,4,1499.48,Month-to-month,Standard,Yes
+CUST_001913,Male,8,1632.62,Month-to-month,Standard,No
+CUST_001914,Female,34,3867.66,Month-to-month,Premium,No
+CUST_001915,Female,4,1560.07,One year,Basic,No
+CUST_001916,Female,8,5000.0,Month-to-month,Premium,No
+CUST_001917,Female,11,1883.21,Month-to-month,Enterprise,No
+CUST_001918,Female,4,776.57,Month-to-month,Basic,No
+CUST_001919,Male,15,5000.0,One year,Premium,No
+CUST_001920,Female,28,1964.3,Two year,Standard,No
+CUST_001921,Male,4,827.57,Month-to-month,Basic,No
+CUST_001922,Male,26,1447.66,Two year,Basic,No
+CUST_001923,Male,11,2747.48,One year,Standard,No
+CUST_001924,Male,15,1064.02,Month-to-month,Basic,No
+CUST_001925,Male,12,1969.91,Month-to-month,Premium,No
+CUST_001926,Female,9,5000.0,One year,Basic,No
+CUST_001927,Male,21,4609.14,One year,Premium,No
+CUST_001928,Other,5,1257.88,Two year,Standard,No
+CUST_001929,Male,48,3009.2,Month-to-month,Basic,No
+CUST_001930,Female,27,1366.35,One year,Standard,No
+CUST_001931,Other,72,1949.2,Two year,Standard,No
+CUST_001932,Male,52,1918.48,Month-to-month,Basic,No
+CUST_001933,Male,8,620.02,Two year,Premium,No
+CUST_001934,Male,34,1770.49,Month-to-month,Standard,No
+CUST_001935,Male,1,570.43,Month-to-month,Premium,Yes
+CUST_001936,Male,33,3650.52,Month-to-month,Basic,Yes
+CUST_001937,Female,55,2078.24,Two year,Premium,No
+CUST_001938,Female,41,1267.83,Month-to-month,Standard,No
+CUST_001939,Male,9,1157.15,Two year,Basic,No
+CUST_001940,Male,17,2798.76,One year,Basic,No
+CUST_001941,Male,13,1031.1,One year,Standard,No
+CUST_001942,Male,21,1544.25,Month-to-month,Basic,No
+CUST_001943,Other,5,996.85,Two year,Premium,No
+CUST_001944,Female,37,4942.48,One year,Premium,No
+CUST_001945,Female,19,1349.58,Two year,Standard,No
+CUST_001946,Male,25,855.29,Month-to-month,Enterprise,No
+CUST_001947,Female,63,5000.0,Month-to-month,Premium,No
+CUST_001948,Female,3,3579.69,Month-to-month,Standard,Yes
+CUST_001949,Female,2,2586.68,One year,Enterprise,No
+CUST_001950,Female,47,915.07,Two year,Basic,No
+CUST_001951,Female,16,2353.11,One year,Basic,No
+CUST_001952,Female,72,1100.68,Month-to-month,Standard,No
+CUST_001953,Male,19,3205.97,Month-to-month,Standard,No
+CUST_001954,Male,55,2428.62,Month-to-month,Premium,No
+CUST_001955,Male,46,1103.52,Month-to-month,Premium,No
+CUST_001956,Male,6,1231.84,Month-to-month,Standard,No
+CUST_001957,Male,72,1936.65,Month-to-month,Standard,No
+CUST_001958,Other,16,813.5,Month-to-month,Standard,No
+CUST_001959,Male,69,875.85,Month-to-month,Enterprise,No
+CUST_001960,Male,32,1786.96,Month-to-month,Standard,No
+CUST_001961,Male,7,1780.98,Month-to-month,Premium,No
+CUST_001962,Female,4,710.76,Two year,Standard,No
+CUST_001963,Male,2,2895.73,Two year,Premium,No
+CUST_001964,Male,2,830.61,One year,Enterprise,No
+CUST_001965,Male,39,1997.22,Two year,Standard,No
+CUST_001966,Female,7,2672.63,Two year,Premium,No
+CUST_001967,Male,15,2317.09,One year,Premium,No
+CUST_001968,Male,2,1290.23,Month-to-month,Enterprise,Yes
+CUST_001969,Male,5,943.03,One year,Basic,No
+CUST_001970,Male,2,921.7,Month-to-month,Basic,Yes
+CUST_001971,Male,22,1802.81,Month-to-month,Standard,No
+CUST_001972,Female,4,2475.27,Two year,Basic,No
+CUST_001973,Male,21,1325.15,Month-to-month,Premium,No
+CUST_001974,Male,15,2929.15,One year,Standard,No
+CUST_001975,Female,19,1936.39,Month-to-month,Premium,No
+CUST_001976,Female,26,1930.27,Month-to-month,Standard,No
+CUST_001977,Female,15,2412.88,Month-to-month,Premium,No
+CUST_001978,Male,10,1261.05,One year,Standard,No
+CUST_001979,Male,1,1331.92,Two year,Standard,No
+CUST_001980,Female,41,1678.94,One year,Standard,No
+CUST_001981,Female,19,5000.0,Month-to-month,Premium,Yes
+CUST_001982,Female,5,4445.58,Month-to-month,Basic,Yes
+CUST_001983,Female,26,924.9,Month-to-month,Standard,No
+CUST_001984,Male,11,5000.0,Two year,Premium,No
+CUST_001985,Female,20,1272.2,Month-to-month,Enterprise,No
+CUST_001986,Male,9,1724.35,Month-to-month,Premium,No
+CUST_001987,Female,16,1106.54,Month-to-month,Premium,No
+CUST_001988,Male,13,1760.25,Two year,Premium,No
+CUST_001989,Male,16,2131.63,Two year,Standard,No
+CUST_001990,Male,13,2858.18,One year,Standard,No
+CUST_001991,Female,19,1139.69,Month-to-month,Standard,No
+CUST_001992,Female,8,3083.57,Month-to-month,Standard,Yes
+CUST_001993,Female,7,1771.75,Month-to-month,Premium,No
+CUST_001994,Male,66,3343.79,Month-to-month,Basic,No
+CUST_001995,Male,69,1827.41,Month-to-month,Premium,No
+CUST_001996,Male,20,2122.39,Two year,Premium,No
+CUST_001997,Female,5,968.32,One year,Basic,No
+CUST_001998,Female,2,1297.23,Month-to-month,Basic,Yes
+CUST_001999,Male,26,1165.55,Month-to-month,Premium,No
+CUST_002000,Female,6,1804.47,Month-to-month,Standard,No

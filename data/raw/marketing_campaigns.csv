@@ -1,0 +1,2 @@
+campaign_id,campaign_name,campaign_type,offer_type,offer_cost,start_date,end_date,target_segment,budget_allocated
+1,Imported Campaign,Email,Discount,200.0,2026-03-05,2026-05-04,All,100000.0
